@@ -33,8 +33,9 @@ Here are some links relating to LV2:
 * [Serd](https://drobilla.net/software/serd) - a lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 
 **Plugin examples:**
-* [property-example](https://github.com/x42/property_example.lv2) How to use LV2 parameter properties as control values
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) Official LV2 examples
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) Simple amplifier
+* [property-example](https://github.com/x42/property_example.lv2) How to use LV2 parameter properties as control values
 
 **Other than C:**
 * [LVTK](https://lvtoolkit.org) An API for writing LV2 Plugins in C++
