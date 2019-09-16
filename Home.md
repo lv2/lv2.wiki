@@ -22,6 +22,7 @@ Here are some links relating to LV2:
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html))
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/)
+* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 
 ### Code and libraries
@@ -81,9 +82,13 @@ Here are some links relating to LV2:
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits
 * https://github.com/ventosus/customui.lv2 - Plugin to test custom LV2 UI
 
-### To sort
+### Conversations
+LV2 mailing list:
+* [plea to plugin UI devs](https://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html
+
+Interviews:
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
 
-* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated
+### To sort
 
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin
