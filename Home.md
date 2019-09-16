@@ -32,6 +32,10 @@ Here are some links relating to LV2:
 * [Sord](https://drobilla.net/software/sord) - a lightweight C library for storing RDF data in memory.
 * [Serd](https://drobilla.net/software/serd) - a lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 
+**Plugin examples:**
+* [property-example](https://github.com/x42/property_example.lv2) How to use LV2 parameter properties as control values
+* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) Simple amplifier
+
 **Other than C:**
 * [LVTK](https://lvtoolkit.org) An API for writing LV2 Plugins in C++
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
