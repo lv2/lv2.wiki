@@ -89,13 +89,13 @@ Here are some links relating to LV2:
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits
 * https://github.com/ventosus/customui.lv2 - Plugin to test custom LV2 UI
 
-### Conversations
+## Conversations
 LV2 mailing list:
 * [plea to plugin UI devs](https://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html)
 
 Interviews:
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
 
-### To sort
+## To sort
 
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin
