@@ -84,5 +84,6 @@ Here are some links relating to LV2:
 ### To sort
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
 
+* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated
 
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin
