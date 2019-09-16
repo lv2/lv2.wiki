@@ -69,9 +69,10 @@ Here are some links relating to LV2:
 * https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events
 
-### Plugin creation
-* https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template
+### GUI toolkits, etc.
 * https://github.com/DISTRHO/DPF - DISTRHO Plugin Framework
+  * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template
+* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 
 ### Testing 
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
