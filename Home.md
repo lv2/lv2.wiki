@@ -6,7 +6,7 @@ Here are some links relating to LV2:
 
 ### Communications
 * [LV2 Devel mailing-list](https://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
-* IRC: #lv2 on Freenode ([webchat](https://webchat.freenode.net/))
+* IRC: #lv2 and #lad on Freenode ([webchat](https://webchat.freenode.net/))
 
 ### References
 * [Developing](http://lv2plug.in/pages/developing.html)
@@ -27,7 +27,6 @@ Here are some links relating to LV2:
 ### Code and libraries
 **C:**
 * https://gitlab.com/lv2/lv2 - "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins. Building and installation requires only Python 2.6.  Building the documentation requires Doxygen."
-
 * [Suil](https://drobilla.net/software/suil) - a lightweight C library for loading and wrapping LV2 plugin UIs.
 * [Sord](https://drobilla.net/software/sord) - a lightweight C library for storing RDF data in memory.
 * [Serd](https://drobilla.net/software/serd) - a lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
@@ -44,7 +43,34 @@ Here are some links relating to LV2:
 * https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
 
 **Further tools:**
+* https://github.com/OpenMusicKontrollers/props.lv2 - Utility header for property based LV2 plugins
+* https://github.com/OpenMusicKontrollers/timely.lv2 - Utility header for time-based LV2 plugins
+* https://github.com/OpenMusicKontrollers/osc.lv2  Open Sound Control Extension for the LV2 Plugin Specification
 * https://github.com/x42/lv2toweb - create xhtml documentation for LV2 plugins
+* https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language
+* https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin
+* https://github.com/x37v/pdlv2 - turns pure data patches into lv2 plugins
+* [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806)
+
+### Hosts, etc
+* https://github.com/drobilla/jalv
+* https://github.com/falkTX/Carla
+* https://github.com/OpenMusicKontrollers/synthpod
+
+### Offline
+* [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
+* https://github.com/jeremysalwen/lv2file - a simple program which you can use to apply effects to your audio files.
+
+### LV2 tools
+* https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
+* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin
+* https://github.com/OpenMusicKontrollers/moony.lv2
+* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper
+* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events
+
+### Plugin creation
+* https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template
+* https://github.com/DISTRHO/DPF - DISTRHO Plugin Framework
 
 ### Testing 
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
@@ -57,4 +83,6 @@ Here are some links relating to LV2:
 
 ### To sort
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
-* http://ll-plugins.nongnu.org/lv2pftci
+
+
+* https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin
