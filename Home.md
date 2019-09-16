@@ -91,7 +91,7 @@ Here are some links relating to LV2:
 
 ## Conversations
 LV2 mailing list:
-* [plea to plugin UI devs](https://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html)
+* [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html)
 
 Interviews:
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
