@@ -17,6 +17,7 @@ Here are some links relating to LV2:
   * [Modules](http://lv2plug.in/doc/html/modules.html)
   * [Data Structures](http://lv2plug.in/doc/html/annotated.html)
 * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins. 
+* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
 
 ## Guides
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html))
