@@ -77,7 +77,7 @@ Here are some links relating to LV2:
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into lv2 plugins
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806)
-
+* [JUCE](https://github.com/DISTRHO/juce) - fork but [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
 ## Guides
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
