@@ -86,14 +86,14 @@ Here are some links relating to LV2:
 
 ## GUI toolkits, etc.
 * http://lv2plug.in/ns/extensions/ui
-* LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html)
+* LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * https://drobilla.net/software/pugl - a minimal portable API for OpenGL GUIs
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces
 
 ## Frameworks
-* [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework.
+* [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
   * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
@@ -106,12 +106,31 @@ Here are some links relating to LV2:
 * [JUCE](https://github.com/DISTRHO/juce) - fork but [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
 ## LV2 tools
-* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin
 * https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
 * https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events
+* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin
 
-## LV2 mixers
+## Guides
+* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
+* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
+* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
+
+## Examples
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - Official LV2 examples
+* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
+* [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
+* https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
+* https://github.com/x42/meters.lv2 - a collection of audio-level meters with GUI in LV2 plugin format.
+* https://github.com/x42/sisco.lv2 - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
+* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
+* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+* https://github.com/pdesaulniers/wolf-spectrum - Real-time 2D spectrogram plugin (LV2, VST and Jack).	
+* https://wiki.linuxaudio.org/apps/all/lv2
+* https://wiki.thingsandstuff.org/Effects etc.
+
+### LV2 mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * https://github.com/x42/balance.lv2 - stereo balance control with optional per channel delay.
 * https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
@@ -134,27 +153,6 @@ Here are some links relating to LV2:
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 
-
-## Guides
-* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
-* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
-* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
-* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
-
-## Example code
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - Official LV2 examples
-* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
-* [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
-* https://wiki.linuxaudio.org/apps/all/lv2
-* https://wiki.thingsandstuff.org/Effects etc.
-* https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
-* https://github.com/x42/meters.lv2 - a collection of audio-level meters with GUI in LV2 plugin format.
-* https://github.com/x42/sisco.lv2 - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
-* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
-* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
-* https://github.com/pdesaulniers/wolf-spectrum - Real-time 2D spectrogram plugin (LV2, VST and Jack).	
-
-
 ## Testing
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
@@ -168,13 +166,11 @@ Here are some links relating to LV2:
 
 
 ## Further tools
-
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
 
 
 ## Further information
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
-
 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
 
