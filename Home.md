@@ -149,8 +149,11 @@ Here are some links relating to LV2:
 * https://wiki.thingsandstuff.org/Effects etc.
 * https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
 * https://github.com/x42/meters.lv2 - a collection of audio-level meters with GUI in LV2 plugin format.
+* https://github.com/x42/sisco.lv2 - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
-* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library .
+* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+* https://github.com/pdesaulniers/wolf-spectrum - Real-time 2D spectrogram plugin (LV2, VST and Jack).	
+
 
 ## Testing
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
