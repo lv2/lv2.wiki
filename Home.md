@@ -71,6 +71,9 @@ Here are some links relating to LV2:
 
 ### Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework
+  * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
+  * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
+  * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux)
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language
