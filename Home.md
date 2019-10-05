@@ -114,9 +114,9 @@ Here are some links relating to LV2:
 
 
 ## Further information
-Interviews:
+### Interviews
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012
 
 
-## To sort
+### To sort
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin
