@@ -122,17 +122,15 @@ Here are some links relating to LV2:
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
 * [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
 * https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
-* https://github.com/x42/meters.lv2 - a collection of audio-level meters with GUI in LV2 plugin format.
-* https://github.com/x42/sisco.lv2 - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
 * https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
-* https://github.com/pdesaulniers/wolf-spectrum - Real-time 2D spectrogram plugin (LV2, VST and Jack).	
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-### LV2 mixers
+### LV2 audio mixing
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
-* https://github.com/x42/balance.lv2 - stereo balance control with optional per channel delay.
+* [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
+* [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
 * https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
 * https://github.com/sonejostudios/StereoKnot - Simple Stereo Through with Volume Slider.
 * https://github.com/sonejostudios/AudioThrough16 - very simple 16-channel audio through.
@@ -152,6 +150,20 @@ Here are some links relating to LV2:
 * https://github.com/Houston4444/plujain-plugins - utility LV2 plugins.
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
+
+### LV2 metering/visuals
+* [K-Meter](http://www.mzuther.de/en/software/kmeter) - Implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
+* [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
+* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - a collection of audio-level meters with GUI in LV2 plugin format.
+* [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
+* [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
+* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - Real-time 2D spectrogram plugin (LV2, VST and Jack).
+
+### Further audio
+* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - An musical instrument tuner with strobe characteristics in LV2 plugin format.
+
+### MIDI
+* https://github.com/metachronica/audio-dsp-midi-trigger - LV2 plugin which generates MIDI notes by detected audio signal peaks.
 
 ## Testing
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
