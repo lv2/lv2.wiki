@@ -1,4 +1,4 @@
-Here are some links relating to LV2:
+This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or project that could be listed here, or the information could be better ordered or presented, please do make a change.
 
 ## General
 * [LV2 homepage](http://lv2plug.in)
