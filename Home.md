@@ -19,6 +19,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - both LV2 host and plugin, filling the gap between pure textual (e.g. SuperCollider) and pure visual flow (e.g. Pure Data) audio programming paradigms. It can be run as a standalone app and be used as a tool for live performances or general audio and event filtering. Or it can be run as a plugin itself inside another host (or inside itself) to add support for non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs). Patching of audio channels is clickless. 
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
+* [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
 * [Traverso-DAW](https://traverso-daw.org/) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music. 
