@@ -3,6 +3,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 ## General
 * [LV2 homepage](http://lv2plug.in)
 * https://en.wikipedia.org/wiki/LV2
+* [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video
 
 ## Developer and user communications
 * [LV2 Devel mailing-list](https://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
@@ -13,6 +14,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
+  * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
 * [Ingen](http://drobilla.net/software/ingen) - a modular audio processing system for Jack and LV2 based systems.
 * [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
@@ -56,6 +58,7 @@ This collection of links relating to LV2 is a living document, a work in progres
   * [MIDI](http://lv2plug.in/ns/ext/midi/midi.html) - normalised definition of raw MIDI.
   * [Units](http://lv2plug.in/ns/extensions/units/) - vocabulary of units for use in processing.
   * [Atom](http://lv2plug.in/ns/ext/atom/atom.html) - generic value container and several data types.
+    * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [Port Groups](http://lv2plug.in/ns/ext/port-groups/) - multi-channel groups of LV2 ports.
   * etc. todo
 * https://wiki.audacityteam.org/wiki/LV2_Categories
@@ -102,6 +105,7 @@ This collection of links relating to LV2 is a living document, a work in progres
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language.
+  * [LAC 2016: Plugin Programming with Faust](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into lv2 plugins.
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
@@ -109,6 +113,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 
 ## LV2 tools
 * https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
+  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
 * https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events
 * https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin
