@@ -30,6 +30,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * https://github.com/adsr/lv2h
 * https://github.com/x42/robtk/blob/master/jackwrap.c
 * https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
+* [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 
 ## Offline processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file
