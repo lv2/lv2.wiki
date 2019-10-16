@@ -34,6 +34,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
 * [gsequencer](https://github.com/gsequencer/gsequencer/blob/de9d0c3a46b4f3b8da901a0508ba2cd50d0d7728/ags/plugin/ags_lv2_manager.c) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
 * Any DAW that supports VST2 by using Carla as a plugin
+* Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst)
 
 ### Audio editing / processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
