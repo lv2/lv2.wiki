@@ -11,33 +11,44 @@ This collection of links relating to LV2 is a living document, a work in progres
 
 
 ## LV2 hosts
+### Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
+* https://github.com/adsr/lv2h
+* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - minimal LV2 host
+* https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
+
+### With routing
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
 * [Ingen](http://drobilla.net/software/ingen) - a modular audio processing system for Jack and LV2 based systems.
 * [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
-* [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - both LV2 host and plugin, filling the gap between pure textual (e.g. SuperCollider) and pure visual flow (e.g. Pure Data) audio programming paradigms. It can be run as a standalone app and be used as a tool for live performances or general audio and event filtering. Or it can be run as a plugin itself inside another host (or inside itself) to add support for non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs). Patching of audio channels is clickless. 
+* [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - both LV2 host and plugin, filling the gap between pure textual (e.g. SuperCollider) and pure visual flow (e.g. Pure Data) audio programming paradigms. It can be run as a standalone app and be used as a tool for live performances or general audio and event filtering. Or it can be run as a plugin itself inside another host (or inside itself) to add support for non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs). Patching of audio channels is clickless.
+
+### DAW / Groovebox
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
 * [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
 * [Traverso-DAW](https://traverso-daw.org/) - a digital audio workstation designed to be an extension of your creativity and workflow.
-* [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
-* [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music. 
+* [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
 * [gsequencer](https://github.com/gsequencer/gsequencer/blob/de9d0c3a46b4f3b8da901a0508ba2cd50d0d7728/ags/plugin/ags_lv2_manager.c) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
-* [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
-* [LinuxSampler](https://www.linuxsampler.org) - audio sampler with high stability, efficiency and very low latency
-* https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pd.
-* https://github.com/adsr/lv2h
-* https://github.com/x42/robtk/blob/master/jackwrap.c
-* https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
-* [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 
-## Offline processing
+### Audio editing / [rocessing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
+* [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
+* [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
+
+### Sampler
+* [LinuxSampler](https://www.linuxsampler.org) - audio sampler with high stability, efficiency and very low latency
+* https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pd.
+
+### Other
+* [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
+* [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC 
+
 
 ## Tools
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin
