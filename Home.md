@@ -25,16 +25,18 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
 
-### DAW / Groovebox
+### DAW / 'groovebox'
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
+* [MusE](http://muse-sequencer.org/) - a MIDI/Audio sequencer with recording and editing capabilities.
 * [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
 * [Traverso-DAW](https://traverso-daw.org/) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
 * [gsequencer](https://github.com/gsequencer/gsequencer/blob/de9d0c3a46b4f3b8da901a0508ba2cd50d0d7728/ags/plugin/ags_lv2_manager.c) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
+* Any DAW that supports VST2 by using Carla as a plugin
 
 ### Audio editing / processing
-* [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file
+* [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
@@ -47,14 +49,14 @@ This collection of links relating to LV2 is a living document, a work in progres
 ### Video
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
-* [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC 
+* [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
 
 ### Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
 ## Tools
-* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally
-* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin
+* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
+* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 
 
 ## Specifications
@@ -63,9 +65,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
   * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * [API Reference](http://lv2plug.in/doc/html/)
-  * [Modules](http://lv2plug.in/doc/html/modules.html) - list of all LV2 Modules
-  * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions
-  * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field
+  * [Modules](http://lv2plug.in/doc/html/modules.html) - list of all LV2 Modules.
+  * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
+  * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files
 * [Specifications](http://lv2plug.in/ns)
   * [LV2](http://lv2plug.in/ns/lv2core) - core
