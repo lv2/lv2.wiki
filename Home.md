@@ -2,24 +2,24 @@ This collection of links relating to LV2 is a living document, a work in progres
 
 ## General
 * [LV2 homepage](http://lv2plug.in)
-* https://en.wikipedia.org/wiki/LV2
+  * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
+* [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video
 
 ## Developer and user communications
 * [LV2 Devel mailing-list](https://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad, #lau on Freenode ([webchat](https://webchat.freenode.net/))
 
-
 ## LV2 hosts
 ### Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
-* https://github.com/adsr/lv2h
-* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - minimal LV2 host
-* https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
-
-### With routing
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
+* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - minimal LV2 host
+* https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
+* https://github.com/adsr/lv2h
+
+### With routing
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
 * [Ingen](http://drobilla.net/software/ingen) - a modular audio processing system for Jack and LV2 based systems.
 * [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control.
@@ -34,7 +34,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
 * [gsequencer](https://github.com/gsequencer/gsequencer/blob/de9d0c3a46b4f3b8da901a0508ba2cd50d0d7728/ags/plugin/ags_lv2_manager.c) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
 
-### Audio editing / [rocessing
+### Audio editing / processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
@@ -49,10 +49,12 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC 
 
+### Windows
+Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
 ## Tools
+* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin
-* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all installed LV2 plugins
 
 
 ## Specifications
