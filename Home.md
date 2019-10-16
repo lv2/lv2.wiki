@@ -19,12 +19,11 @@ This collection of links relating to LV2 is a living document, a work in progres
 * https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
 * https://github.com/adsr/lv2h
 
-### With routing
-  * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
+### Routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular audio processing system for Jack and LV2 based systems.
 * [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control.
-* [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - both LV2 host and plugin, filling the gap between pure textual (e.g. SuperCollider) and pure visual flow (e.g. Pure Data) audio programming paradigms. It can be run as a standalone app and be used as a tool for live performances or general audio and event filtering. Or it can be run as a plugin itself inside another host (or inside itself) to add support for non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs). Patching of audio channels is clickless.
+* [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
 
 ### DAW / Groovebox
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
@@ -202,6 +201,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 
 ## Further information
+* [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
+
+
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
