@@ -44,7 +44,8 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [LinuxSampler](https://www.linuxsampler.org) - audio sampler with high stability, efficiency and very low latency
 * https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pd.
 
-### Other
+### Video
+* [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC 
 
@@ -66,15 +67,21 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions
   * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files
-* [LV2 Core](http://lv2plug.in/ns/lv2core/lv2core.html)
+* [Specifications](http://lv2plug.in/ns/)
+  * [LV2](http://lv2plug.in/ns/lv2core/lv2core.html) - core
+  * [URID](http://lv2plug.in/ns/ext/urid/urid.html) - map URIs to and from integers, usually for performance reasons
+  * [Options](http://lv2plug.in/ns/ext/options/options.html) -  allows hosts to configure plugins
   * [MIDI](http://lv2plug.in/ns/ext/midi/midi.html) - normalised definition of raw MIDI.
   * [Units](http://lv2plug.in/ns/extensions/units/) - vocabulary of units for use in processing.
   * [Atom](http://lv2plug.in/ns/ext/atom/atom.html) - generic value container and several data types.
     * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+  * [Port Properties](http://lv2plug.in/ns/ext/port-props/port-props.html) - describes how a plugin can be controlled
   * [Port Groups](http://lv2plug.in/ns/ext/port-groups/) - multi-channel groups of LV2 ports.
+  * [LV2 Presets](http://lv2plug.in/ns/ext/presets/presets.html) - named sets of control values and other state, can be thought of as a plugin template or overlay.
   * etc. todo
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
+* [MOD](http://moddevices.com/ns/mod/) - Properties for describing MOD Devices related data.
 
 ## Libraries
 ### C
@@ -145,6 +152,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
+
+Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, Ardour, and Harrison (XT-*, non-free)
 
 ### LV2 audio mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
