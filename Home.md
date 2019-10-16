@@ -56,6 +56,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
+* [Zynthian](http://zynthian.org/) ([GitHub](https://github.com/zynthian/zynthian-sys))
 
 ## Tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
