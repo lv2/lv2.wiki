@@ -7,7 +7,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video
 
 ## Developer and user communications
-* [LV2 Devel mailing-list](https://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
+* [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad, #lau on Freenode ([webchat](https://webchat.freenode.net/))
 
 ## LV2 hosts
@@ -15,8 +15,8 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
-* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - minimal LV2 host
-* https://github.com/giuliomoro/lv2host - A lv2 host with Bela example.
+* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
+* https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
 * https://github.com/adsr/lv2h
 
 ### Routing
@@ -107,15 +107,15 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Lilv](http://drobilla.net/software/lilv)
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
-* [Suil](https://drobilla.net/software/suil) - a lightweight C library for loading and wrapping LV2 plugin UIs.
-* [Sord](https://drobilla.net/software/sord) - a lightweight C library for storing RDF data in memory.
-* [Serd](https://drobilla.net/software/serd) - a lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
-* [props.lv2](https://github.com/OpenMusicKontrollers/props.lv2) - Utility header for property based LV2 plugins
-* [timely.lv2](https://github.com/OpenMusicKontrollers/timely.lv2) - Utility header for time-based LV2 plugins
-* [osc.lv2](https://github.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification
+* [Suil](https://drobilla.net/software/suil) - lightweight C library for loading and wrapping LV2 plugin UIs.
+* [Sord](https://drobilla.net/software/sord) - lightweight C library for storing RDF data in memory.
+* [Serd](https://drobilla.net/software/serd) - lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
+* [props.lv2](https://github.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
+* [timely.lv2](https://github.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
+* [osc.lv2](https://github.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 
 ### C++
-* [LVTK](https://lvtoolkit.org) An API for writing LV2 Plugins in C++
+* [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
 
 ### C#
 * https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
@@ -152,9 +152,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ## LV2 tools
 * https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
-* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper
-* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events
-* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin
+* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
+* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
+* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin.
 
 ## Guides
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
