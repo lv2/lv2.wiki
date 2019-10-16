@@ -60,28 +60,39 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ## Specifications
 * [Developing](http://lv2plug.in/pages/developing.html)
 * [LV2 Specifications](http://lv2plug.in/ns)
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed
+* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
   * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * [API Reference](http://lv2plug.in/doc/html/)
   * [Modules](http://lv2plug.in/doc/html/modules.html) - list of all LV2 Modules
   * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions
   * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files
-* [Specifications](http://lv2plug.in/ns/)
-  * [LV2](http://lv2plug.in/ns/lv2core/lv2core.html) - core
-  * [URID](http://lv2plug.in/ns/ext/urid/urid.html) - map URIs to and from integers, usually for performance reasons
-  * [Options](http://lv2plug.in/ns/ext/options/options.html) -  allows hosts to configure plugins
-  * [MIDI](http://lv2plug.in/ns/ext/midi/midi.html) - normalised definition of raw MIDI.
-  * [Units](http://lv2plug.in/ns/extensions/units/) - vocabulary of units for use in processing.
-  * [Atom](http://lv2plug.in/ns/ext/atom/atom.html) - generic value container and several data types.
+* [Specifications](http://lv2plug.in/ns)
+  * [LV2](http://lv2plug.in/ns/lv2core) - core
+  * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
+  * [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
+  * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
+  * [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+  * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+  * [Parameters](http://lv2plug.in/ns/ext/parameters) - common metadata parameters used to assign meaning to controls.
+  * [Data Access](http://lv2plug.in/ns/ext/data-access) - access to LV2_Descriptor::extension_data().
+  * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
     * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
-  * [Port Properties](http://lv2plug.in/ns/ext/port-props/port-props.html) - describes how a plugin can be controlled
-  * [Port Groups](http://lv2plug.in/ns/ext/port-groups/) - multi-channel groups of LV2 ports.
-  * [LV2 Presets](http://lv2plug.in/ns/ext/presets/presets.html) - named sets of control values and other state, can be thought of as a plugin template or overlay.
-  * etc. todo
+  * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
+  * [Port Properties](http://lv2plug.in/ns/ext/port-props) - metadata vocabulary describing how a plugin can be controlled.
+  * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - allows plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
+  * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
+  * [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
+  * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
+  * [Presets](http://lv2plug.in/ns/ext/presets) - named sets of control values and other state, can be thought of as a plugin template or overlay.
+  * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
+  * [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers)
+  * [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread
+  * [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
+  * [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
-* [MOD](http://moddevices.com/ns/mod/) - Properties for describing MOD Devices related data.
+* [MOD](http://moddevices.com/ns/mod) - Properties for describing MOD Devices related data.
 
 ## Libraries
 ### C
