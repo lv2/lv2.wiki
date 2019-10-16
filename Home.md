@@ -54,6 +54,9 @@ This collection of links relating to LV2 is a living document, a work in progres
 ### Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
+### Hardware
+* [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
+
 ## Tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
