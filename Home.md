@@ -171,7 +171,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, Ardour, and Harrison (XT-*, non-free)
+Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2,  Harrison's XT plugins, which are non-free.
 
 ### LV2 audio mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
