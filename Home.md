@@ -146,7 +146,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-### LV2 audio mixing
+### LV2 audio mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
 * [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
@@ -177,8 +177,6 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - Real-time 2D spectrogram plugin (LV2, VST and Jack).
-
-### Further audio
 * [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - An musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### MIDI
