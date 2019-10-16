@@ -62,7 +62,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ## Tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
-
+* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 
 ## Specifications
 * [Developing](http://lv2plug.in/pages/developing.html)
@@ -140,6 +140,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
+* [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language.
   * [LAC 2016: Plugin Programming with Faust](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
@@ -162,7 +163,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
 ## Examples
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - Official LV2 examples
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - Official LV2 examples.
+* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
+* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
 * [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
 * https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
@@ -223,6 +226,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ## Further tools
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
+
+* https://github.com/moddevices/python-rdfmodel - Library to extract structured data from LV2 TTL files
 
 
 ## Further information
