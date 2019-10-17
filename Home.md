@@ -22,9 +22,11 @@ This collection of links relating to LV2 is a living document, a work in progres
 
 ### Routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
+  * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - talk by David Robillard
 * [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
+  * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - An LV2 plugin host for Pure Data.
 
@@ -148,6 +150,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [LAC 2016: Plugin Programming with Faust](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into LV2 plugins.
+* https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
