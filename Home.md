@@ -13,6 +13,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 ## LV2 hosts
 ### Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
+  * [jalv_select](https://github.com/brummer10/jalv_select)
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
@@ -62,7 +63,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 
-## Specifications
+## Development and specs
 * [Developing](http://lv2plug.in/pages/developing.html)
 * [LV2 Specifications](http://lv2plug.in/ns)
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
