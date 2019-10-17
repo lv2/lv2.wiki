@@ -60,6 +60,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
 * [Zynthian](http://zynthian.org/) ([GitHub](https://github.com/zynthian/zynthian-sys))
 
+
 ## Tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
@@ -67,40 +68,54 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ## Development and specs
 * [Developing](http://lv2plug.in/pages/developing.html)
-* [LV2 Specifications](http://lv2plug.in/ns)
+* [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html)
+* [LV2 Core](http://lv2plug.in/ns/lv2core)
+* [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
+* [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
+* [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
+
+### Plugin files
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
-  * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
-* [API Reference](http://lv2plug.in/doc/html/)
-  * [Modules](http://lv2plug.in/doc/html/modules.html) - list of all LV2 Modules.
-  * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
-  * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
-  * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files.
-* [Specifications](http://lv2plug.in/ns)
-  * [LV2](http://lv2plug.in/ns/lv2core) - core
-  * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
-  * [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
-  * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
-  * [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
-  * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
-  * [Parameters](http://lv2plug.in/ns/ext/parameters) - metadata vocabulary of common parameters used to assign meaning to controls.
-  * [Data Access](http://lv2plug.in/ns/ext/data-access) - access to LV2_Descriptor::extension_data().
-  * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
-    * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
-  * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
-  * [Port Properties](http://lv2plug.in/ns/ext/port-props) - metadata vocabulary describing how a plugin can be controlled.
-  * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - defines rsz:resize feature to allow plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
-  * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
-  * [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
-  * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
-  * [Presets](http://lv2plug.in/ns/ext/presets) - named sets of control values and other state, can be thought of as a plugin template or overlay.
-  * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
-  * [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers)
-  * [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread
-  * [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
-  * [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions
+* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
+
+### Data
+* [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+* [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
+  * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+* [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
+* [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
+
+### Plugin options
+* [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
+* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
+
+### State
+* [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
+* [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and possibly other state, can be thought of as a plugin template or overlay.
+* [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
+* [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers)
+
+### Ports
+* [Port Properties](http://lv2plug.in/ns/ext/port-props) - metadata vocabulary describing how a plugin can be controlled.
+* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - defines rsz:resize feature to allow plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
+* [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
+* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
+
+### UI
+* [Parameters](http://lv2plug.in/ns/ext/parameters) - vocabulary of common parameters used to assign meaning to controls.
+* [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
+* [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions
+
+### Processing
+* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread
+
+### Further Extensions
+* [MOD](http://moddevices.com/ns/mod) - Properties for describing MOD Devices related data.
+
+### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
-* [MOD](http://moddevices.com/ns/mod) - Properties for describing MOD Devices related data.
 
 ## Libraries
 ### C
@@ -168,7 +183,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
 ## Examples
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - Official LV2 examples.
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
@@ -176,12 +191,12 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
 * https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
-* [caps-lv2](https://github.com/moddevices/caps-lv2) -  LV2 port for the CAPS Audio Plugin Suit
+* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2,  Harrison's XT plugins, which are non-free.
+Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
 
 ### LV2 audio mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
@@ -197,7 +212,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sonejostudios/XYMatrix - XY Surround Matrix for one Source (Mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
 * https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
 * https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
-* https://github.com/ycollet/vopa - Volume Panning Midi CC controlable LV2 plugin.
+* https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
 * https://github.com/x42/mixtri.lv2 - a matrix mixer and trigger processor intended to be used with the oscilloscope.
 * https://github.com/x42/matrixmixer.lv2 - matrixmixer.lv2 is a matrix mixer.
 * https://github.com/badosu/BadAmp - A simple amplifier LV2 plugin.
