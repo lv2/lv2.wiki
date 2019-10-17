@@ -46,7 +46,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 
 ### Sampler
-* [LinuxSampler](https://www.linuxsampler.org) - audio sampler with high stability, efficiency and very low latency
+* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency
 
 ### Video
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
