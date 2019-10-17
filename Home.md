@@ -66,6 +66,79 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 
+
+## Examples
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
+* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
+* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
+* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
+* https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
+* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
+* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
+* [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
+* https://wiki.linuxaudio.org/apps/all/lv2
+* https://wiki.thingsandstuff.org/Effects etc.
+
+Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
+
+### LV2 audio mixers
+* https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
+* [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
+* [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
+* https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
+* https://github.com/sonejostudios/StereoKnot - Simple Stereo Through with Volume Slider.
+* https://github.com/sonejostudios/AudioThrough16 - very simple 16-channel audio through.
+* https://github.com/sonejostudios/StereoSwitch - stereo switch (send stereo signal to output A or to output B).
+* https://github.com/sonejostudios/ABswitchStereo - Stereo source comparison tool.
+* https://github.com/sonejostudios/Mixer4x - A simple 4-channel stereo mixer.
+* https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
+* https://github.com/sonejostudios/XYMatrix - XY Surround Matrix for one Source (Mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
+* https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
+* https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
+* https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
+* https://github.com/x42/mixtri.lv2 - a matrix mixer and trigger processor intended to be used with the oscilloscope.
+* https://github.com/x42/matrixmixer.lv2 - matrixmixer.lv2 is a matrix mixer.
+* https://github.com/badosu/BadAmp - A simple amplifier LV2 plugin.
+* https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
+* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
+* https://github.com/Houston4444/plujain-plugins - utility LV2 plugins.
+* https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
+* https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
+
+### LV2 metering/visuals
+* [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
+* [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
+* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
+* [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
+* [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
+* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
+* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
+
+### MIDI
+* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
+* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+
+### Sampler
+* [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
+* [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
+* [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
+* [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
+* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
+* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
+* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer
+* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
+
+### Tools
+* https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
+  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
+* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
+* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
+* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin.
+
+
 ## Development and specs
 * [Developing](http://lv2plug.in/pages/developing.html)
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html)
@@ -167,82 +240,11 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
-## LV2 tools
-* https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
-  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
-* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
-* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
-* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin.
-
 ## Guides
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
-
-## Examples
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
-* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
-* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
-* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
-* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
-* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
-* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
-* [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
-* https://wiki.linuxaudio.org/apps/all/lv2
-* https://wiki.thingsandstuff.org/Effects etc.
-
-Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
-
-### LV2 audio mixers
-* https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
-* [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
-* [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
-* https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
-* https://github.com/sonejostudios/StereoKnot - Simple Stereo Through with Volume Slider.
-* https://github.com/sonejostudios/AudioThrough16 - very simple 16-channel audio through.
-* https://github.com/sonejostudios/StereoSwitch - stereo switch (send stereo signal to output A or to output B).
-* https://github.com/sonejostudios/ABswitchStereo - Stereo source comparison tool.
-* https://github.com/sonejostudios/Mixer4x - A simple 4-channel stereo mixer.
-* https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
-* https://github.com/sonejostudios/XYMatrix - XY Surround Matrix for one Source (Mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
-* https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
-* https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
-* https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
-* https://github.com/x42/mixtri.lv2 - a matrix mixer and trigger processor intended to be used with the oscilloscope.
-* https://github.com/x42/matrixmixer.lv2 - matrixmixer.lv2 is a matrix mixer.
-* https://github.com/badosu/BadAmp - A simple amplifier LV2 plugin.
-* https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
-* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
-* https://github.com/Houston4444/plujain-plugins - utility LV2 plugins.
-* https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
-* https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
-
-### LV2 metering/visuals
-* [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
-* [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
-* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
-* [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
-* [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
-* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
-* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
-
-### MIDI
-* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
-* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
-* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
-
-### Sampler
-* [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
-* [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
-* [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
-* [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
-* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
-* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
-* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer
-* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
 ## Testing
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
