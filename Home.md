@@ -13,7 +13,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 ## LV2 hosts
 ### Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
-  * [jalv_select](https://github.com/brummer10/jalv_select)
+  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
@@ -214,8 +214,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### MIDI
-* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement
-* https://github.com/metachronica/audio-dsp-midi-trigger - LV2 plugin which generates MIDI notes by detected audio signal peaks.
+* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
+* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
