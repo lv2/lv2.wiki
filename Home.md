@@ -145,7 +145,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
-* [LV2 Core](http://lv2plug.in/ns/lv2core) - the main LV2 spec document
+* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 spec document
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
