@@ -76,7 +76,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
 
-### LV2 audio mixers
+### Volume mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
 * [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
@@ -100,7 +100,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 
-### LV2 metering/visuals
+### Metering/visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
 * [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
 * [x42 Meters)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
