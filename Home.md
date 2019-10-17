@@ -48,7 +48,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 
-### Audio and video editing / processing
+### Audio & video editing / processing
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
