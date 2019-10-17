@@ -33,11 +33,11 @@ This collection of links relating to LV2 is a living document, a work in progres
 ### DAW / 'groovebox'
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
-* [MusE](http://muse-sequencer.org/) - a MIDI/Audio sequencer with recording and editing capabilities.
+* [MusE](http://muse-sequencer.org) - a MIDI/Audio sequencer with recording and editing capabilities.
 * [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
-* [Traverso-DAW](https://traverso-daw.org/) - a digital audio workstation designed to be an extension of your creativity and workflow.
+* [Traverso-DAW](https://traverso-daw.org) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
-* [gsequencer](https://github.com/gsequencer/gsequencer/blob/de9d0c3a46b4f3b8da901a0508ba2cd50d0d7728/ags/plugin/ags_lv2_manager.c) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
+* [gsequencer](https://github.com/gsequencer/gsequencer) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
 * Any DAW that supports VST2 by using Carla as a plugin
 * Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst)
 
@@ -45,11 +45,11 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
-* [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
+* [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 
 ### Audio and video editing / processing
-* [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
+* [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
 
@@ -58,16 +58,15 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
-* [Zynthian](http://zynthian.org/) ([GitHub](https://github.com/zynthian/zynthian-sys))
+* [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
 
 
-## Tools
+## Command-line tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
-* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 
 
-## Examples
+## LV2 plugins
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
@@ -110,11 +109,11 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### LV2 metering/visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
 * [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
-* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
-* [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
+* [x42 Meters)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
+* [x42 Scope)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
-* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
+* [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### MIDI
 * [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
@@ -132,17 +131,24 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
 ### Tools
-* https://github.com/OpenMusicKontrollers/moony.lv2 - Realtime Lua as programmable glue in LV2.
+* https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
+* https://github.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
 * https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
-* https://github.com/OpenMusicKontrollers/vm.lv2 - A programmable virtual machine LV2 plugin.
+* https://github.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
 
 
-## Development and specs
+## Development
 * [Developing](http://lv2plug.in/pages/developing.html)
-* [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html)
-* [LV2 Core](http://lv2plug.in/ns/lv2core)
+* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
+* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
+* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
+
+## Specifications
+* [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
+* [LV2 Core](http://lv2plug.in/ns/lv2core) - the main LV2 spec document
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
@@ -171,7 +177,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
 * [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
 * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
-* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
+* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
 
 ### UI
 * [Parameters](http://lv2plug.in/ns/ext/parameters) - vocabulary of common parameters used to assign meaning to controls.
@@ -187,6 +193,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
+
 
 ## Libraries
 ### C
@@ -240,14 +247,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
-## Guides
-* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
-* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
-* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
-* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
 ## Testing
-* https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
 * https://github.com/jpcima/lv2-plugin-checker
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
@@ -256,7 +257,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
-
+* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 
 ## Further tools
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
