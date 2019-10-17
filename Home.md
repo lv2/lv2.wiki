@@ -25,6 +25,7 @@ This collection of links relating to LV2 is a living document, a work in progres
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
+* https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pure Data.
 
 ### DAW / 'groovebox'
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
@@ -46,7 +47,6 @@ This collection of links relating to LV2 is a living document, a work in progres
 
 ### Sampler
 * [LinuxSampler](https://www.linuxsampler.org) - audio sampler with high stability, efficiency and very low latency
-* https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pd.
 
 ### Video
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
@@ -74,7 +74,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [Modules](http://lv2plug.in/doc/html/modules.html) - list of all LV2 Modules.
   * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
   * [Date Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
-  * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files
+  * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of files.
 * [Specifications](http://lv2plug.in/ns)
   * [LV2](http://lv2plug.in/ns/lv2core) - core
   * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
@@ -175,6 +175,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
 * https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+* [caps-lv2](https://github.com/moddevices/caps-lv2) -  LV2 port for the CAPS Audio Plugin Suit
+* [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
@@ -214,6 +216,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### MIDI
+* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement
 * https://github.com/metachronica/audio-dsp-midi-trigger - LV2 plugin which generates MIDI notes by detected audio signal peaks.
 
 ## Testing
