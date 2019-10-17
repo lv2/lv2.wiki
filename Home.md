@@ -86,19 +86,17 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
 * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
 
-### Plugin options
-* [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
-* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
-
 ### State
+* [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
 * [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and possibly other state, can be thought of as a plugin template or overlay.
 * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
 * [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers)
 
-### Ports
-* [Port Properties](http://lv2plug.in/ns/ext/port-props) - metadata vocabulary describing how a plugin can be controlled.
-* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - defines rsz:resize feature to allow plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
+### Buffers and ports
+* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
+* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
+* [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
 * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
 * [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
 
@@ -111,7 +109,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread
 
 ### Further Extensions
-* [MOD](http://moddevices.com/ns/mod) - Properties for describing MOD Devices related data.
+* [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
 
 ### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
