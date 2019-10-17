@@ -82,13 +82,13 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
   * [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
   * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
-  * [Parameters](http://lv2plug.in/ns/ext/parameters) - common metadata parameters used to assign meaning to controls.
+  * [Parameters](http://lv2plug.in/ns/ext/parameters) - metadata vocabulary of common parameters used to assign meaning to controls.
   * [Data Access](http://lv2plug.in/ns/ext/data-access) - access to LV2_Descriptor::extension_data().
   * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
     * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
   * [Port Properties](http://lv2plug.in/ns/ext/port-props) - metadata vocabulary describing how a plugin can be controlled.
-  * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - allows plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
+  * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - defines rsz:resize feature to allow plugins to dynamically resize their output port buffers, and properties describing the space required for a port buffer for static use in data files.
   * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
   * [Morph](http://lv2plug.in/ns/ext/morph) - defines port types morph:MorphPort and morph:AutoMorphPort, the latter of which may automatically change type when the former is changed.
   * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
