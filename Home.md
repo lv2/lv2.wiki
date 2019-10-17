@@ -104,12 +104,13 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ## Libraries
 ### C
 * [LV2](https://gitlab.com/lv2/lv2) - "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins. Building and installation requires only Python 2.6.  Building the documentation requires Doxygen."
-* [Lilv](http://drobilla.net/software/lilv)
+* [Lilv](http://drobilla.net/software/lilv) - host library.
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
-* [Suil](https://drobilla.net/software/suil) - lightweight C library for loading and wrapping LV2 plugin UIs.
-* [Sord](https://drobilla.net/software/sord) - lightweight C library for storing RDF data in memory.
-* [Serd](https://drobilla.net/software/serd) - lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
+* [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
+* [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
+* [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
+* [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle
 * [props.lv2](https://github.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
 * [timely.lv2](https://github.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 * [osc.lv2](https://github.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
@@ -127,9 +128,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv
 
 ## GUI toolkits, etc.
-* http://lv2plug.in/ns/extensions/ui
+* See the UI module link in Specifications above.
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
-* https://drobilla.net/software/pugl - a minimal portable API for OpenGL GUIs
+* [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces
@@ -145,7 +146,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language.
   * [LAC 2016: Plugin Programming with Faust](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
-* https://github.com/x37v/pdlv2 - turns Pure Data patches into lv2 plugins.
+* https://github.com/x37v/pdlv2 - turns Pure Data patches into LV2 plugins.
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
 
@@ -167,8 +168,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
-* [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
-* https://github.com/brummer10/screcord.lv2 - a LV2 capture plugin.
+* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
+* https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
 * https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
 * https://wiki.linuxaudio.org/apps/all/lv2
@@ -201,13 +202,13 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 
 ### LV2 metering/visuals
-* [K-Meter](http://www.mzuther.de/en/software/kmeter) - Implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
+* [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications.K-Meter supports mono, stereo and 5.1 surround sound signals. All meters have been thoroughly validated. The average meter reads either RMS levels or ITU BS.1770-1 loudness weighted levels.
 * [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
-* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - a collection of audio-level meters with GUI in LV2 plugin format.
+* [x42 Meters (meters.lv2)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
 * [x42 Oscilloscope (sisco.lv2)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
-* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - Real-time 2D spectrogram plugin (LV2, VST and Jack).
-* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - An musical instrument tuner with strobe characteristics in LV2 plugin format.
+* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
+* [x42 Instrument Tuna.lv2](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### MIDI
 * https://github.com/metachronica/audio-dsp-midi-trigger - LV2 plugin which generates MIDI notes by detected audio signal peaks.
@@ -216,12 +217,12 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
 * https://github.com/jpcima/lv2-plugin-checker
-* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - Check whether a given LV2 plugin is up to the specification.
+* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
 * https://github.com/moddevices/lv2bm - a benchmark tool for LV2 plugins, it was inspired in the lv2bench of lilv utils and the Torture tester.
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
-* https://github.com/ventosus/customui.lv2 - Plugin to test custom LV2 UI.
-* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (pugl).
+* https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
+* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
 
 
 ## Further tools
