@@ -25,7 +25,7 @@ This collection of links relating to LV2 is a living document, a work in progres
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
-* https://bitbucket.org/agraef/pd-lv2plugin - An LV2 plugin host for Pure Data.
+* [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - An LV2 plugin host for Pure Data.
 
 ### DAW / 'groovebox'
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
