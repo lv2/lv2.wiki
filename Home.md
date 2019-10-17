@@ -1,6 +1,6 @@
-This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change.
+This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
 
-## General
+## Introduction
 * [LV2 homepage](http://lv2plug.in)
   * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
@@ -59,12 +59,6 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
-
-
-## Command-line tools
-* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
-* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
-
 
 ## LV2 plugins
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
@@ -138,6 +132,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
 * https://github.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
 
+## Command-line tools
+* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
+* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 
 ## Development
 * [Developing](http://lv2plug.in/pages/developing.html)
