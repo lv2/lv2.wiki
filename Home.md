@@ -45,10 +45,7 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Audacity](https://sourceforge.net/projects/audacity/) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 
-### Sampler
-* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency
-
-### Video
+### Audio and video editing / processing
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
@@ -218,6 +215,16 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### MIDI
 * [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement
 * https://github.com/metachronica/audio-dsp-midi-trigger - LV2 plugin which generates MIDI notes by detected audio signal peaks.
+
+### Sampler
+* [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
+* [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
+* [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
+* [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
+* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
+* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
+* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer
+* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
 ## Testing
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
