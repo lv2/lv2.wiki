@@ -79,15 +79,15 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 
 ### Data
+* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
 * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
 * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
-* [Time](http://lv2plug.in/ns/ext/time) - vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
-* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
 
 ### State
-* [Options](http://lv2plug.in/ns/ext/options) -  allows hosts to configure plugins.
+* [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
 * [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and possibly other state, can be thought of as a plugin template or overlay.
 * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
