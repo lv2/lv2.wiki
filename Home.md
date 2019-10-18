@@ -28,7 +28,8 @@ This collection of links relating to LV2 is a living document, a work in progres
 * [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
-* [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - An LV2 plugin host for Pure Data.
+  * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - 5m overview video
+* [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
 
 ### DAW / 'groovebox'
 * [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
