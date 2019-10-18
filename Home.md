@@ -141,6 +141,11 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 
+### Sequencer
+* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com
+* [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer
+* [Mod Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
+
 ### Control
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
 
@@ -247,7 +252,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
 
 ### Pure
+* https://github.com/agraef/pure-lang/tree/master/pure-lv2
+  * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv
+
 
 ## GUI toolkits, etc.
 * See the UI module link in Specifications above.
