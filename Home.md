@@ -81,16 +81,16 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Volume mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
-* [x42 Balance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
-* [x42 Stereo Route.lv2](http://x42-plugins.com/x42/x42-stereoroute)
+* [x42/blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
+* [x42/stereoroute.lv2](http://x42-plugins.com/x42/x42-stereoroute) - versatile stereo to mono downmix utility.
 * https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
-* https://github.com/sonejostudios/StereoKnot - Simple Stereo Through with Volume Slider.
+* https://github.com/sonejostudios/StereoKnot - simple stereo through with volume slider.
 * https://github.com/sonejostudios/AudioThrough16 - very simple 16-channel audio through.
 * https://github.com/sonejostudios/StereoSwitch - stereo switch (send stereo signal to output A or to output B).
 * https://github.com/sonejostudios/ABswitchStereo - Stereo source comparison tool.
-* https://github.com/sonejostudios/Mixer4x - A simple 4-channel stereo mixer.
+* https://github.com/sonejostudios/Mixer4x - simple 4-channel stereo mixer.
 * https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
-* https://github.com/sonejostudios/XYMatrix - XY Surround Matrix for one Source (Mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
+* https://github.com/sonejostudios/XYMatrix - XY surround matrix for one source (mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
 * https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
 * https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
 * https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
