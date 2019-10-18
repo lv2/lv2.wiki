@@ -124,7 +124,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Processing
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
-* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+* https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
+* https://github.com/sjaehn/BShapr - beat / envelope shaper.
+* https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
+* https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -145,6 +148,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com
 * [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer
 * [Mod Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
+* https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator
 
 ### Control
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
