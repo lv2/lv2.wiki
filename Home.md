@@ -61,20 +61,22 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
 
 ## LV2 plugins
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
-* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
-* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - Simple amplifier.
-* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
-* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
-* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
+### Collections and listings
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
+* https://github.com/ssj71/infamousPlugins
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
+
+### Examples
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
+* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
+  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go
+* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
+* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 
 ### Volume mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
@@ -109,10 +111,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
-### MIDI
-* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
-* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
-* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+### Recording
+* https://github.com/brummer10/screcord.lv2 - an LV2 capture plugin.
+
+### Synthesis
+* https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
+
+### Processing
+* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
+* https://github.com/nilninull/bs2b-lv2 -  Bauer stereophonic-to-binaural DSP library.
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -124,10 +131,19 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
+### MIDI
+* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
+* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+
+### Control
+* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
+
 ### Tools
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
 * https://github.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
+  * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 * https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
 * https://github.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
@@ -208,12 +224,22 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### C++
 * [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
+* https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library
 
 ### C#
 * https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
 
 ### Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
+* https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard
+* https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple
+
+### Go
+* https://github.com/lvtk/go - LV2 related Go bindings and packages
+* https://github.com/lvtk/go-lv2 - Go bindings for LV2
+
+### OCaml
+* https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
 
 ### Pure
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv
@@ -222,6 +248,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * See the UI module link in Specifications above.
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
+* https://github.com/x42/robtk - robin's LV2 UI ToolKit
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces
@@ -243,6 +270,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
+  * https://github.com/lvtk/jlv2 - pre alpha.
 
 
 ## Testing
@@ -258,6 +286,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ## Further tools
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
+* https://github.com/nettings/lv2rdf2html - Automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
 
 * https://github.com/moddevices/python-rdfmodel - Library to extract structured data from LV2 TTL files
 
