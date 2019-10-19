@@ -116,8 +116,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam
 
-### Synthesis
+### Synthesis & Voltage Control & Control
 * https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
+* https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
+* https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
+* http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
+* https://github.com/x42/controlfilter.lv2 - filter/process Control Parameters, intended to be used with modular synthesizers.
+* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
+* http://drobilla.net/software/blop-lv2
+* http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
 
 ### Metronome
 * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
@@ -136,19 +143,20 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
 * [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
 * [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
-* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer
+* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
 ### MIDI
 * [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+* https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
 
 ### Sequencer
-* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com
-* [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer
-* [Mod Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
-* https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator
+* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
+* [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer.
+* [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
+* https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
 
 ### Control
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
