@@ -16,7 +16,7 @@ This collection of links relating to LV2 is a living document, a work in progres
   * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
-* [x42 jack wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
+* [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
 * https://github.com/adsr/lv2h
 
@@ -63,6 +63,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ## LV2 plugins
 ### Collections and listings
+* [DISTRHO Ports](https://distrho.sourceforge.io/ports.php)
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
 * https://github.com/ssj71/infamousPlugins
@@ -116,8 +117,12 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam
 
-### Synthesis & Voltage Control & Control
+### Metronome
+* [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
+
+### Modular Synthesis
 * https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
+* https://github.com/x42/testsignal.lv2
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
@@ -126,8 +131,21 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * http://drobilla.net/software/blop-lv2
 * http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
 
-### Metronome
-* [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
+### Synthesis
+* [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/)
+* [Helm](https://tytel.org/helm/)
+* [Surge](https://surge-synthesizer.github.io/)
+* [synthv1](https://synthv1.sourceforge.io/) - an old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
+* [padthv1](https://padthv1.sourceforge.io/)
+* [Sorcer](http://openavproductions.com/sorcer/)
+* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator
+* [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator
+* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth
+* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN
+* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip
+* https://github.com/falkTX/Paraphrasis - spectral modeling synthesizer.
+* https://github.com/milasudril/happychords - for producing electronic dance hooks.
+* https://github.com/magnusjonsson/qin - for synthesizing plucking and striking sounds.
 
 ### Processing
 * https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
@@ -147,7 +165,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
 ### MIDI
-* [x42 Audio to MIDI, Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* [x42/onsettrigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 * https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
