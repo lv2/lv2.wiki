@@ -132,6 +132,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
 
 ### Synthesis
+* https://github.com/x42/gmsynth.lv2 - a General MIDI Sample Player Plugin.
 * [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/)
 * [Helm](https://tytel.org/helm/)
 * [Surge](https://surge-synthesizer.github.io/)
@@ -148,11 +149,17 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/magnusjonsson/qin - for synthesizing plucking and striking sounds.
 
 ### Processing
-* https://github.com/kronihias/ambix - cross-platform Ambisonic VST, LV2 plug-ins.
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
+* [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2
+* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
+* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
+* [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
+* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
+* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
+* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - No Frills - Zero Latency Convolution Engine
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -160,12 +167,20 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
 * [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
 * [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
-* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
 * [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
+### SoundFonts & samples banks
+* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
+* [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
+* https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
+* [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - acts as a MIDI-controllable sampler. It is best suited for drum samples, and supports Hydrogen drum kits.
+* https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
+* https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
+* [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
+
 ### MIDI
-* [x42/onsettrigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 * https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
@@ -176,17 +191,22 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
 * https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
 
+### Tempo
+* https://git.open-music-kontrollers.ch/lv2/link.lv2
+
 ### Control
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
+* [Router](https://open-music-kontrollers.ch/lv2/router/#) - 
+an atom/audio/CV router LV2 plugin bundle
 
 ### Tools
 * https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
 * https://github.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
   * https://github.com/SpotlightKid/moony-lv2-scripts
-* https://github.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
-* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
-* https://github.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
+* https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
+* https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
+* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
 
 ## Command-line tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
@@ -206,9 +226,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
-### Plugin files
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
+### Plugin bundles & path
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
+* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
 ### Data
 * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
@@ -216,6 +236,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
 * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+  * https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2 - General purpose LV2 atom forge serializer.
+  * https://gitlab.com/OpenMusicKontrollers/netatom.lv2 - Utility header for (de)serializing LV2 atoms in binary form.
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
 ### State
@@ -223,7 +245,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
 * [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and possibly other state, can be thought of as a plugin template or overlay.
 * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
-* [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers)
+* [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
+  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
 
 ### Buffers and ports
 * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
@@ -242,6 +265,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Further Extensions
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
+* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
+* [https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/ canvas.lv2] - LV2 canvas extension
 
 ### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
@@ -292,6 +317,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
+* https://gitlab.com/OpenMusicKontrollers/widgets.lv2 - LV2 widgets plugins
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces
@@ -306,8 +332,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
-* https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the Faust programming language.
-  * [LAC 2016: Plugin Programming with Faust](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
+* https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the FAUST programming language.
+  * [LAC 2016: Plugin Programming with FAUST](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into LV2 plugins.
 * https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
