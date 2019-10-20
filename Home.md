@@ -1,4 +1,4 @@
-This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. Link order and formatting to be revised. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
+This collection of links relating to LV2 is a living document; an incomplete work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. Link order and formatting to be revised. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
 
 ## Introduction
 * [LV2 homepage](http://lv2plug.in)
