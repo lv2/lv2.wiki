@@ -75,6 +75,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://wiki.thingsandstuff.org/Effects etc.
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
+
 ### Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * [x42/blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
@@ -223,6 +224,7 @@ an atom/audio/CV router LV2 plugin bundle
 * https://github.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
   * https://github.com/SpotlightKid/moony-lv2-scripts
+* https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
 * https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 * https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
 * https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
