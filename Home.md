@@ -118,6 +118,21 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam
 
+### Processing
+* https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
+* [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2
+* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
+* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
+* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
+* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - No Frills - Zero Latency Convolution Engine.
+* [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
+* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
+* https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
+* https://github.com/sjaehn/BShapr - beat / envelope shaper.
+* https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
+* https://github.com/dsheeler/harmonizer.lv2 - LV2 note detection using aubio.
+* https://github.com/blablack/deteriorate-lv2 - A set of plugins to deteriorate the sound quality.
+
 ### Metronome
 * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
 
@@ -142,7 +157,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Sorcer](http://openavproductions.com/sorcer/)
 * https://github.com/nicoroulet/RaffoSynth - Minimoog emulator
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator
-* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth
 * https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip
 * https://github.com/falkTX/Paraphrasis - spectral modeling synthesizer.
@@ -151,20 +165,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model
 * https://github.com/Themaister/airsynth - a simple polyphonic softsynth
 
-### Processing
-* https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
-* [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2
-* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
-* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
-* https://github.com/sjaehn/BShapr - beat / envelope shaper.
-* https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
-* https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
-* [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
-* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
-* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
-* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - No Frills - Zero Latency Convolution Engine
-* https://github.com/dsheeler/harmonizer.lv2 - LV2 note detection using aubio
-* https://github.com/blablack/deteriorate-lv2 - A set of plugins to deteriorate the sound quality.
+### Drum synth
+* https://github.com/geontime/geonkick - percussion synthesizer.
+* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
