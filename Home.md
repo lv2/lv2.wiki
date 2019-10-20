@@ -22,24 +22,24 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 ### Routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - talk by David Robillard
-* [Carla](https://github.com/falkTX/Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
-  * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho
-* [Synthpod](https://github.com/OpenMusicKontrollers/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
+* [Carla](https://kx.studio/Applications:Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
+  * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho.
+* [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - 5m overview video
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
 
 ### DAW / 'groovebox'
-* [Ardour](https://github.com/Ardour/ardour) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
+* [Ardour](https://ardour.org/) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
 * [MusE](http://muse-sequencer.org) - a MIDI/Audio sequencer with recording and editing capabilities.
 * [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
 * [Traverso-DAW](https://traverso-daw.org) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
-* [gsequencer](https://github.com/gsequencer/gsequencer) - Advanced Gtk+ Sequencer, play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
-* Any DAW that supports VST2 by using Carla as a plugin
-* Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst)
+* [Advanced Gtk+ Sequencer](http://www.nongnu.org/gsequencer/) - play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
+* Any DAW that supports VST2 by using Carla as a plugin.
+* Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst).
 
 ### Audio editing / processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
@@ -220,8 +220,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 an atom/audio/CV router LV2 plugin bundle
 
 ### Tools
-* https://github.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
-* https://github.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
+* https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
+* https://gitlab.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
   * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
@@ -244,23 +244,22 @@ an atom/audio/CV router LV2 plugin bundle
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
-  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go
+  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go.
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
-
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 spec document
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
-* [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
-* [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
 ### Plugin bundles & path
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
 ### Data
+* [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
+* [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
 * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
 * [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
@@ -270,6 +269,13 @@ an atom/audio/CV router LV2 plugin bundle
   * https://gitlab.com/OpenMusicKontrollers/netatom.lv2 - Utility header for (de)serializing LV2 atoms in binary form.
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
+### Buffers and ports
+* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
+* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
+* [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
+* [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
+* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
+
 ### State
 * [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
@@ -278,29 +284,22 @@ an atom/audio/CV router LV2 plugin bundle
 * [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
   * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
 
-### Buffers and ports
-* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
-* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
-* [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
-* [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
-* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
-
 ### UI
 * [Parameters](http://lv2plug.in/ns/ext/parameters) - vocabulary of common parameters used to assign meaning to controls.
 * [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
-* [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions
+* [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions.
 
 ### Processing
-* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread
+* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
 
 ### Further Extensions
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
-* https://github.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
-* [https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/ canvas.lv2] - LV2 canvas extension
+* https://gitlab.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
+* [https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/ OMK canvas.lv2] - LV2 canvas extension.
 
 ### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
-* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects
+* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
 
 
 ## Libraries
@@ -312,10 +311,10 @@ an atom/audio/CV router LV2 plugin bundle
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
 * [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
-* [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle
-* [props.lv2](https://github.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
-* [timely.lv2](https://github.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
-* [osc.lv2](https://github.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
+* [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
+* [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
+* [timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
+* [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 
 ### C++
 * [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
@@ -328,20 +327,20 @@ an atom/audio/CV router LV2 plugin bundle
 
 ### Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
-* https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard
-* https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple
+* https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
+* https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple.
 
 ### Go
-* https://github.com/lvtk/go - LV2 related Go bindings and packages
-* https://github.com/lvtk/go-lv2 - Go bindings for LV2
+* https://github.com/lvtk/go - LV2 related Go bindings and packages.
+* https://github.com/lvtk/go-lv2 - Go bindings for LV2.
 
 ### OCaml
 * https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
 
 ### Pure
-* https://github.com/agraef/pure-lang/tree/master/pure-lv2
+* https://github.com/agraef/pure-lang/tree/master/pure-lv2 - generic LV2 plugin wrapper for Pure.
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
-* https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv
+* https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
 
 ## GUI toolkits, etc.
