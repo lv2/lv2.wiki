@@ -250,14 +250,16 @@ an atom/audio/CV router LV2 plugin bundle
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
-* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 spec document
+* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 
-### Plugin bundles & path
-* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
-### Data
+### Plugin location & bundles
+* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
+* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
+* .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
+
+### Data & messages
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
@@ -269,7 +271,7 @@ an atom/audio/CV router LV2 plugin bundle
   * https://gitlab.com/OpenMusicKontrollers/netatom.lv2 - Utility header for (de)serializing LV2 atoms in binary form.
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
-### Buffers and ports
+### Buffers & ports
 * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
 * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
 * [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
