@@ -60,6 +60,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
+* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/)
 
 ## LV2 plugins
 ### Collections and listings
@@ -146,7 +147,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip
 * https://github.com/falkTX/Paraphrasis - spectral modeling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
-* https://github.com/magnusjonsson/qin - for synthesizing plucking and striking sounds.
+* https://github.com/magnusjonsson/qin - for plucking and striking sounds.
+* https://github.com/timowest/flute-lv2 - waveguide based physical flute model
+* https://github.com/Themaister/airsynth - a simple polyphonic softsynth
 
 ### Processing
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
@@ -160,6 +163,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
 * [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - No Frills - Zero Latency Convolution Engine
+* https://github.com/dsheeler/harmonizer.lv2 - LV2 note detection using aubio
+* https://github.com/blablack/deteriorate-lv2 - A set of plugins to deteriorate the sound quality.
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -182,8 +187,13 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
+* [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/)
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+* [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - Rule based MIDI mapper plugin
 * https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
+* https://github.com/morbidrsa/humanizer.lv2 - A Simple MIDI Humanizer LV2 Plugin
+* https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
+* https://github.com/johanberntsson/simple-arpeggiator-lv2
 
 ### Sequencer
 * [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
@@ -191,7 +201,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
 * https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
 
-### Tempo
+### Clock & tempo
+* https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
 * https://git.open-music-kontrollers.ch/lv2/link.lv2
 
 ### Control
@@ -352,6 +363,7 @@ an atom/audio/CV router LV2 plugin bundle
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
+* https://github.com/x42/mididebug.lv2 - MIDI Message Generator
 
 ## Further tools
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
