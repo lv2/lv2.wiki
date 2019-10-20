@@ -1,4 +1,4 @@
-This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
+This collection of links relating to LV2 is a living document, a work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. Link order and formatting to be revised. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
 
 ## Introduction
 * [LV2 homepage](http://lv2plug.in)
@@ -18,7 +18,6 @@ This collection of links relating to LV2 is a living document, a work in progres
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
-* https://github.com/adsr/lv2h
 
 ### Routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
@@ -65,22 +64,17 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 ## LV2 plugins
 ### Collections and listings
 * [DISTRHO Ports](https://distrho.sourceforge.io/ports.php)
-* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
+* [x42-plugins](http://x42-plugins.com/x42/)
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
+* https://github.com/zamaudio/zam-plugins
 * https://github.com/ssj71/infamousPlugins
+* https://github.com/ssj71/rkrlv2
+* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
+* https://github.com/moddevices/tap-lv2 - port of the TAP (Tom's Audio Processing) plugins.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
-
-### Code examples
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
-* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
-  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go
-* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
-
 ### Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * [x42/blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
@@ -132,11 +126,18 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/dsheeler/harmonizer.lv2 - LV2 note detection using aubio.
 * https://github.com/blablack/deteriorate-lv2 - A set of plugins to deteriorate the sound quality.
+* https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
+* https://github.com/Anchakor/ir.lv2  - Impulse response (convolution) plugin (for reverb and cabinet simulation).
+* https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
+
+### Denoise
+* https://github.com/lucianodato/noise-repellent - broadband noise reduction.
+* https://github.com/lucianodato/speech-denoiser - speech denoise based on RNNoise library.
 
 ### Metronome
 * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
 
-### Modular Synthesis
+### Modular synthesis
 * https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
 * https://github.com/x42/testsignal.lv2
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
@@ -155,15 +156,16 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [synthv1](https://synthv1.sourceforge.io/) - an old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
 * [padthv1](https://padthv1.sourceforge.io/)
 * [Sorcer](http://openavproductions.com/sorcer/)
-* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator
-* [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator
-* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN
-* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip
+* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
+* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator.
+* [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
+* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
+* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
 * https://github.com/falkTX/Paraphrasis - spectral modeling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
-* https://github.com/timowest/flute-lv2 - waveguide based physical flute model
-* https://github.com/Themaister/airsynth - a simple polyphonic softsynth
+* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
+* https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
 
 ### Drum synth
 * https://github.com/geontime/geonkick - percussion synthesizer.
@@ -186,6 +188,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
 * https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
+
+### Looping
+* #https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
 
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
@@ -232,6 +237,15 @@ an atom/audio/CV router LV2 plugin bundle
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
+
+### Code examples
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
+* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
+  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go
+* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
+* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
+
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
@@ -303,7 +317,9 @@ an atom/audio/CV router LV2 plugin bundle
 
 ### C++
 * [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
-* https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library
+* https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
+* https://github.com/adsr/lv2h
+* https://github.com/harryhaaren/Lv2Host - simple class that will load a LV2 plugin.
 
 ### C#
 * https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
@@ -367,6 +383,7 @@ an atom/audio/CV router LV2 plugin bundle
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * https://github.com/x42/mididebug.lv2 - MIDI Message Generator
+* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting 
 
 ## Further tools
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
