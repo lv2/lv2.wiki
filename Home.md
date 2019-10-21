@@ -350,12 +350,28 @@ an atom/audio/CV router LV2 plugin bundle
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
-* https://gitlab.com/OpenMusicKontrollers/widgets.lv2 - LV2 widgets plugins
+* [OpenAV AVTK](http://openavproductions.com/avtk/)
+* [MRuby-Zest](https://github.com/mruby-zest)
+  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-
+* https://github.com/vurtun/nuklear - A single-header ANSI C gui library
+  * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about/ - Example LV2 plugin bundle for the nuklear GUI
+mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
+* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
+* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
+* [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
+* https://github.com/geontime/redkite - small GUI toolkit, used by Geonkick
+* https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL
+* [Yue](https://libyue.com/) - library for creating native cross-platform GUI apps.
+* [LittlevGL](https://littlevgl.com/) -  embedded GUI Library
+* [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
+* https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
+* https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
-* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces
-* [MRuby-Zest](https://github.com/mruby-zest)
-  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
+* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
+
+* [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
+* [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
