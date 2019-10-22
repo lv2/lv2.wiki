@@ -4,7 +4,8 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [LV2 homepage](http://lv2plug.in)
   * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
-* [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video
+* [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video 
+* [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview
 
 ## Developer and user communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
@@ -254,7 +255,7 @@ an atom/audio/CV router LV2 plugin bundle
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 
 
-### Plugin location & bundles
+### Plugin bundles & paths
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
