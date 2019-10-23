@@ -100,6 +100,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Houston4444/plujain-plugins - utility LV2 plugins.
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
+* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 
 ### Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
@@ -114,28 +115,31 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam
 
-### Processing
+### Feature detection
+* https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
+
+### Processing & FX
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
-* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
-* [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
-* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/jeremysalwen/Stutter-LV2
-* https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 * https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
-* https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
+* https://github.com/BramGiesen/ringModulator_lv2 - A simple lv2 ringmodulator plugin
 * https://github.com/jpcima/stone-phaser - classic analog phaser effect, made with DPF and Faust
 * https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
-* https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine. 
+* https://github.com/Houston4444/plujain-ramp - rhythmic tremolo.
+* [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
+* https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
+* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
+* https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
 * [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
 * [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
 
-### EQ
+### Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
 * [EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
 * https://github.com/brummer10/GxMatchEQ.lv2 - Matching Equalizer to apply EQ curve from on source to a other source.
@@ -153,11 +157,21 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
 * https://github.com/Anchakor/ir.lv2  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
+* https://github.com/DISTRHO/MVerb
+* https://github.com/kushview/roboverb - Interstellar Reverb.
 
 ### Delay
 * https://github.com/MrBollie/bolliedelay.lv2
 * https://github.com/MrBollie/bolliedelayxt.lv2
 * [SevenDelay](https://github.com/ryukau/LV2Plugins) - 7th order lagrange fractional delay, 7 times oversampled.
+
+### Sound retainer
+* https://github.com/MrBollie/bollieretain.lv2 - sound retainer.
+
+### Chorus
+* https://github.com/Umcaruje/tfchorus - port of TF Chorus.
+* https://github.com/SpotlightKid/ykchorus - based on DSP code by Togu Audio Line (TAL).
+* https://github.com/jpcima/ensemble-chorus - digital model of electronic string ensemble chorus.
 
 ### Ambisonic
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
