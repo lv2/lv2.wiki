@@ -30,6 +30,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
+* [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.	
 
 ### DAW / 'groovebox'
 * [Ardour](https://ardour.org/) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
