@@ -286,8 +286,10 @@ an atom/audio/CV router LV2 plugin bundle
 ### Code examples
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-eg-amp](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
+* [mod-eg-amp-lv2](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
   * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go.
+* [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf)
+* [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 
@@ -337,15 +339,14 @@ an atom/audio/CV router LV2 plugin bundle
 ### Processing
 * [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
 
-### Further Extensions
+### Further extensions
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
 * https://gitlab.com/OpenMusicKontrollers/espressivo.lv2 - LV2 plugin bundle to handle expressive events.
-* [https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/ OMK canvas.lv2] - LV2 canvas extension.
+* [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
 
 ### to sort
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
-
 
 ## Libraries
 ### C
