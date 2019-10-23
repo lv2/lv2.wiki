@@ -4,8 +4,8 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [LV2 homepage](http://lv2plug.in)
   * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
-* [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video 
-* [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview
+* [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video.
+* [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview video.
 
 ## Developer and user communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
@@ -26,9 +26,9 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [Carla](https://kx.studio/Applications:Carla) - a fully-featured audio plugin host, with support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho.
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
-  * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo
+  * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
-  * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - 5m overview video
+  * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
 
 ### DAW / 'groovebox'
@@ -58,19 +58,19 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
 ### Hardware
-* [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X
-* [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
-* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/)
+* [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
+* [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
+* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
 ## LV2 plugins
 ### Collections and listings
-* [DISTRHO Ports](https://distrho.sourceforge.io/ports.php)
-* [x42-plugins](http://x42-plugins.com/x42/)
-* [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the guitarix project.
+* [DISTRHO Ports](https://distrho.sourceforge.io/ports.php) - cross-platform audio plugins.
+* [x42-plugins](http://x42-plugins.com/x42/) - professional audio processing units.
+* [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
 * https://github.com/zamaudio/zam-plugins
 * https://github.com/ssj71/infamousPlugins
-* https://github.com/ssj71/rkrlv2
-* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suit
+* https://github.com/ssj71/rkrlv2 - Rakarrack effects ported to LV2.
+* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suite.
 * https://github.com/moddevices/tap-lv2 - port of the TAP (Tom's Audio Processing) plugins.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
@@ -103,7 +103,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
-* [traKmeter](http://www.mzuther.de/en/software/trakmeter/)
+* [traKmeter](http://www.mzuther.de/en/software/trakmeter/) - loudness meter for tracking and levels (gain staging).
 * [x42 Meters)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
 * [x42 Scope)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
@@ -122,30 +122,45 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
+* https://github.com/jeremysalwen/Stutter-LV2
 * https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 * https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
 * https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
-* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
-* https://github.com/Anchakor/ir.lv2  - impulse response (convolution) plugin (for reverb and cabinet simulation).
-* https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
-* scannervibrato
 * https://github.com/jpcima/stone-phaser - classic analog phaser effect, made with DPF and Faust
 * https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine. 
 
 ### Compression etc.
-* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
-* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
+* [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
+* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
+* [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
 
 ### EQ
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
-* [Included Plugins | EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
+* [EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
+* https://github.com/brummer10/GxMatchEQ.lv2 - Matching Equalizer to apply EQ curve from on source to a other source.
 * https://github.com/QuentinFAIDIDE/FutureLowCut - Old Low-Cut LV2 Audio Filter Plugin
 * https://github.com/QuentinFAIDIDE/FutureEqualizer - equalizer with a funny harmonic boost function.
+
+### Gate
+* [abGate - LV2 Noise Gate Plugin](https://abgate.sourceforge.io/)
 
 ### Denoise
 * https://github.com/lucianodato/noise-repellent - broadband noise reduction.
 * https://github.com/lucianodato/speech-denoiser - speech denoise based on RNNoise library.
+
+### Reverb & convolution
+* https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
+* https://github.com/Anchakor/ir.lv2  - impulse response (convolution) plugin (for reverb and cabinet simulation).
+* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
+
+### Delay
+* https://github.com/MrBollie/bolliedelay.lv2
+* https://github.com/MrBollie/bolliedelayxt.lv2
+* [SevenDelay](https://github.com/ryukau/LV2Plugins) - 7th order lagrange fractional delay, 7 times oversampled.
+
+### Ambisonic
+* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 
 ### Metronome
 * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
@@ -162,19 +177,19 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
 
 ### Synthesis
-* https://github.com/x42/gmsynth.lv2 - a General MIDI Sample Player Plugin.
-* [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/)
-* [Helm](https://tytel.org/helm/)
-* [Surge](https://surge-synthesizer.github.io/)
-* [synthv1](https://synthv1.sourceforge.io/) - an old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
-* [padthv1](https://padthv1.sourceforge.io/)
-* [Sorcer](http://openavproductions.com/sorcer/)
+* https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
+* [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) - fully featured open source software synthesizer.
+* [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
+* [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
+* [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
+* [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
+* [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
 * https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
 * https://github.com/nicoroulet/RaffoSynth - Minimoog emulator.
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
 * https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
-* https://github.com/falkTX/Paraphrasis - spectral modeling synthesizer.
+* https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
@@ -182,7 +197,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Drum synth
 * https://github.com/geontime/geonkick - percussion synthesizer.
-* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth
+* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -203,7 +218,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
 
 ### Looping
-* #https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
+* https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
 
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
