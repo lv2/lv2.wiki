@@ -58,7 +58,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
 ### Hardware
-* [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page)
+* [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys))
 * [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/)
 
@@ -116,21 +116,32 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Processing
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
-* [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
-* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
-* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
-* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - No Frills - Zero Latency Convolution Engine.
 * [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
-* https://github.com/dsheeler/harmonizer.lv2 - LV2 note detection using aubio.
-* https://github.com/blablack/deteriorate-lv2 - A set of plugins to deteriorate the sound quality.
+* https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
+* https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
 * https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
-* https://github.com/Anchakor/ir.lv2  - Impulse response (convolution) plugin (for reverb and cabinet simulation).
+* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
+* https://github.com/Anchakor/ir.lv2  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
+* scannervibrato
+* https://github.com/jpcima/stone-phaser - classic analog phaser effect, made with DPF and Faust
+* https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
+* https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine. 
+
+### Compression etc.
+* [x42 Compressor.lv2](http://x42-plugins.com/x42/x42-compressor) - a dynamic audio range compressor inspired by Adriaensen's zita-dc1.
+* [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - a look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
+
+### EQ
+* [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
+* [Included Plugins | EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
+* https://github.com/QuentinFAIDIDE/FutureLowCut - Old Low-Cut LV2 Audio Filter Plugin
+* https://github.com/QuentinFAIDIDE/FutureEqualizer - equalizer with a funny harmonic boost function.
 
 ### Denoise
 * https://github.com/lucianodato/noise-repellent - broadband noise reduction.
@@ -239,6 +250,7 @@ an atom/audio/CV router LV2 plugin bundle
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+* https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
 ### Code examples
