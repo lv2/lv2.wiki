@@ -294,6 +294,9 @@ an atom/audio/CV router LV2 plugin bundle
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
+* https://gitlab.com/gabrbedd/lv2-amp-example-c
+* https://gitlab.com/gabrbedd/lv2-amp-example-cpp
+* https://gitlab.com/gabrbedd/lv2-sampler-example
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
