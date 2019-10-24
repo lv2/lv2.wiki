@@ -245,6 +245,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/morbidrsa/humanizer.lv2 - A Simple MIDI Humanizer LV2 Plugin
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
+* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
 
 ### Sequencer
 * [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
