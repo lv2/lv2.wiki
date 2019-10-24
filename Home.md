@@ -87,10 +87,41 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
 
+### Tools
+* https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
+* https://gitlab.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
+  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
+  * https://github.com/SpotlightKid/moony-lv2-scripts
+* https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
+* https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
+* https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
+* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
+
+### Clock & tempo
+* https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
+* https://git.open-music-kontrollers.ch/lv2/link.lv2
 
 ### Control & CV
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
 * [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle
+
+### MIDI
+* [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
+* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
+* [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/)
+* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
+* [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - Rule based MIDI mapper plugin
+* https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
+* https://github.com/morbidrsa/humanizer.lv2 - A Simple MIDI Humanizer LV2 Plugin
+* https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
+* https://github.com/johanberntsson/simple-arpeggiator-lv2
+* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
+
+### Sequencer
+* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
+* [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer.
+* [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
+* https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
 
 ### Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
@@ -266,37 +297,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
 
-### MIDI
-* [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
-* https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
-* [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/)
-* https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
-* [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - Rule based MIDI mapper plugin
-* https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
-* https://github.com/morbidrsa/humanizer.lv2 - A Simple MIDI Humanizer LV2 Plugin
-* https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
-* https://github.com/johanberntsson/simple-arpeggiator-lv2
-* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
-
-### Sequencer
-* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
-* [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer.
-* [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
-* https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
-
-### Clock & tempo
-* https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
-* https://git.open-music-kontrollers.ch/lv2/link.lv2
-
-### Tools
-* https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
-* https://gitlab.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
-  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
-  * https://github.com/SpotlightKid/moony-lv2-scripts
-* https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
-* https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
-* https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
-* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
 
 ## Command-line tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
@@ -330,11 +330,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
 * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 
-
 ### Plugin bundles & paths
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
+* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
 ### Data & messages
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
