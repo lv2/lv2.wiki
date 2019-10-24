@@ -60,8 +60,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
-  * [https://pedalboards.moddevices.com/ Pedalboards - MOD Devices]	
-  * [https://blokas.io/modep/ MODEP] - a MOD DUO emulator for Raspberry Pi.
+  * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com/)
+  * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
