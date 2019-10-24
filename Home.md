@@ -461,6 +461,7 @@ mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into LV2 plugins.
 * https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
+* https://github.com/bgribble/mfp - Music For Programmers, a graphical patching language, patches can be saved as LV2 plugins
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
   * https://github.com/lvtk/jlv2 - pre alpha.
