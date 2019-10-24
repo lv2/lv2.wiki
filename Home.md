@@ -106,15 +106,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
 * [traKmeter](http://www.mzuther.de/en/software/trakmeter/) - loudness meter for tracking and levels (gain staging).
-* [x42 Meters)](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
-* [x42 Scope)](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout
+* [x42 Meters](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
+* [x42 Scope](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout.
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 
 ### Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
-* https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam
+* https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
 
 ### Feature detection
 * https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
