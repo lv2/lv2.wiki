@@ -107,7 +107,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/badosu/BadAmp - A simple amplifier LV2 plugin.
 * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
-* https://github.com/Houston4444/plujain-plugins - utility LV2 plugins.
+* https://github.com/Houston4444/plujain-channelb - a mono switchbox with one input and two outputs.
+* https://github.com/Houston4444/plujain-plugins - utility plugins for fading between channels.	
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
