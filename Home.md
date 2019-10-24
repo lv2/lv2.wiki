@@ -87,6 +87,11 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as Harrison's XT plugins, which are non-free.
 
+
+### Control & CV
+* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
+* [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle
+
 ### Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
 * [x42/blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
@@ -146,7 +151,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
 
-### Distortion, bitcrush, etc.
+### Distortion, bitcrush etc.
 * https://github.com/pdesaulniers/misstortion - LV2 fork of Misstortion which does its best to be like Logic's Clip Distortion.
 * https://github.com/grejppi/bitrot
 * https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
@@ -282,11 +287,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Clock & tempo
 * https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
 * https://git.open-music-kontrollers.ch/lv2/link.lv2
-
-### Control
-* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
-* [Router](https://open-music-kontrollers.ch/lv2/router/#) - 
-an atom/audio/CV router LV2 plugin bundle
 
 ### Tools
 * https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
