@@ -60,6 +60,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ### Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
+  * [https://pedalboards.moddevices.com/ Pedalboards - MOD Devices]	
+  * [https://blokas.io/modep/ MODEP] - a MOD DUO emulator for Raspberry Pi.
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
@@ -71,8 +73,15 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/zamaudio/zam-plugins
 * https://github.com/ssj71/infamousPlugins
 * https://github.com/ssj71/rkrlv2 - Rakarrack effects ported to LV2.
-* [caps-lv2](https://github.com/moddevices/caps-lv2) - LV2 port for the CAPS Audio Plugin Suite.
+* [MDA-LV2](http://drobilla.net/software/mda-lv2) - port of the MDA plugins by Paul Kellett.
+* [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
+* [swh-lv2](https://github.com/swh/lv2/tree/master/plugins) - port of the SWH plugins.
 * https://github.com/moddevices/tap-lv2 - port of the TAP (Tom's Audio Processing) plugins.
+* https://github.com/linuxmao-org/njl-lv2 - port of Nick Lambs njl plugins.
+* https://github.com/linuxmao-org/vcf-lv2 - port of Matthias Nagorni's VCF plugins.
+* https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
+* https://github.com/klem23/noise_factory - plugins for digital music on Linux.
+* [Calf Studio Gear](http://calf-studio-gear.org/)
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
@@ -125,15 +134,30 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/jeremysalwen/Stutter-LV2
-* https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
 * https://github.com/BramGiesen/ringModulator_lv2 - A simple lv2 ringmodulator plugin
 * https://github.com/jpcima/stone-phaser - classic analog phaser effect, made with DPF and Faust
 * https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
 * https://github.com/Houston4444/plujain-ramp - rhythmic tremolo.
 * [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
+* https://github.com/JWBverheesen/cabinet-simulator - an lv2 cabinet simulator
+* https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
+* https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
+* https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
+
+### Distortion, bitcrush, etc.
+* https://github.com/pdesaulniers/misstortion - LV2 fork of Misstortion which does its best to be like Logic's Clip Distortion.
+* https://github.com/grejppi/bitrot
+* https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
+* https://github.com/x42/bitfilter.lv2
+* https://github.com/jpcima/quadrafuzz - Multi-band fuzz distortion plugin
+* https://github.com/LiamLombard/DS1.lv2 - Simulates a Boss DS1 distortion pedal.
+
+### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
 * https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
+* [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
+* https://github.com/moddevices/mod-pitchshifter - pitch Shifter developed by mod team.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
@@ -143,12 +167,12 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
 * [EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
-* https://github.com/brummer10/GxMatchEQ.lv2 - Matching Equalizer to apply EQ curve from on source to a other source.
+* https://github.com/brummer10/GxMatchEQ.lv2 - matching equalizer, applies EQ curve from one source to a other source.
 * https://github.com/QuentinFAIDIDE/FutureLowCut - Old Low-Cut LV2 Audio Filter Plugin
 * https://github.com/QuentinFAIDIDE/FutureEqualizer - equalizer with a funny harmonic boost function.
 
 ### Gate
-* [abGate - LV2 Noise Gate Plugin](https://abgate.sourceforge.io/)
+* [abGate](https://abgate.sourceforge.io/) - LV2 noise gate plugin
 
 ### Denoise
 * https://github.com/lucianodato/noise-repellent - broadband noise reduction.
@@ -228,6 +252,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
 * https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
 * [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - acts as a MIDI-controllable sampler. It is best suited for drum samples, and supports Hydrogen drum kits.
+* https://github.com/klem23/helium - for playing Hydrogen drumkit.
 * https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
 * https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
@@ -451,7 +476,8 @@ mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * https://github.com/x42/mididebug.lv2 - MIDI message generator.
-* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting .
+* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting.
+* https://github.com/LiamLombard/level-tester.lv2 - Simple LV2 audio plugin which logs input levels.
 
 ## Further tools
 * https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
