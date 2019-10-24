@@ -284,7 +284,7 @@ an atom/audio/CV router LV2 plugin bundle
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
-### Code examples
+### Example code	
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-amp-lv2](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
@@ -293,6 +293,7 @@ an atom/audio/CV router LV2 plugin bundle
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
+* https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
