@@ -443,6 +443,7 @@ mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
 * https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
+* https://github.com/brummer10/XFileSelect - A simple file select dialog.
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
