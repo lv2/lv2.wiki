@@ -105,6 +105,62 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
 * [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle
 
+### Modular synthesis
+* https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
+* https://github.com/x42/testsignal.lv2
+* https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
+* https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
+* http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
+* https://github.com/x42/controlfilter.lv2 - filter/process Control Parameters, intended to be used with modular synthesizers.
+* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
+* http://drobilla.net/software/blop-lv2
+* http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
+
+### Synthesis
+* https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
+* [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) - fully featured open source software synthesizer.
+* [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
+* [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
+* [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
+* [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
+* [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
+* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
+* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator.
+* [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
+* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
+* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
+* https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
+* https://github.com/milasudril/happychords - for producing electronic dance hooks.
+* https://github.com/magnusjonsson/qin - for plucking and striking sounds.
+* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
+* https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
+
+### Drum synth
+* https://github.com/geontime/geonkick - percussion synthesizer.
+* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
+
+### Sampler
+* [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
+* [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
+* [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
+* [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
+* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
+* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
+* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
+
+### SoundFonts & sample banks
+* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
+* [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
+* https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
+* [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - acts as a MIDI-controllable sampler. It is best suited for drum samples, and supports Hydrogen drum kits.
+* https://github.com/klem23/helium - for playing Hydrogen drumkit.
+* https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
+* https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
+* [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
+
+### Looping
+* https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
+
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
@@ -238,69 +294,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Ambisonic
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 
-### Metronome
-* [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
-
-### Modular synthesis
-* https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
-* https://github.com/x42/testsignal.lv2
-* https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
-* https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
-* http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
-* https://github.com/x42/controlfilter.lv2 - filter/process Control Parameters, intended to be used with modular synthesizers.
-* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
-* http://drobilla.net/software/blop-lv2
-* http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
-
-### Synthesis
-* https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
-* [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) - fully featured open source software synthesizer.
-* [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
-* [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
-* [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
-* [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
-* [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
-* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
-* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator.
-* [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
-* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
-* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
-* https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
-* https://github.com/milasudril/happychords - for producing electronic dance hooks.
-* https://github.com/magnusjonsson/qin - for plucking and striking sounds.
-* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
-* https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
-
-### Drum synth
-* https://github.com/geontime/geonkick - percussion synthesizer.
-* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
-
-### Sampler
-* [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
-* [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
-* [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
-* [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
-* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
-* [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
-* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
-
-### SoundFonts & sample banks
-* [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
-* [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
-* https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
-* [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - acts as a MIDI-controllable sampler. It is best suited for drum samples, and supports Hydrogen drum kits.
-* https://github.com/klem23/helium - for playing Hydrogen drumkit.
-* https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
-* https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
-* [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
-
-### Looping
-* https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
-
 
 ## Command-line tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
+
+## Bundles & paths
+* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
+* .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
+* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
 ## Development
 * [Developing](http://lv2plug.in/pages/developing.html)
@@ -319,7 +321,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
   * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
   * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
   * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2)
-  * [eg-params.lv2(https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
+  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
   * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
   * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
@@ -334,13 +336,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
   * [lv2specgen](https://gitlab.com/lv2/lv2/tree/master/lv2specgen)
-* [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in these LV2 specifications.
-
-
-### Plugin bundles & paths
-* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
-* .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
+* [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
 ### Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
