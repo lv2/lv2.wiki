@@ -204,9 +204,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
-
-### Ambisonic
-* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
+* https://github.com/nettings/sm.lv2 - A simple speaker management LV2 plugin with global master volume and per-channel trim, delay, and low-shelf.
 
 ### Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
