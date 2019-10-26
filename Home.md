@@ -148,7 +148,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
-### SoundFonts & sample banks
+### Sample banks
 * [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
 * [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
 * https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
