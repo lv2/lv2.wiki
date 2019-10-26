@@ -362,13 +362,14 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 All LV2 port descriptions MUST have a `rdf:type` that is one of:
 * `lv2:Port`
 * `lv2:InputPort`
-* `lv2:OutputPort.
+* `lv2:OutputPort`.
 
 Additionally there MUST be at least one other `rdf:type` which more precisely describes type of the port:
 * `lv2:AudioPort` - connected to an array of length sample_count with elements of C type float.
 * `lv2:ControlPort` - connected to a pointer to a single value of C type float.
 * `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
 
+to rework;
 * [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
 * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
 * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
