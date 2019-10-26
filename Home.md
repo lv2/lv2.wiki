@@ -205,6 +205,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 
+### Ambisonic
+* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
+
 ### Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
 * [traKmeter](http://www.mzuther.de/en/software/trakmeter/) - loudness meter for tracking and levels (gain staging).
@@ -217,9 +220,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
-
-### Feature detection
-* https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 
 ### Processing & FX
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
@@ -237,20 +237,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
-
-### Distortion, bitcrush etc.
-* https://github.com/pdesaulniers/misstortion - LV2 fork of Misstortion which does its best to be like Logic's Clip Distortion.
-* https://github.com/grejppi/bitrot
-* https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
-* https://github.com/x42/bitfilter.lv2
-* https://github.com/jpcima/quadrafuzz - Multi-band fuzz distortion plugin
-* https://github.com/LiamLombard/DS1.lv2 - Simulates a Boss DS1 distortion pedal.
-
-### Pitch shifting
-* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
-* https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
-* [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
-* https://github.com/moddevices/mod-pitchshifter - pitch Shifter developed by mod team.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
@@ -291,8 +277,22 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/SpotlightKid/ykchorus - based on DSP code by Togu Audio Line (TAL).
 * https://github.com/jpcima/ensemble-chorus - digital model of electronic string ensemble chorus.
 
-### Ambisonic
-* https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
+### Distortion, bitcrush etc.
+* https://github.com/pdesaulniers/misstortion - LV2 fork of Misstortion which does its best to be like Logic's Clip Distortion.
+* https://github.com/grejppi/bitrot
+* https://github.com/blablack/deteriorate-lv2 - a set of plugins to deteriorate the sound quality.
+* https://github.com/x42/bitfilter.lv2
+* https://github.com/jpcima/quadrafuzz - Multi-band fuzz distortion plugin
+* https://github.com/LiamLombard/DS1.lv2 - Simulates a Boss DS1 distortion pedal.
+
+### Pitch shifting
+* [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
+* https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
+* [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
+* https://github.com/moddevices/mod-pitchshifter - pitch Shifter developed by mod team.
+
+### Feature detection
+* https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 
 
 ## Command-line tools
