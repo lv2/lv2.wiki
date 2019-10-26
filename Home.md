@@ -311,12 +311,18 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
-### Example code	
+### Example code
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+  * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
+    * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
+    * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
+  * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
+  * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
+  * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2)
+  * [eg-params.lv2(https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
+  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
+  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-eg-amp-lv2](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-lv2/source) - simple amplifier.
-  * https://github.com/lvtk/eg-amp-goui.lv2 - A UI for eg-amp written in Go.
-* [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf)
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
@@ -326,25 +332,34 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://gitlab.com/gabrbedd/lv2-sampler-example
 
 ## Specifications
-* [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension
-* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
-* [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
+* [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
+  * [lv2specgen](https://gitlab.com/lv2/lv2/tree/master/lv2specgen)
+* [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in these LV2 specifications.
+
 
 ### Plugin bundles & paths
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
-### Data & messages
+### Core
+* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
+  * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
+
+### Data
 * [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
 * [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
 * [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+
+### Messages
 * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
-  * https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2 - General purpose LV2 atom forge serializer.
-  * https://gitlab.com/OpenMusicKontrollers/netatom.lv2 - Utility header for (de)serializing LV2 atoms in binary form.
+  * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
+  * [util.h](http://lv2plug.in/doc/html/util_8h.html)
+  * [ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
+  * [netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
 ### Buffers & ports
@@ -382,11 +397,13 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ## Libraries
 ### C
 * [LV2](https://gitlab.com/lv2/lv2) - "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins. Building and installation requires only Python 2.6.  Building the documentation requires Doxygen."
+  * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
 * [Lilv](http://drobilla.net/software/lilv) - host library.
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
+  * [Sord API](http://drobilla.net/docs/sord/)
 * [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 * [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
 * [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
@@ -468,7 +485,9 @@ mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
 
 
 ## Testing
+* [sord_validate](http://drobilla.net/man/sord_validate.1.html)
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
+  * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in)
 * https://github.com/jpcima/lv2-plugin-checker
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
