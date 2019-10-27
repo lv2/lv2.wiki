@@ -42,6 +42,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [Advanced Gtk+ Sequencer](http://www.nongnu.org/gsequencer/) - play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
 * Any DAW that supports VST2 by using Carla as a plugin.
 * Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst).
+* Any DAW that supports VST2/VST3/AU/AAX by using Element as a plugin.
 
 ### Audio editing / processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
