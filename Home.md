@@ -81,6 +81,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/moddevices/tap-lv2 - port of the TAP (Tom's Audio Processing) plugins.
 * https://github.com/linuxmao-org/njl-lv2 - port of Nick Lambs njl plugins.
 * https://github.com/linuxmao-org/vcf-lv2 - port of Matthias Nagorni's VCF plugins.
+* https://github.com/linuxmao-org/shiru-plugins - port of Shiru's plugins, using DPF.
 * https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
 * https://github.com/klem23/noise_factory - plugins for digital music on Linux.
 * [Calf Studio Gear](http://calf-studio-gear.org/)
