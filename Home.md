@@ -106,8 +106,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle
 
 ### Modular synthesis
-* https://github.com/jkbd/lv2osc - A simple LV2 osc example in C++.
-* https://github.com/x42/testsignal.lv2
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
@@ -136,8 +134,14 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
 
 ### Drum synth
-* https://github.com/geontime/geonkick - percussion synthesizer.
+* https://gitlab.com/geontime/geonkick - percussion synthesizer.
+* [WaveCymbal](https://github.com/ryukau/LV2Plugins) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
 * [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
+
+### Test signal
+* https://github.com/jkbd/lv2osc - simple LV2 osc example in C++.
+* https://github.com/x42/testsignal.lv2 - test-signals with 9 operation modes. C
+* https://github.com/upachler/lv2-signal-gen - generates a sine wave with variable frequency. Rust.
 
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
@@ -330,6 +334,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
+* https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
+* https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
+* https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
+
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
