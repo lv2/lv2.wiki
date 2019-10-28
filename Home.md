@@ -380,6 +380,8 @@ Additionally there MUST be at least one other `rdf:type` which more precisely de
 
 to rework;
 * [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
+  * `displayPriority` - Indicates how important a port is to controlling the plugin.
+
 * [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
 * [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
 * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
