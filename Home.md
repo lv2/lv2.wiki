@@ -174,10 +174,11 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 * [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - rule based MIDI mapper.
 * https://github.com/blablack/midimsg-lv2 - collection of basic plugins to translate midi messages to usable values.
-* https://github.com/morbidrsa/humanizer.lv2 - simple MIDI humanizer.
+* https://github.com/morbidrsa/humanizer.lv2 - adds a random value between -20 and 20 to velocity with with probability of 50%.
+* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
+* [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
-* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
 
 ### Sequencer
 * [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
