@@ -102,7 +102,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Clock & tempo
 * https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
-* https://git.open-music-kontrollers.ch/lv2/link.lv2
+* https://git.open-music-kontrollers.ch/lv2/link.lv2 - Ableton link LV2 plugin bundle.
 
 ### Control & CV
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
@@ -112,9 +112,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
-* https://github.com/x42/controlfilter.lv2 - filter/process Control Parameters, intended to be used with modular synthesizers.
 * https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
-* http://drobilla.net/software/blop-lv2
+* [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
 
 ### Synthesis
@@ -171,11 +170,11 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
-* [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/)
+* [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/) - a collection of MIDI data filters.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
-* [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - Rule based MIDI mapper plugin
-* https://github.com/blablack/midimsg-lv2 - A collection of basic lv2 plugins to translate midi messages to usable values.
-* https://github.com/morbidrsa/humanizer.lv2 - A Simple MIDI Humanizer LV2 Plugin
+* [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - rule based MIDI mapper.
+* https://github.com/blablack/midimsg-lv2 - collection of basic plugins to translate midi messages to usable values.
+* https://github.com/morbidrsa/humanizer.lv2 - simple MIDI humanizer.
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
 * https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
@@ -368,6 +367,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
 ### Ports & buffers
+Plugins communicate via "ports", which can transmit any type of data. Data is processed by first "connecting" each port to a buffer, then repeatedly calling a plugin's run() method to process blocks of data.
+
 All LV2 port descriptions MUST have a `rdf:type` that is one of:
 * `lv2:Port`
 * `lv2:InputPort`
