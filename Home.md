@@ -138,7 +138,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
 * https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
-
+* https://github.com/brummer10/Xmonk.lv2 - a simple sound generator to have some fun with.
 
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
