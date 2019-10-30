@@ -22,10 +22,10 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 
 ### Routing & rack
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
-  * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - talk by David Robillard
+  * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
   * [Ingen: A Meta-Modular Plugin Environment](https://lac.linuxaudio.org/2015/papers/24.pdf) - PDF by David E. Robillard.
 * [Carla](https://kx.studio/Applications:Carla) - fully-featured audio plugin host, graph and rack, support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
-  * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho.
+  * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - video of talk by Filipe Coelho.
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo.
 * [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.	
@@ -466,10 +466,9 @@ to rework;
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry VAN HAAREN
 * [MRuby-Zest](https://github.com/mruby-zest)
-  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-
+  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](hhttps://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
 * https://github.com/vurtun/nuklear - A single-header ANSI C gui library
   * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about/ - Example LV2 plugin bundle for the nuklear GUI
-mruby_zest_a_scriptable_audio_gui_framework) - talk by Mark McCurry
 * https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
 * [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
 * [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
