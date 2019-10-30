@@ -93,29 +93,27 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Tools
 * https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
+* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
 * https://gitlab.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
   * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
-* https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 * https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
-* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
+* [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
+* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
 
 ### Clock & tempo
 * https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
 * https://git.open-music-kontrollers.ch/lv2/link.lv2 - Ableton link LV2 plugin bundle.
 
-### Control & CV
-* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters -- modular synth blocks
-* [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle
-
 ### Modular synthesis
+* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
-* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
-* http://git.drobilla.net/cgit.cgi/omins.lv2.git/about - collection of plugins aimed at modular synthesizers.
+* [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
+* [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 
 ### Synthesis
 * https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
@@ -125,8 +123,12 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
 * [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
+* [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
+* [setBfree](http://setbfree.org/) - tonewheel organ.
+* [Minaton](https://sourceforge.net/projects/minaton/) - a fat sounding mono subtractive software synthesizer.
 * https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
-* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator.
+* https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
+* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator, Rust
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
 * https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
@@ -135,6 +137,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
 * https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
+
 
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
@@ -167,6 +170,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
+* https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
@@ -243,6 +247,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
+* [The Infamous Stuck](http://ssj71.github.io/infamousPlugins/plugs.html#stuck) - clone of the electro-harmonix freeze.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
@@ -290,6 +295,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/bitfilter.lv2
 * https://github.com/jpcima/quadrafuzz - Multi-band fuzz distortion plugin
 * https://github.com/LiamLombard/DS1.lv2 - Simulates a Boss DS1 distortion pedal.
+* [The Infamous Hip2b](http://ssj71.github.io/infamousPlugins/plugs.html#hip2b)
+* [The Infamous Cheap Distortion](http://ssj71.github.io/infamousPlugins/plugs.html#cheapdist)
 
 ### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
