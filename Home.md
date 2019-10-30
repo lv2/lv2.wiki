@@ -125,6 +125,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
 * [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
 * [setBfree](http://setbfree.org/) - tonewheel organ.
+* [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
 * [Minaton](https://sourceforge.net/projects/minaton/) - a fat sounding mono subtractive software synthesizer.
 * https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
 * https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
