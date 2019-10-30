@@ -464,6 +464,7 @@ to rework;
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
+  * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry VAN HAAREN
 * [MRuby-Zest](https://github.com/mruby-zest)
   * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-
 * https://github.com/vurtun/nuklear - A single-header ANSI C gui library
