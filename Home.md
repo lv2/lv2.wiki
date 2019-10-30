@@ -499,6 +499,7 @@ Further info:
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
+* https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
