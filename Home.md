@@ -467,7 +467,6 @@ Further info:
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
-
 ## GUI toolkits, etc.
 * See the UI module link in Specifications above.
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
@@ -504,6 +503,8 @@ Further info:
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
+* https://github.com/danilobellini/audiolazy - Expressive Digital Signal Processing (DSP) package for Python
+  * https://github.com/danilobellini/lz2lv2 - LV2 plugin code generator from AudioLazy/Python code.
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the FAUST programming language.
   * [LAC 2016: Plugin Programming with FAUST](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
@@ -513,7 +514,6 @@ Further info:
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
   * https://github.com/lvtk/jlv2 - pre alpha.
-
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html)
