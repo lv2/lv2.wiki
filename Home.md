@@ -243,12 +243,16 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
 * https://github.com/Houston4444/plujain-ramp - rhythmic tremolo.
 * [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
+* [The Infamous Power Cut](https://ssj71.github.io/infamousPlugins/plugs.html#powercut) - tape stop effect.
+* [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup)
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
 * https://github.com/JWBverheesen/cabinet-simulator - an lv2 cabinet simulator
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
 * [The Infamous Stuck](http://ssj71.github.io/infamousPlugins/plugs.html#stuck) - clone of the electro-harmonix freeze.
+* [The Infamous Duffer](http://ssj71.github.io/infamousPlugins/plugs.html#duffer)
+* [The Infamous Lush Life](http://ssj71.github.io/infamousPlugins/plugs.html#lushlife)
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
@@ -303,6 +307,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
 * https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
 * [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
+* [The Infamous EWham](http://ssj71.github.io/infamousPlugins/plugs.html#ewham) - version of a pitch shifter.
 * https://github.com/moddevices/mod-pitchshifter - pitch Shifter developed by mod team.
 
 ### Feature detection
@@ -505,6 +510,7 @@ Further info:
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
 * https://github.com/danilobellini/audiolazy - Expressive Digital Signal Processing (DSP) package for Python
   * https://github.com/danilobellini/lz2lv2 - LV2 plugin code generator from AudioLazy/Python code.
+  * https://github.com/danilobellini/lz-plugins-lv2
 * https://bitbucket.org/agraef/faust-lv2 - LV2 plugin architecture for the FAUST programming language.
   * [LAC 2016: Plugin Programming with FAUST](https://media.ccc.de/v/minilac16-pluginprgammingfaust)
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
