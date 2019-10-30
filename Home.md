@@ -23,6 +23,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 ### Routing & rack
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - talk by David Robillard
+  * [Ingen: A Meta-Modular Plugin Environment](https://lac.linuxaudio.org/2015/papers/24.pdf) - PDF by David E. Robillard.
 * [Carla](https://kx.studio/Applications:Carla) - fully-featured audio plugin host, graph and rack, support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - talk by Filipe Coelho.
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
