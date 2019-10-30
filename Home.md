@@ -362,12 +362,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
-### Data
-* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
-* [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
-* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
-
-### Messages
+### Messages & data
 * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
@@ -375,6 +370,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
   * [ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
   * [netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
 * [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
+* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
+* [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
 
 ### Ports & buffers
 Plugins communicate via "ports", which can transmit any type of data. Data is processed by first "connecting" each port to a buffer, then repeatedly calling a plugin's run() method to process blocks of data.
@@ -398,6 +396,9 @@ to rework;
 * [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
 * [Morph](http://lv2plug.in/ns/ext/morph) - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
 
+### Processing
+* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
+
 ### State
 * [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
@@ -411,8 +412,9 @@ to rework;
 * [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
 * [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions.
 
-### Processing
-* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
+Further info:
+* [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
+* [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
 
 ### Further extensions
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
