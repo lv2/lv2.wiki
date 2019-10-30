@@ -20,7 +20,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
 
-### Routing & rack
+### Graph & rack routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
   * [Ingen: A Meta-Modular Plugin Environment](https://lac.linuxaudio.org/2015/papers/24.pdf) - PDF by David E. Robillard.
@@ -75,6 +75,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
 * https://github.com/zamaudio/zam-plugins
 * https://github.com/ssj71/infamousPlugins
+* [Teliasopia Plugins](https://sourceforge.net/projects/teliasopia/)
+* [ArtyFX](http://openavproductions.com/artyfx/) - artistic real-time audio effects from OpenAV.
 * https://github.com/ssj71/rkrlv2 - Rakarrack effects ported to LV2.
 * [MDA-LV2](http://drobilla.net/software/mda-lv2) - port of the MDA plugins by Paul Kellett.
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
