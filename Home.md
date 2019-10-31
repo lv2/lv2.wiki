@@ -33,7 +33,6 @@ This collection of links relating to LV2 is a living document; an incomplete wor
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
 
-
 ### DAW / 'groovebox'
 * [Ardour](https://ardour.org/) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
@@ -52,6 +51,9 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
+
+### DJing
+* [Mixxx](https://www.mixxx.org/wiki/doku.php/lv2_support)
 
 ### Audio & video editing / processing
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
