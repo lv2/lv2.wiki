@@ -556,6 +556,9 @@ Further info:
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
+  * drumgizmo
+  * avldrums
+  * gmsynth.lv2
 
 
 ## To sort
