@@ -559,6 +559,7 @@ Further info:
   * drumgizmo
   * avldrums
   * gmsynth.lv2
+  * a-fluidsynth (of Ardour)
 
 
 ## To sort
