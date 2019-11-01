@@ -1,21 +1,26 @@
-This collection of links relating to LV2 is a living document; an incomplete work in progress. If you think there is some information or a project that could be listed here, or the information could be better ordered or presented, please do make a change. Link order and formatting to be revised. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
-
 ## Introduction
+**LV2** is a plugin standard for audio systems. It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles".
+
 * [LV2 homepage](http://lv2plug.in)
   * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video.
 * [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview video.
 
+This wiki page is a living document, an incomplete work in progress. It was created to assist developers and users who are interested in the LV2 plugin standard by providing an overview of the tools and bundles so far available. If you think there is some information or a project that could be listed here, or the information could be better ordered or headlined, please do make a change. Link order and formatting to be revised. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
+
 ## Developer and user communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
-* IRC: #lv2, #lad, #lau on Freenode ([webchat](https://webchat.freenode.net/))
+* IRC: #lv2, #lad, #lau, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
 
 ## LV2 hosts
 ### Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
   * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
+  * [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD
+  * [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
+  * [mod-app](https://github.com/moddevices/mod-app) - MOD desktop application
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
@@ -59,6 +64,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
+* [Liquidsoap](https://github.com/savonet/liquidsoap/issues/245) - a swiss-army knife for multimedia streaming
 
 ### Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
@@ -88,6 +94,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * https://github.com/linuxmao-org/vcf-lv2 - port of Matthias Nagorni's VCF plugins.
 * https://github.com/linuxmao-org/shiru-plugins - port of Shiru's plugins, using DPF.
 * https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
+* [DISTRHO ndc Plugs](https://github.com/DISTRHO/ndc-Plugs) - DPF'ied ports of some plugins from Niall Moody.
 * https://github.com/klem23/noise_factory - plugins for digital music on Linux.
 * [Calf Studio Gear](http://calf-studio-gear.org/)
 * https://wiki.linuxaudio.org/apps/all/lv2
@@ -141,8 +148,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
-* https://github.com/Themaister/airsynth - a simple polyphonic softsynth.
-* https://github.com/brummer10/Xmonk.lv2 - a simple sound generator to have some fun with.
+* https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
+* https://github.com/Themaister/airsynth - simple polyphonic softsynth.
+* https://github.com/brummer10/Xmonk.lv2 - simple sound generator to have some fun with.
 
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
@@ -230,13 +238,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Scope](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout.
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
-* [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
+* [DISTRHO glBars](https://github.com/DISTRHO/glBars) - an OpenGL bars visualization plugin.
+* [DISTRHO ProM](https://github.com/DISTRHO/ProM/) - LV2 plugin of [ProjectM](https://github.com/projectM-visualizer/projectm)
 
 ### Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
 
 ### Processing & FX
+* [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
@@ -422,6 +432,7 @@ to rework;
 * [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions.
 
 Further info:
+* [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
 
@@ -441,6 +452,7 @@ Further info:
 * [Lilv](http://drobilla.net/software/lilv) - host library.
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
+  * https://github.com/moddevices/lilvlib - build script for lilvlib and its python3-lilv dependency.
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
   * [Sord API](http://drobilla.net/docs/sord/)
@@ -476,10 +488,19 @@ Further info:
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
-## GUI toolkits, etc.
+## GUI
 * See the UI module link in Specifications above.
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
+
+### Widgets & toolkits
+todo: sort the order of;
+* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
+* https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
+* https://github.com/brummer10/XFileSelect - A simple file select dialog.
+* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
+  * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
+* [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry VAN HAAREN
@@ -497,16 +518,14 @@ Further info:
 * [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
 * https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
 * https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
-* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
-* https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
-* https://github.com/brummer10/XFileSelect - A simple file select dialog.
-* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
 * https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
+  * https://github.com/DISTRHO/DPF/tree/master/examples
+  * https://github.com/DISTRHO/gl-examples - examples and test code for the DPF UI toolkit.
   * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
@@ -532,15 +551,18 @@ Further info:
   * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in)
 * https://github.com/jpcima/lv2-plugin-checker
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
+* [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
+* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
-* https://github.com/moddevices/lv2bm - a benchmark tool for LV2 plugins, it was inspired in the lv2bench of lilv utils and the Torture tester.
+* https://github.com/moddevices/lv2bm - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
+* https://github.com/x42/mididebug.lv2 - MIDI message generator.
+* https://github.com/LiamLombard/level-tester.lv2 - Simple LV2 audio plugin which logs input levels.
+* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting.
+
+### UI
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
-* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
-* https://github.com/x42/mididebug.lv2 - MIDI message generator.
-* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting.
-* https://github.com/LiamLombard/level-tester.lv2 - Simple LV2 audio plugin which logs input levels.
 
 ## Further tools
 * https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
