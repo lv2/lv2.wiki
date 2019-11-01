@@ -77,6 +77,8 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
 ## LV2 plugins
+This list is not exhaustive.
+
 ### Collections and listings
 * [DISTRHO Ports](https://distrho.sourceforge.io/ports.php) - cross-platform audio plugins.
 * [x42-plugins](http://x42-plugins.com/x42/) - professional audio processing units.
