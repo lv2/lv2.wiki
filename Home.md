@@ -53,7 +53,7 @@ This collection of links relating to LV2 is a living document; an incomplete wor
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 
 ### DJing
-* [Mixxx](https://www.mixxx.org/wiki/doku.php/lv2_support)
+* [Mixxx](https://mixxx.org/) - [lv2_support](https://www.mixxx.org/wiki/doku.php/lv2_support)
 
 ### Audio & video editing / processing
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
