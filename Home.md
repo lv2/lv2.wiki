@@ -224,9 +224,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
 * https://github.com/x42/mixtri.lv2 - a matrix mixer and trigger processor intended to be used with the oscilloscope.
 * https://github.com/x42/matrixmixer.lv2 - matrixmixer.lv2 is a matrix mixer.
-* https://github.com/badosu/BadAmp - A simple amplifier LV2 plugin.
-* https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
-* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 * https://github.com/Houston4444/plujain-channelb - a mono switchbox with one input and two outputs.
 * https://github.com/Houston4444/plujain-plugins - utility plugins for fading between channels.	
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
@@ -352,6 +349,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Example code
 * [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
   * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
+    * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
     * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
     * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
   * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
@@ -371,7 +369,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
 * https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
 * https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
-
+* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
 ## Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
@@ -524,6 +522,7 @@ todo: sort the order of;
 * [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
 * https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
 * https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
+  * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
 * https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
