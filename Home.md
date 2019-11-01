@@ -123,7 +123,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
-* http://drobilla.net/software/fomp - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
+* [Fomp](http://drobilla.net/software/fomp) - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
