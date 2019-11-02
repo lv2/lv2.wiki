@@ -202,15 +202,15 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
 
 ### Sequencer
-* [x42/stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
+* [x42 stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
 * [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer.
 * [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
 * https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
 
 ### Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
-* [x42/blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
-* [x42/stereoroute.lv2](http://x42-plugins.com/x42/x42-stereoroute) - versatile stereo to mono downmix utility.
+* [x42 blance.lv2](http://x42-plugins.com/x42/x42-balance) - stereo balance control with optional per channel delay.
+* [x42 stereoroute.lv2](http://x42-plugins.com/x42/x42-stereoroute) - versatile stereo to mono downmix utility.
 * https://github.com/sonejostudios/LiveFader - a very simple stereo passive volume fader.
 * https://github.com/sonejostudios/StereoKnot - simple stereo through with volume slider.
 * https://github.com/sonejostudios/AudioThrough16 - very simple 16-channel audio through.
@@ -316,6 +316,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/LiamLombard/DS1.lv2 - Simulates a Boss DS1 distortion pedal.
 * [The Infamous Hip2b](http://ssj71.github.io/infamousPlugins/plugs.html#hip2b)
 * [The Infamous Cheap Distortion](http://ssj71.github.io/infamousPlugins/plugs.html#cheapdist)
+* [Jk-drive](http://hotguac.github.io/jk-drive/) - basic wave shaping distortion with 2x oversampling, produces both even and odd order hamonic distortion.
 
 ### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
@@ -545,6 +546,7 @@ todo: sort the order of;
 * https://git.open-music-kontrollers.ch/lv2/mephisto.lv2 - a Just-in-Time FAUST compiler embedded in an LV2 plugin.
 * https://github.com/x37v/pdlv2 - turns Pure Data patches into LV2 plugins.
 * https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
+* https://github.com/hotguac/Sprola - a DSL with the purpose of simplifying the creation of an audio plugin in the LV2 format. Other plugin targets and GUI creation is out of the project's scope.
 * https://github.com/bgribble/mfp - Music For Programmers, a graphical patching language, patches can be saved as LV2 plugins
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
