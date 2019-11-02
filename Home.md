@@ -517,24 +517,25 @@ todo: sort the order of;
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry VAN HAAREN
 * [MRuby-Zest](https://github.com/mruby-zest)
-  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](hhttps://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
+  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
 * https://github.com/vurtun/nuklear - A single-header ANSI C gui library
   * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about/ - Example LV2 plugin bundle for the nuklear GUI
-* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
-* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
-* [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
+* https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
+  * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
 * https://github.com/geontime/redkite - small GUI toolkit, used by Geonkick
+* [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
+* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
+* https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
+* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
 * https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL
 * [Yue](https://libyue.com/) - library for creating native cross-platform GUI apps.
 * [LittlevGL](https://littlevgl.com/) -  embedded GUI Library
 * [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
 * https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
-* https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
-  * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
-* https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
 * https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining and some new/improved widgets.
+* https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
