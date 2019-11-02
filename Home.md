@@ -188,6 +188,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
 * https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
+* https://github.com/devcurmudgeon/alo - primarily targeted at the MOD Duo.
 
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
