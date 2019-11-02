@@ -135,7 +135,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
-* [Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
+* [openAV-Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
 * [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
 * [setBfree](http://setbfree.org/) - tonewheel organ.
 * [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
@@ -170,7 +170,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
 * [samplv1](https://samplv1.sourceforge.io/samplv1-index.html) - an old-school all-digital polyphonic sampler synthesizer with stereo fx.
 * [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
-* [Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
+* [openAV-Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
 * [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
 * [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
 
@@ -244,6 +244,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
+* https://github.com/nickolas360/freeze - for freezing tracks in a digital audio workstation—that is, temporarily rendering a track as audio to reduce CPU/DSP load.
 
 ### Processing & FX
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
