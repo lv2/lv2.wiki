@@ -158,6 +158,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
 * [WaveCymbal](https://github.com/ryukau/LV2Plugins) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
+* [FDNCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - sounds like hitting a metal plate.
 * [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
 
 ### Test signal
@@ -200,6 +201,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
+* https://github.com/nickolas360/midislide - allows you to use slide notes with plugins that accept MIDI input.
 
 ### Sequencer
 * [x42 stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
@@ -219,6 +221,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sonejostudios/Mixer4x - simple 4-channel stereo mixer.
 * https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
 * https://github.com/sonejostudios/XYMatrix - XY surround matrix for one source (mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
+* https://github.com/nickolas360/ampmod - a customizable amplifier plugin intended to be used with automation.
+* https://github.com/unclechu/lv2-stereo-mixer - for stereo-signal manipulation.
 * https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
 * https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
 * https://github.com/ycollet/vopa - Volume Panning Midi CC controllable LV2 plugin.
@@ -250,6 +254,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
+* https://github.com/nickolas360/waveshaper - powerful LV2 waveshaper plugin.
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/jeremysalwen/Stutter-LV2
@@ -318,6 +323,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [The Infamous Hip2b](http://ssj71.github.io/infamousPlugins/plugs.html#hip2b)
 * [The Infamous Cheap Distortion](http://ssj71.github.io/infamousPlugins/plugs.html#cheapdist)
 * [Jk-drive](http://hotguac.github.io/jk-drive/) - basic wave shaping distortion with 2x oversampling, produces both even and odd order hamonic distortion.
+* https://github.com/unclechu/lv2-ladspa-bit-crusher
 
 ### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
@@ -528,6 +534,7 @@ todo: sort the order of;
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
 * https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
+* https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining and some new/improved widgets.
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
