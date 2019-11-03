@@ -610,23 +610,22 @@ todo: sort the order of;
 
 ## Further tools
 * https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
+* [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
-* https://github.com/nettings/lv2rdf2html - Automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
-* https://github.com/moddevices/python-rdfmodel - Library to extract structured data from LV2 TTL files
+* https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
+* https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 
 
 ## Further information
 * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
 
-
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
-  * drumgizmo
-  * avldrums
-  * gmsynth.lv2
+  * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h)
+  * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
+  * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
   * a-fluidsynth (of Ardour)
-
 
 ## To sort
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
