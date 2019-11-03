@@ -171,6 +171,9 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/testsignal.lv2 - test-signals with 9 operation modes. C
 * https://github.com/upachler/lv2-signal-gen - generates a sine wave with variable frequency. Rust.
 
+### Metronome
+* [CAPS Click](http://quitte.de/dsp/caps.html#Click) - A sample-accurate metronome.
+
 ### Sampler
 * [live-cue](https://github.com/PatrickStephansen/live-cue) - for triggering long samples.
 * [handrumr.lv2](https://github.com/jhammen/handrumr.lv2) - config stored as JSON.
