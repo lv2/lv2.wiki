@@ -21,6 +21,8 @@ This wiki page is a living document, an incomplete work in progress. It was crea
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
+* https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
+  * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
 
 ### Graph & rack routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
@@ -87,6 +89,7 @@ These lists are not exhaustive.
 * https://github.com/ssj71/infamousPlugins
 * [Teliasopia Plugins](https://sourceforge.net/projects/teliasopia/)
 * [ArtyFX](http://openavproductions.com/artyfx/) - artistic real-time audio effects from OpenAV.
+* https://github.com/ycollet/psi-plugins - psi-plugins from bsjones, uses the ntk widget library.
 * https://github.com/ssj71/rkrlv2 - Rakarrack effects ported to LV2.
 * [MDA-LV2](http://drobilla.net/software/mda-lv2) - port of the MDA plugins by Paul Kellett.
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
@@ -153,6 +156,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
 * https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
 * https://github.com/Themaister/airsynth - simple polyphonic softsynth.
+* https://github.com/shanipribadi/bytes - four oscillators, 1-bit wavetables and hard sync.
 * https://github.com/brummer10/Xmonk.lv2 - simple sound generator to have some fun with.
 
 ### Drum synth
@@ -203,6 +207,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
 * https://github.com/nickolas360/midislide - allows you to use slide notes with plugins that accept MIDI input.
+* https://github.com/Volcomix/guitarswitch - enable Guitar articulations on Midi notes.
 
 ### Sequencer
 * [x42 stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
@@ -222,6 +227,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sonejostudios/Mixer4x - simple 4-channel stereo mixer.
 * https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
 * https://github.com/sonejostudios/XYMatrix - XY surround matrix for one source (mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
+* https://github.com/MrBollie/bolliefader.lv2 - Stereo Fader Plugin for MOD Duo
 * https://github.com/nickolas360/ampmod - a customizable amplifier plugin intended to be used with automation.
 * https://github.com/unclechu/lv2-stereo-mixer - for stereo-signal manipulation.
 * https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
@@ -231,6 +237,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/matrixmixer.lv2 - matrixmixer.lv2 is a matrix mixer.
 * https://github.com/Houston4444/plujain-channelb - a mono switchbox with one input and two outputs.
 * https://github.com/Houston4444/plujain-plugins - utility plugins for fading between channels.	
+* https://github.com/io7m/xswitch - Audio switch LV2 plugin
 * https://github.com/jeremysalwen/kn0ck0ut-LV2 - takes two mono 44.1KHz inputs and spectrally subtracts one from the other to create 'acapellas'.
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
@@ -253,6 +260,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Processing & FX
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
+* https://github.com/badosu/simple_filter.lv2 - 2nd order Butterworth Filter. C.
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/nickolas360/waveshaper - powerful LV2 waveshaper plugin.
@@ -325,6 +333,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [The Infamous Cheap Distortion](http://ssj71.github.io/infamousPlugins/plugs.html#cheapdist)
 * [Jk-drive](http://hotguac.github.io/jk-drive/) - basic wave shaping distortion with 2x oversampling, produces both even and odd order hamonic distortion.
 * https://github.com/unclechu/lv2-ladspa-bit-crusher
+* https://github.com/flappix/pepperpeter - Peppery LV2 distortion plugin
 
 ### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
@@ -332,6 +341,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
 * [The Infamous EWham](http://ssj71.github.io/infamousPlugins/plugs.html#ewham) - version of a pitch shifter.
 * https://github.com/moddevices/mod-pitchshifter - pitch Shifter developed by mod team.
+* https://github.com/x42/repitch.lv2 - Counterbalance pitch when vari-speeding
 
 ### Feature detection
 * https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
@@ -378,6 +388,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
 * https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
 * https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
+* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
 ## Specifications
@@ -478,6 +489,7 @@ Further info:
 ### C++
 * [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
 * https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
+* https://github.com/milasudril/lv2plug - Lightweight LV2 interface wrapper
 * https://github.com/adsr/lv2h
 * https://github.com/harryhaaren/Lv2Host - simple class that will load a LV2 plugin.
 
@@ -488,10 +500,18 @@ Further info:
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
 * https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple.
+* https://github.com/poidl/lv2 - Minimal lv2 interface for Rust
+* https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
+* https://github.com/poidl/lv2_raw - Exposes the raw LV2 interface to Rust
+* https://github.com/allen-marshall/lv2-se-bundle - Rust library for reading/writing LV2 bundle RDF data.
+* https://github.com/pombredanne/rust-lilv - Rust bindings for lilv, a library for simple use of LV2 plugins
 
 ### Go
 * https://github.com/lvtk/go - LV2 related Go bindings and packages.
 * https://github.com/lvtk/go-lv2 - Go bindings for LV2.
+
+### ECL Common Lisp
+* https://github.com/psilord/lv2-ecl - LV2 plugins in Embeddable Common-Lisp
 
 ### OCaml
 * https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
@@ -515,6 +535,7 @@ todo: sort the order of;
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
+  * https://github.com/domohawk/rtkgain - example lv2 plugin for robtk
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry VAN HAAREN
 * [MRuby-Zest](https://github.com/mruby-zest)
@@ -523,20 +544,22 @@ todo: sort the order of;
   * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about/ - Example LV2 plugin bundle for the nuklear GUI
 * https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL.
   * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
+* https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
+  * https://github.com/jpcima/skeleton.lv2 - Quick-start template for LV2 plugins with GUI
+* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
 * https://github.com/geontime/redkite - small GUI toolkit, used by Geonkick
 * [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
 * https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
-* https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
-* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
-* https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL
+* https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL.
 * [Yue](https://libyue.com/) - library for creating native cross-platform GUI apps.
-* [LittlevGL](https://littlevgl.com/) -  embedded GUI Library
+* [LittlevGL](https://littlevgl.com/) - embedded GUI Library.
 * [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
 * https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
 * [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
 * [SDL-widgets - a GUI toolkit using SDL](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
 * https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining and some new/improved widgets.
 * https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
+* https://github.com/moddevices/modgui-embed - allows regular hosts to see MODGUIs as if they were LV2 X11 UIs.
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
@@ -575,6 +598,7 @@ todo: sort the order of;
 * https://github.com/x42/mididebug.lv2 - MIDI message generator.
 * https://github.com/LiamLombard/level-tester.lv2 - Simple LV2 audio plugin which logs input levels.
 * https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting.
+* https://github.com/ventosus/patchdummy.lv2 - Plugin to test static and dynamic properties in LV2 with patch extension
 
 ### UI
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
