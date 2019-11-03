@@ -573,6 +573,7 @@ todo: sort the order of;
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
+  * https://github.com/AuburnSounds/Dplug/wiki/Dplug-LV2-Guide
 * https://github.com/danilobellini/audiolazy - Expressive Digital Signal Processing (DSP) package for Python
   * https://github.com/danilobellini/lz2lv2 - LV2 plugin code generator from AudioLazy/Python code.
   * https://github.com/danilobellini/lz-plugins-lv2
