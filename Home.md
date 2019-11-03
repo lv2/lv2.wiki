@@ -85,6 +85,7 @@ These lists are not exhaustive.
 * [DISTRHO Ports](https://distrho.sourceforge.io/ports.php) - cross-platform audio plugins.
 * [x42-plugins](http://x42-plugins.com/x42/) - professional audio processing units.
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
+* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * https://github.com/zamaudio/zam-plugins
 * https://github.com/ssj71/infamousPlugins
 * [Teliasopia Plugins](https://sourceforge.net/projects/teliasopia/)
@@ -380,7 +381,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
