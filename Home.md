@@ -534,6 +534,7 @@ todo: sort the order of;
 * https://github.com/brummer10/XFileSelect - A simple file select dialog.
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
+* https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * https://github.com/x42/robtk - robin's LV2 UI ToolKit
   * https://github.com/domohawk/rtkgain - example lv2 plugin for robtk
