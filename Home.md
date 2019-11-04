@@ -609,7 +609,8 @@ todo: sort the order of;
 ### UI
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
-* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs (Pugl).
+* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
+* https://git.cuprictea.org/vkpugltest/ - Vulkan
 
 ## Further tools
 * https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
