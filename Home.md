@@ -492,7 +492,7 @@ Further info:
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 
 ### C++
-* [LVTK](https://lvtoolkit.org) - an API for writing LV2 Plugins in C++.
+* [LVTK](https://lvtk.org/) - an API for writing LV2 Plugins in C++.
 * https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
 * https://github.com/milasudril/lv2plug - Lightweight LV2 interface wrapper
 * https://github.com/adsr/lv2h
