@@ -408,6 +408,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Messages & data
 * [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+  * [http://lac.linuxaudio.org/2014/papers/31.pdf LV2 Atoms: A Data Model for Real-Time Audio Plugins] - PDF
   * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
   * [util.h](http://lv2plug.in/doc/html/util_8h.html)
   * [ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
