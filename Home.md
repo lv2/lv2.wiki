@@ -569,12 +569,14 @@ todo: sort the order of;
 
 ## Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
+  * [Let's make some plugins!](https://media.ccc.de/v/minilac16-ltsmakesomeplugins) - video of LAC 2016 talk by falkTX.
   * https://github.com/DISTRHO/DPF/tree/master/examples
   * https://github.com/DISTRHO/gl-examples - examples and test code for the DPF UI toolkit.
   * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
+    * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
   * https://github.com/AuburnSounds/Dplug/wiki/Dplug-LV2-Guide
