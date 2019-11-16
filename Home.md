@@ -617,8 +617,9 @@ todo: sort the order of;
 * https://git.cuprictea.org/vkpugltest/ - Vulkan
 
 ## Further tools
-* [lv_plugin_uris.py](https://gist.github.com/SpotlightKid/a1243b68617c65d5ebe583dbb6078dbc) - print URIs associated with an LV2 plugin
-* [lv2_list_plugin_presets.py](https://gist.github.com/SpotlightKid/cb5ad53666f820bf101178c81efbe0a0) - list all preset URIs of an LV2 plugin with the given URI 
+* [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
+* [lv2_list_plugin_presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_list_plugin_presets.py) - list all preset URIs of an LV2 plugin with the given URI
+* [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
 * https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
 * [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
