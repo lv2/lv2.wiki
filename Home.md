@@ -59,6 +59,8 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
+* [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
+  * https://github.com/wwmm/pulseeffects
 
 ### DJing
 * [Mixxx](https://mixxx.org/) - [lv2_support](https://www.mixxx.org/wiki/doku.php/lv2_support)
