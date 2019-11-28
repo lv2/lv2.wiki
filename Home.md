@@ -449,6 +449,7 @@ to rework;
 
 ### Processing
 * [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
+* [Threads](https://github.com/drobilla/lv2/pull/33) - inform plugins to set-up correct realtime schedule priorities for required background threads.
 
 ### State
 * [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
