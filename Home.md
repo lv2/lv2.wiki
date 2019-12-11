@@ -191,6 +191,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
 * [DrumGizmo](https://www.drumgizmo.org/wiki/doku.php?id=about) - an open source, multichannel, multilayered, cross-platform drum plugin and stand-alone application.
 * https://github.com/nicklan/drmr - sampler plugin that (currently) plays hydrogen drum kits 
+* [hydrumkit](https://git.autistici.org/ale/hydrumkit) - a simple LV2 sampler that reads Hydrogen drumkits.
 * [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - acts as a MIDI-controllable sampler. It is best suited for drum samples, and supports Hydrogen drum kits.
 * https://github.com/klem23/helium - for playing Hydrogen drumkit.
 * https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
