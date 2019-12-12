@@ -137,24 +137,50 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 
 ### Synthesis
+#### Subtractive
+* [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
+* https://github.com/thunderox/Minaton - A monophonic, subtractive, beefy analogue style bass and lead synth. 
+* [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
+* [triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
+* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator, Rust
+
+##### Additive
+* [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
+* [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
+* [ryukau/IterativeSinCluster](https://github.com/ryukau/LV2Plugins#IterativeSinCluster) - an additive synthesizer, computes 512 sine waves for each note to make tone cluster.
+
+#### Wavetable
 * https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
+* [openAV-Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
+* [SGuitar](https://sourceforge.net/projects/sguitar/) - simple guitar rompler in format of LV2 plugin.
+
+#### Multimode
 * [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) - fully featured open source software synthesizer.
 * [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
 * [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
-* [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
-* [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
-* [openAV-Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
-* [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
-* [setBfree](http://setbfree.org/) - tonewheel organ.
-* [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
-* [triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
-* [Minaton](https://sourceforge.net/projects/minaton/) - a fat sounding mono subtractive software synthesizer.
-* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
-* https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
-* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator, Rust
+* https://github.com/timowest/rogue - multimode softsynth.
+
+#### FM
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
-* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
+
+#### Chiptune
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
+* https://github.com/ngeiswei/zynayumi - based on ayumi, a highly precise emulation of the YM2149.
+* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
+
+#### Organ
+* https://github.com/DISTRHO/Nekobi - Simple single-oscillator synth based on the Roland TB-303.
+* [setBfree](http://setbfree.org/) - tonewheel organ.
+  * https://github.com/vallsv/setbfree-controller.lv2 - LV2 controller to tune setBFree synthetizer
+* https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
+* https://github.com/Jools64/Hammond-Novachord-LV2-Plugin - attempts to emulate the sound of the Hammond Novachord.
+
+#### Granular
+* https://github.com/kneitinger/syncrose
+
+#### Various / to sort
+* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
+* https://github.com/jeremysalwen/Minicomputer-LV2 - for creating experimental electronic sounds for industrial, glitch and IDM.
 * https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
@@ -163,12 +189,16 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Themaister/airsynth - simple polyphonic softsynth.
 * https://github.com/shanipribadi/bytes - four oscillators, 1-bit wavetables and hard sync.
 * https://github.com/brummer10/Xmonk.lv2 - simple sound generator to have some fun with.
+* [ryukau/SyncSawSynth](https://github.com/ryukau/LV2Plugins#SyncSawSynth) - a synthesizer with up to 10th order PTR sawtooth oscillator.
+* [ryukau/TrapezoidSynth](https://github.com/ryukau/LV2Plugins#TrapezoidSynth) - a monophonic synthesizer equipped with trapezoid oscillator made from a 5th order PTR ramp function.
+* [The Newtonator](http://newtonator.sourceforge.net/)
+* https://github.com/switryk/punk-console.lv2 - Atari Punk Console LV2 plugin
 
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
-* [WaveCymbal](https://github.com/ryukau/LV2Plugins) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
+* [WaveCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
 * [FDNCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - sounds like hitting a metal plate.
-* [stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
+* [Stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
 
 ### Test signal
 * https://github.com/jkbd/lv2osc - simple LV2 osc example in C++.
@@ -200,8 +230,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
+* https://github.com/moddevices/sooperlooper-lv2-plugin - LV2 version of the old LADSPA SooperLooper plugin.
 * https://gitlab.com/OpenMusicKontrollers/orbit.lv2 - LV2 Event Looper.
 * https://github.com/devcurmudgeon/alo - primarily targeted at the MOD Duo.
+* [GxLiveLooper.lv2](https://linuxmusicians.com/viewtopic.php?t=12991) - a basic, 4 tape loop machine, to record/play loops forward or backwards.
 
 ### MIDI
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
@@ -209,7 +241,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/) - a collection of MIDI data filters.
 * https://github.com/SpotlightKid/midiomatic - collection of MIDI filter, generator and processor plugins.
 * [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - rule based MIDI mapper.
-* https://github.com/blablack/midimsg-lv2 - collection of basic plugins to translate midi messages to usable values.
+* https://github.com/blablack/midimsg-lv2 - collection of basic plugins to translate MIDI messages to usable values.
 * https://github.com/morbidrsa/humanizer.lv2 - adds a random value between -20 and 20 to velocity with with probability of 50%.
 * https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
 * [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
@@ -321,7 +353,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 ### Delay
 * https://github.com/MrBollie/bolliedelay.lv2
 * https://github.com/MrBollie/bolliedelayxt.lv2
-* [SevenDelay](https://github.com/ryukau/LV2Plugins) - 7th order lagrange fractional delay, 7 times oversampled.
+* [ryukau/SevenDelay](https://github.com/ryukau/LV2Plugins#SevenDelay) - 7th order lagrange fractional delay, 7 times oversampled.
 
 ### Sound retainer
 * https://github.com/MrBollie/bollieretain.lv2 - sound retainer.
