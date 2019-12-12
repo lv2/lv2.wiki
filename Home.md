@@ -144,7 +144,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
 * https://github.com/nicoroulet/RaffoSynth - Minimoog emulator, Rust
 
-##### Additive
+#### Additive
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
 * [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
 * [ryukau/IterativeSinCluster](https://github.com/ryukau/LV2Plugins#IterativeSinCluster) - an additive synthesizer, computes 512 sine waves for each note to make tone cluster.
