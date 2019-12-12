@@ -455,7 +455,8 @@ to rework;
 ### State
 * [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
 * [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
-* [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and possibly other state, can be thought of as a plugin template or overlay.
+* [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
+  * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
 * [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
 * [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
   * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
