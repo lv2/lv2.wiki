@@ -127,7 +127,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
 * https://git.open-music-kontrollers.ch/lv2/link.lv2 - Ableton link LV2 plugin bundle.
 
-### Modular synthesis
+### Synthesis
+#### Modular
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
@@ -136,7 +137,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 
-### Synthesis
 #### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
 * https://github.com/thunderox/Minaton - A monophonic, subtractive, beefy analogue style bass and lead synth. 
