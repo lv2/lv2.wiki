@@ -157,6 +157,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 #### Multimode
 * [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) - fully featured open source software synthesizer.
+* [Yoshimi](http://yoshimi.sourceforge.net/) - a software audio synthesizer, originally forked from ZynAddSubFX.
 * [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
 * [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
 * https://github.com/timowest/rogue - multimode softsynth.
