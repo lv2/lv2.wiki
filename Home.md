@@ -177,6 +177,10 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
 * https://github.com/Jools64/Hammond-Novachord-LV2-Plugin - attempts to emulate the sound of the Hammond Novachord.
 
+#### Modelled
+* [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
+* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
+
 #### Granular
 * https://github.com/kneitinger/syncrose
 
@@ -186,7 +190,6 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
-* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
 * https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
 * https://github.com/Themaister/airsynth - simple polyphonic softsynth.
 * https://github.com/shanipribadi/bytes - four oscillators, 1-bit wavetables and hard sync.
@@ -195,6 +198,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [ryukau/TrapezoidSynth](https://github.com/ryukau/LV2Plugins#TrapezoidSynth) - a monophonic synthesizer equipped with trapezoid oscillator made from a 5th order PTR ramp function.
 * [The Newtonator](http://newtonator.sourceforge.net/)
 * https://github.com/switryk/punk-console.lv2 - Atari Punk Console LV2 plugin
+* [Auburn Sounds](https://www.auburnsounds.com)	- commercial
+* [Cut Through Recordings](https://www.cutthroughrecordings.com/store) - commercial
 
 ### Drum synth
 * https://gitlab.com/geontime/geonkick - percussion synthesizer.
