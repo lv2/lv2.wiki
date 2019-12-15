@@ -7,6 +7,7 @@
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video by unfa.
 * [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview video by falkTX.
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
+* [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
 This wiki page is a living document, an incomplete work in progress. It was created to assist developers and users who are interested in the LV2 plugin standard by providing an overview of the tools and bundles so far available. Content order and formatting will be revised. If you think there is some information or a project that could be listed here, or the information could be better ordered or headlined, please do make a change. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
 
