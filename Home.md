@@ -37,7 +37,8 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD
   * [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
   * [mod-app](https://github.com/moddevices/mod-app) - MOD desktop application
-* [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.	
+* [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.
+  * [Element turorials](https://www.youtube.com/playlist?list=PLc_ONeemluXuMohWTQ1YLYkTj2PVn8G_S) - video playlist.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
