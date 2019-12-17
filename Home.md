@@ -71,7 +71,7 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
-* [Liquidsoap](https://github.com/savonet/liquidsoap/issues/245) - a swiss-army knife for multimedia streaming
+* [Liquidsoap](https://github.com/savonet/liquidsoap/issues/245) - a swiss-army knife for multimedia streaming.
 
 ### Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
@@ -322,7 +322,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/Houston4444/plujain-ramp - rhythmic tremolo.
 * [x42 Whirl Speaker](http://x42-plugins.com/x42/x42-whirl) - imitate the sound and properties of the electromechanical rotating speaker.
 * [The Infamous Power Cut](https://ssj71.github.io/infamousPlugins/plugs.html#powercut) - tape stop effect.
-* [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup)
+* [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup) - tape start effect.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
 * https://github.com/JWBverheesen/cabinet-simulator - an lv2 cabinet simulator
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
