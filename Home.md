@@ -331,6 +331,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [The Infamous Stuck](http://ssj71.github.io/infamousPlugins/plugs.html#stuck) - clone of the electro-harmonix freeze.
 * [The Infamous Duffer](http://ssj71.github.io/infamousPlugins/plugs.html#duffer)
 * [The Infamous Lush Life](http://ssj71.github.io/infamousPlugins/plugs.html#lushlife)
+* https://github.com/adct-the-experimenter/import-audio-DAW-BAE - export audio to Binaural Audio Editor sound tracks from your favourite DAW.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
