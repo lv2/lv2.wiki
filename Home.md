@@ -337,6 +337,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
 * [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
 * [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
+* [Auburn Sounds Couture](https://www.auburnsounds.com/products/Couture.html) - Transient Designer
 
 ### Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
@@ -358,6 +359,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 * https://github.com/DISTRHO/MVerb
 * https://github.com/kushview/roboverb - Interstellar Reverb.
+* https://auburnsounds.com/products/Panagement.html - Binaural Realistic Reverb
 
 ### Delay
 * https://github.com/MrBollie/bolliedelay.lv2
@@ -387,6 +389,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 
 ### Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
+* [Auburn Sounds Graillon](https://www.auburnsounds.com/products/Graillon.html) - Free autotune with spectral pitch-shifting.
 * https://github.com/jeremysalwen/TalentedHack - port of Tom Baran's Autotalent with added features and improved performance.
 * [VocProc](https://hyperglitch.com/dev/VocProc) - pitch shifting (with or without formant correction), vocoding, automatic pitch correction and harmonizing of singing voice.
 * [The Infamous EWham](http://ssj71.github.io/infamousPlugins/plugs.html#ewham) - version of a pitch shifter.
