@@ -170,6 +170,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
 * https://github.com/ngeiswei/zynayumi - based on ayumi, a highly precise emulation of the YM2149.
 * https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
+* https://github.com/linuxmao-org/VL1-emulator - emulation of a Casio VL-Tone VL1 based on code by PolyValens
 
 #### Organ
 * https://github.com/DISTRHO/Nekobi - Simple single-oscillator synth based on the Roland TB-303.
