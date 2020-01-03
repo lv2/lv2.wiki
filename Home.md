@@ -307,6 +307,7 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
 * https://github.com/nickolas360/freeze - for freezing tracks in a digital audio workstation—that is, temporarily rendering a track as audio to reduce CPU/DSP load.
+* https://github.com/onkelDead/tascam.lv2 - LV2 plugin to control Tascam US-16x08 interface via cutsom alsa driver
 
 ### Processing & FX
 * [x42 Instrument Tuna](http://x42-plugins.com/x42/x42-tuner) - musical instrument tuner with strobe characteristics in LV2 plugin format.
