@@ -700,3 +700,7 @@ todo: sort the order of;
 
 ## To sort
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
+
+## Disadvantages?
+* No changing number of ports after starting an LV2 plugin.
+* No control ramp extension (yet).
