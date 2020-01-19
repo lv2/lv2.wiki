@@ -705,3 +705,4 @@ todo: sort the order of;
 * No changing number of ports after starting an LV2 plugin.
 * No control ramp extension (yet).
 * Turtle, even though it's not XML, still puts some developers off.
+* User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
