@@ -138,6 +138,8 @@ Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
+* https://github.com/moddevices/mod-cv-plugins
+* https://github.com/BramGiesen/cv-lfo-blender-lv2
 
 #### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
