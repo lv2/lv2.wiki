@@ -112,7 +112,7 @@ These lists are not exhaustive.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-Precompiled Windows LV2 plugins are available from DISTRHO, Zam, x42, Carla, and Ardour, for Moony.lv2 and Sherlock.lv2, as well as the non-free Harrison's XT plugins.
+Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x42, Open Music Kontrollers, and come bundled with Carla, Ardour, as well as the non-free XT plugins with Harrison Mixbus.
 
 ### Tools
 * https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
