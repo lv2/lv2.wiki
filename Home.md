@@ -688,7 +688,7 @@ todo: sort the order of;
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 
 ## Further information
-* LWN.net: [https://lwn.net/Articles/264823/ LV2 Released] - Wed, 09 Jan 2008
+* LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 * [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
