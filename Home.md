@@ -651,7 +651,7 @@ todo: sort the order of;
 * https://github.com/hotguac/Sprola - a DSL with the purpose of simplifying the creation of an audio plugin in the LV2 format. Other plugin targets and GUI creation is out of the project's scope.
 * https://github.com/bgribble/mfp - Music For Programmers, a graphical patching language, patches can be saved as LV2 plugins
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
-* [JUCE](https://github.com/DISTRHO/juce) - fork only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123) :/
+* [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) and [DISTRHO/JUCE](https://github.com/DISTRHO/juce) - forks only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123)
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 
 ## Testing
@@ -681,7 +681,8 @@ todo: sort the order of;
 * [lv2_list_plugin_presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_list_plugin_presets.py) - list all preset URIs of an LV2 plugin with the given URI
 * https://gitlab.com/Jofemodo/preset2lv2 - converts several native preset formats to an LV2 bundle containing one or more banks
 * [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
-* https://github.com/lvtk/ttl2c - Turtle to header conversion utility for LV2 Plugin developers.
+* https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
+* https://github.com/lv2-porting-project/lv2-ttl-generator/blob/master/generate-lv2-ttl.py
 * [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
 * https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
