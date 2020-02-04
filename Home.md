@@ -444,6 +444,9 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 * https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
 * https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
 * https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
+* https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
+* https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
+* https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
 * https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
