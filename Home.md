@@ -530,6 +530,7 @@ Further info:
 ### Further extensions
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext/)
+** [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
 ** [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
 ** [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
 ** [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
