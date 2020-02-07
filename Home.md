@@ -552,6 +552,8 @@ Further info:
   * [Sord API](http://drobilla.net/docs/sord/)
 * [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 * [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
+  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
+  * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 * [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
 * [timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
@@ -572,6 +574,8 @@ Further info:
 * https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple.
 * https://github.com/poidl/lv2 - Minimal lv2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
+  * [Prokopyl comments on lv2rs: Creating LV2 plugins in Rust](https://old.reddit.com/r/rust/comments/bawmbs/lv2rs_creating_lv2_plugins_in_rust/ekf32o7/)
+  * [LV2 crate implementation and design - Ecosystem / lv2 - Rust Audio](https://rust-audio.discourse.group/t/lv2-crate-implementation-and-design/71)
 * https://github.com/poidl/lv2_raw - Exposes the raw LV2 interface to Rust
 * https://github.com/allen-marshall/lv2-se-bundle - Rust library for reading/writing LV2 bundle RDF data.
 * https://github.com/pombredanne/rust-lilv - Rust bindings for lilv, a library for simple use of LV2 plugins
