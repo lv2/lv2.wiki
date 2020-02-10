@@ -131,6 +131,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 
 ### Synthesis
 #### Modular
+See the thread [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) on LinuxMusicians.com for more details.
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
