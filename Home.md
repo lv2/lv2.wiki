@@ -188,6 +188,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
 * [timowest/flute-lv2](https://github.com/timowest/flute-lv2) - waveguide based physical flute model.
 * [linuxmao-org/WaveNetVA](https://github.com/linuxmao-org/WaveNetVA) - feed-forward WaveNet for black-box virtual analog modeling, implemented using JUCE.
+* [jpcima/string-machine](https://github.com/jpcima/string-machine) - Digital model of electronic string ensemble instrument	
 
 #### Granular
 * https://github.com/kneitinger/syncrose
