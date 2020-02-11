@@ -186,14 +186,15 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 #### Modelled
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
-* https://github.com/timowest/flute-lv2 - waveguide based physical flute model.
+* [timowest/flute-lv2](https://github.com/timowest/flute-lv2) - waveguide based physical flute model.
+* [linuxmao-org/WaveNetVA](https://github.com/linuxmao-org/WaveNetVA) - feed-forward WaveNet for black-box virtual analog modeling, implemented using JUCE.
 
 #### Granular
 * https://github.com/kneitinger/syncrose
 
 #### Various / to sort
 * https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
-* https://github.com/jeremysalwen/Minicomputer-LV2 - for creating experimental electronic sounds for industrial, glitch and IDM.
+* https://github.com/linuxmao-org/Minicomputer - makes experimental electronic sounds for industrial, glitch and IDM.
 * https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
@@ -341,6 +342,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Duffer](http://ssj71.github.io/infamousPlugins/plugs.html#duffer)
 * [The Infamous Lush Life](http://ssj71.github.io/infamousPlugins/plugs.html#lushlife)
 * https://github.com/adct-the-experimenter/import-audio-DAW-BAE - export audio to Binaural Audio Editor sound tracks from your favourite DAW.
+* [linuxmao-org/surge-fx](https://github.com/linuxmao-org/surge-fx) - Surge FX as a separate plugin, built with JUCE.
 
 ### Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
