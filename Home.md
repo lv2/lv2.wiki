@@ -93,19 +93,19 @@ These lists are not exhaustive.
 * [x42-plugins](http://x42-plugins.com/x42/) - professional audio processing units.
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
-* https://github.com/zamaudio/zam-plugins
-* https://github.com/ssj71/infamousPlugins
+* [zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins)
+* [ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins)
 * [Teliasopia Plugins](https://sourceforge.net/projects/teliasopia/)
 * [ArtyFX](http://openavproductions.com/artyfx/) - artistic real-time audio effects from OpenAV.
-* https://github.com/ycollet/psi-plugins - psi-plugins from bsjones, uses the ntk widget library.
-* https://github.com/ssj71/rkrlv2 - Rakarrack effects ported to LV2.
+* [ycollet/psi-plugins](https://github.com/ycollet/psi-plugins) - psi-plugins from bsjones, uses the ntk widget library.
+* [ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) - Rakarrack effects ported to LV2.
 * [MDA-LV2](http://drobilla.net/software/mda-lv2) - port of the MDA plugins by Paul Kellett.
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
 * [swh-lv2](https://github.com/swh/lv2/tree/master/plugins) - port of the SWH plugins.
-* https://github.com/moddevices/tap-lv2 - port of the TAP (Tom's Audio Processing) plugins.
-* https://github.com/linuxmao-org/njl-lv2 - port of Nick Lambs njl plugins.
-* https://github.com/linuxmao-org/vcf-lv2 - port of Matthias Nagorni's VCF plugins.
-* https://github.com/linuxmao-org/shiru-plugins - port of Shiru's plugins, using DPF.
+* [moddevices/tap-lv2](https://github.com/moddevices/tap-lv2) - port of the TAP (Tom's Audio Processing) plugins.
+* [linuxmao-org/njl-lv2](https://github.com/linuxmao-org/njl-lv2) - port of Nick Lambs njl plugins.
+* [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
+* [linuxmao-org/shiru-plugins](https://github.com/linuxmao-org/shiru-plugins) - port of Shiru's plugins, using DPF.
 * https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
 * [DISTRHO ndc Plugs](https://github.com/DISTRHO/ndc-Plugs) - DPF'ied ports of some plugins from Niall Moody.
 * https://github.com/klem23/noise_factory - plugins for digital music on Linux.
@@ -172,13 +172,13 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
 
 #### Chiptune
-* https://github.com/ssj71/reMID.lv2 - implementation of a MOS8580 6581 SID chip.
-* https://github.com/ngeiswei/zynayumi - based on ayumi, a highly precise emulation of the YM2149.
-* https://github.com/jpcima/ADLplug - FM Chip Synthesizer — OPL & OPN.
-* https://github.com/linuxmao-org/VL1-emulator - emulation of a Casio VL-Tone VL1 based on code by PolyValens
+* [ssj71/reMID.lv2](https://github.com/ssj71/reMID.lv2) - implementation of a MOS8580 6581 SID chip.
+* [ngeiswei/zynayumi](https://github.com/ngeiswei/zynayumi) - based on ayumi, a highly precise emulation of the YM2149.
+* [jpcima/ADLplug](https://github.com/jpcima/ADLplug_ - FM Chip Synthesizer — OPL & OPN.
+* [linuxmao-org/VL1-emulator](https://github.com/linuxmao-org/VL1-emulator) - emulation of a Casio VL-Tone VL1 based on code by PolyValens
 
 #### Organ
-* https://github.com/DISTRHO/Nekobi - Simple single-oscillator synth based on the Roland TB-303.
+* [DISTRHO/Nekobi](https://github.com/DISTRHO/Nekobi) - Simple single-oscillator synth based on the Roland TB-303.
 * [setBfree](http://setbfree.org/) - tonewheel organ.
   * https://github.com/vallsv/setbfree-controller.lv2 - LV2 controller to tune setBFree synthetizer
 * https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
@@ -364,19 +364,21 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 ### Reverb & convolution
 * https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
-* https://github.com/Anchakor/ir.lv2  - impulse response (convolution) plugin (for reverb and cabinet simulation).
-* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
-* https://github.com/DISTRHO/MVerb
-* https://github.com/kushview/roboverb - Interstellar Reverb.
+* [DISTRHO/MVerb](https://github.com/DISTRHO/MVerb)
+* [kushview/roboverb](https://github.com/kushview/roboverb) - Interstellar Reverb.
 * https://auburnsounds.com/products/Panagement.html - Binaural Realistic Reverb
+* [linuxmao-org/fogpad](https://github.com/linuxmao-org/fogpad) - reflections can be frozen, filtered, pitch shifted and ultimately disintegrated
+* [Anchakor/ir.lv2](https://github.com/Anchakor/ir.lv2)  - impulse response (convolution) plugin (for reverb and cabinet simulation).
+* [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 
 ### Delay
-* https://github.com/MrBollie/bolliedelay.lv2
-* https://github.com/MrBollie/bolliedelayxt.lv2
+* [MrBollie/bolliedelay.lv2](https://github.com/MrBollie/bolliedelay.lv2)
+* [MrBollie/bolliedelayxt.lv2](https://github.com/MrBollie/bolliedelayxt.lv2)
 * [ryukau/SevenDelay](https://github.com/ryukau/LV2Plugins#SevenDelay) - 7th order lagrange fractional delay, 7 times oversampled.
+* [linuxmao-org/regrader](https://github.com/linuxmao-org/regrader) - delay repeats degrade in resolution
 
 ### Sound retainer
-* https://github.com/MrBollie/bollieretain.lv2 - sound retainer.
+* [MrBollie/bollieretain.lv2](https://github.com/MrBollie/bollieretain.lv2) - sound retainer.
 
 ### Chorus
 * https://github.com/Umcaruje/tfchorus - port of TF Chorus.
