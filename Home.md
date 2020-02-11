@@ -683,18 +683,19 @@ todo: sort the order of;
 * [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
-* https://github.com/moddevices/lv2bm - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
-* https://github.com/x42/mididebug.lv2 - MIDI message generator.
-* https://github.com/LiamLombard/level-tester.lv2 - Simple LV2 audio plugin which logs input levels.
-* https://github.com/x42/nodelay.lv2 - audio delay line with latency reporting.
-* https://github.com/ventosus/patchdummy.lv2 - Plugin to test static and dynamic properties in LV2 with patch extension
+* [moddevices/lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
+* [x42/mididebug.lv2](https://github.com/x42/mididebug.lv2) - MIDI message generator.
+* [jpcima/midifuzz](https://github.com/jpcima/midifuzz) - MIDI Fuzzer to test plugin robustness
+* [LiamLombard/level-tester.lv2](https://github.com/LiamLombard/level-tester.lv2) - Simple LV2 audio plugin which logs input levels.
+* [x42/nodelay.lv2](https://github.com/x42/nodelay.lv2) - audio delay line with latency reporting.
+* [ventosus/patchdummy.lv2](https://github.com/ventosus/patchdummy.lv2) - Plugin to test static and dynamic properties in LV2 with patch extension
 
 ### UI
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
-* https://git.cuprictea.org/vkpugltest/ - Vulkan
+* https://git.cuprictea.org/vkpugltest - Vulkan
 
 ## Further tools
 * [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
