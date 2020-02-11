@@ -206,6 +206,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [ryukau/TrapezoidSynth](https://github.com/ryukau/LV2Plugins#TrapezoidSynth) - a monophonic synthesizer equipped with trapezoid oscillator made from a 5th order PTR ramp function.
 * [The Newtonator](http://newtonator.sourceforge.net/)
 * https://github.com/switryk/punk-console.lv2 - Atari Punk Console LV2 plugin
+* [linuxmao-org/EVALUA](https://github.com/linuxmao-org/EVALUA) - based on evaluation of math expressions, similar to the one-liner generative music C programs.
 * [Auburn Sounds](https://www.auburnsounds.com)	- commercial
 * [Cut Through Recordings](https://www.cutthroughrecordings.com/store) - commercial
 
