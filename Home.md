@@ -16,16 +16,6 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * IRC: #lv2, #lad, #lau, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
 
 ## LV2 hosts
-### Standalone
-* [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
-  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
-* [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
-  * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
-* [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
-* https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
-* https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
-  * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
-
 ### Graph & rack routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
@@ -54,6 +44,17 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * Any DAW that supports VST2 by using Carla as a plugin.
 * Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst).
 * Any DAW that supports VST2/VST3/AU/AAX by using Element as a plugin.
+
+### Standalone
+* [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
+  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
+* [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
+  * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
+* carla-single - single plugin of Carla
+* [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
+* https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
+* https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
+  * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
 
 ### Audio editing / processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
