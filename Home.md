@@ -132,7 +132,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 
 ### Synthesis
 #### Modular
-See the thread [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) on LinuxMusicians.com for more details.
+See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thread on LinuxMusicians.com for more details.
 * https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
 * https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
 * https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
@@ -142,6 +142,7 @@ See the thread [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=2070
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 * https://github.com/moddevices/mod-cv-plugins
 * https://github.com/BramGiesen/cv-lfo-blender-lv2
+* [ZLFO](https://git.zrythm.org/cgit/ZLFO/) - fully featured LFO for CV-based automation
 
 #### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
