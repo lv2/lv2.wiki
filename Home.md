@@ -17,12 +17,12 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 
 ## LV2 hosts
 ### Graph & rack routing
-* [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for Jack and LV2 based systems.
+* [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for JACK and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
   * [Ingen: A Meta-Modular Plugin Environment](https://lac.linuxaudio.org/2015/papers/24.pdf) - PDF by David E. Robillard.
-* [Carla](https://kx.studio/Applications:Carla) - fully-featured audio plugin host, graph and rack, support for many audio drivers, plugin and soundfont formats as well as sessions, MIDI and OSC control, runs stand-alone or as a plugin
+* [Carla](https://kx.studio/Applications:Carla) - fully-featured audio plugin host, both a stand-alone programme and an LV2 plugin, graph and rack modes, support for many audio drivers, plugin and soundfont formats, as well as sessions, MIDI and OSC control.
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - video of talk by Filipe Coelho.
-* [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
+* [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo.
 * [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD
   * [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
@@ -46,7 +46,7 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * Any DAW that supports VST2/VST3/AU/AAX by using Element as a plugin.
 
 ### Standalone
-* [Jalv](https://github.com/drobilla/jalv) - real-time Jack host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
+* [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
   * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
@@ -305,7 +305,7 @@ See the thread [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=2070
 * [x42 Meters](https://github.com/x42/meters.lv2) - collection of audio-level meters with GUI in LV2 plugin format.
 * [x42 Scope](http://x42-plugins.com/x42/x42-scope) - simple audio oscilloscope with variable time scale, triggering, cursors and numeric readout.
 * [x42 Spectrogram](http://x42-plugins.com/x42/x42-spectra)
-* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and Jack).
+* [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and JACK).
 * [DISTRHO glBars](https://github.com/DISTRHO/glBars) - an OpenGL bars visualization plugin.
 * [DISTRHO ProM](https://github.com/DISTRHO/ProM/) - LV2 plugin of [ProjectM](https://github.com/projectM-visualizer/projectm)
 
