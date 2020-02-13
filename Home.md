@@ -609,6 +609,8 @@ Further info:
 * See the UI module link in Specifications above.
 * LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
+  * [lvtk/go-pugl](https://github.com/lvtk/go-pugl) - Go bindings for pugl
+
 
 ### Widgets & toolkits
 todo: sort the order of;
