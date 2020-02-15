@@ -123,33 +123,33 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
   * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
 * https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
-* [Router](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
-* https://github.com/x42/plumbing.lv2 - small set of plugins for routing audio and MIDI data.
+* [OMK outer](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
+* [x42/plumbing.lv2](https://github.com/x42/plumbing.lv2) - small set of plugins for routing audio and MIDI data.
 
 ### Clock & tempo
-* https://github.com/x42/mclk.lv2 - MIDI Clock and MIDI realtime-message generator. 
-* https://git.open-music-kontrollers.ch/lv2/link.lv2 - Ableton link LV2 plugin bundle.
+* [x42/mclk.lv2](https://github.com/x42/mclk.lv2) - MIDI Clock and MIDI realtime-message generator. 
+* [OMK link.lv2](https://git.open-music-kontrollers.ch/lv2/link.lv2) - Ableton link LV2 plugin bundle.
 
 ### Synthesis
 #### Modular
 See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thread on LinuxMusicians.com for more details.
-* https://github.com/x42/controlfilter.lv2 - LV2 Control Port Parameter Filters - modular synth blocks
-* https://github.com/blablack/ams-lv2 - port of Alsa Modular Synth internal modules into LV2.
-* https://github.com/harryhaaren/avw.lv2 - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
+* [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
+* [blablack/ams-lv2](https://github.com/blablack/ams-lv2) - port of Alsa Modular Synth internal modules into LV2.
+* [harryhaaren/avw.lv2](https://github.com/harryhaaren/avw.lv2) - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * [Fomp](http://drobilla.net/software/fomp) - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
-* https://github.com/moddevices/mod-cv-plugins
-* https://github.com/BramGiesen/cv-lfo-blender-lv2
+* [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
+* [BramGiesen/cv-lfo-blender-lv2(https://github.com/BramGiesen/cv-lfo-blender-lv2)
 * [ZLFO](https://git.zrythm.org/cgit/ZLFO/) - fully featured LFO for CV-based automation
 
 #### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
 * https://github.com/thunderox/Minaton - A monophonic, subtractive, beefy analogue style bass and lead synth. 
 * [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
-* [triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
-* https://github.com/nicoroulet/RaffoSynth - Minimoog emulator, Rust
+* [thunderox/triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
+* [nicoroulet/RaffoSynth]https://github.com/nicoroulet/RaffoSynth) - Minimoog emulator, Rust
 
 #### Additive
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
@@ -157,7 +157,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [ryukau/IterativeSinCluster](https://github.com/ryukau/LV2Plugins#IterativeSinCluster) - an additive synthesizer, computes 512 sine waves for each note to make tone cluster.
 
 #### Wavetable
-* https://github.com/x42/gmsynth.lv2 - a General MIDI sample player plugin.
+* [x42/gmsynth.lv2](https://github.com/x42/gmsynth.lv2) - a General MIDI sample player plugin.
 * [openAV-Sorcer](http://openavproductions.com/sorcer/) - polyphonic wavetable synth.
 * [SGuitar](https://sourceforge.net/projects/sguitar/) - simple guitar rompler in format of LV2 plugin.
 
@@ -166,7 +166,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Yoshimi](http://yoshimi.sourceforge.net/) - a software audio synthesizer, originally forked from ZynAddSubFX.
 * [Helm](https://tytel.org/helm/) - polyphonic synth with lots of modulation.
 * [Surge](https://surge-synthesizer.github.io/) - previously sold as a commercial product, very powerful.
-* https://github.com/timowest/rogue - multimode softsynth.
+* [timowest/rogue](https://github.com/timowest/rogue) - multimode softsynth.
 
 #### FM
 * [Dexed](http://asb2m10.github.io/dexed/) - DX7 emulator.
@@ -174,15 +174,15 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 #### Chiptune
 * [ssj71/reMID.lv2](https://github.com/ssj71/reMID.lv2) - implementation of a MOS8580 6581 SID chip.
 * [ngeiswei/zynayumi](https://github.com/ngeiswei/zynayumi) - based on ayumi, a highly precise emulation of the YM2149.
-* [jpcima/ADLplug](https://github.com/jpcima/ADLplug_ - FM Chip Synthesizer — OPL & OPN.
+* [jpcima/ADLplug](https://github.com/jpcima/ADLplug) - FM Chip Synthesizer — OPL & OPN.
 * [linuxmao-org/VL1-emulator](https://github.com/linuxmao-org/VL1-emulator) - emulation of a Casio VL-Tone VL1 based on code by PolyValens
 
 #### Organ
 * [DISTRHO/Nekobi](https://github.com/DISTRHO/Nekobi) - Simple single-oscillator synth based on the Roland TB-303.
 * [setBfree](http://setbfree.org/) - tonewheel organ.
   * https://github.com/vallsv/setbfree-controller.lv2 - LV2 controller to tune setBFree synthetizer
-* https://github.com/sampov2/foo-yc20 - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
-* https://github.com/Jools64/Hammond-Novachord-LV2-Plugin - attempts to emulate the sound of the Hammond Novachord.
+* [sampov2/foo-yc20](https://github.com/sampov2/foo-yc20_ - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
+* [Jools64/Hammond-Novachord-LV2-Plugin](https://github.com/Jools64/Hammond-Novachord-LV2-Plugin) - attempts to emulate the sound of the Hammond Novachord.
 
 #### Modelled
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
@@ -681,7 +681,7 @@ Other projects:
 * https://github.com/brummer10/XFileSelect - A simple file select dialog.
 
 ### Drag & drop
-* https://github.com/lv2/suil/pull/12 [https://github.com/sadko4u/lsp-plugins/issues/67]
+* https://github.com/lv2/suil/pull/12
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html)
@@ -737,7 +737,8 @@ Other projects:
 ## To sort
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
 
-## Disadvantages?
+## Issues / disadvantages?
+* The examples still use GTK which is not recommended these days.
 * No changing number of ports after starting an LV2 plugin.
 * No control ramp extension (yet).
 * Turtle, even though it's not XML, still puts some developers off.
