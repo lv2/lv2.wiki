@@ -712,6 +712,9 @@ todo: sort the order of;
 * https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 
+## Packaging
+* [DebianMultimedia/Policy/LV2 - Debian Wiki](https://wiki.debian.org/DebianMultimedia/Policy/LV2) - describes the packaging of LV2 core specification within the Debian GNU/Linux distribution and the policy requirements for packaged LV2 hosts, plugins and extensions.
+
 ## Further information
 * LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
