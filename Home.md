@@ -634,8 +634,9 @@ Further info:
 
 ## GUI
 * See the UI module link in Specifications above.
-* LV2 mailing list: [plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - (Robin Gareus, March 2016)
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
+* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - Robin Gareus, Mar 16
+* [\[LV2\] RFC: ui:requestParameter feature](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2020-February/001958.html) - David Robillard, Feb 16
 
 ### Rendering and widget toolkits
 Related to plugins:
