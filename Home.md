@@ -142,7 +142,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 * [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
-* [BramGiesen/cv-lfo-blender-lv2(https://github.com/BramGiesen/cv-lfo-blender-lv2)
+* [BramGiesen/cv-lfo-blender-lv2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
 * [ZLFO](https://git.zrythm.org/cgit/ZLFO/) - fully featured LFO for CV-based automation
 
 #### Subtractive
