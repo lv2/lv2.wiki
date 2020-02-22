@@ -744,5 +744,6 @@ Other projects:
 * No changing number of ports after starting an LV2 plugin.
 * No control ramp extension (yet).
 * Turtle, even though it's not XML, still puts some developers off.
-* The order that hosts handle multiple plugin UIs is undefined
+* The order that hosts handle multiple plugin UIs is undefined.
+* Multi-binary/platform bundle behaviour is undefined.
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
