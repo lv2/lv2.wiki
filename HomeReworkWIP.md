@@ -59,7 +59,7 @@ Audio ports contain arrays with one float element per sample, allowing a block o
 
 ### Properties
 * **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
-** [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
+ * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
 
 This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
 
@@ -103,6 +103,38 @@ Properties:
 	
 Instances:
 * resize
+
+### Parameters
+* **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
+
+Classes	
+* ControlGroup
+ * CompressorControls
+ * EnvelopeControls
+ * FilterControls
+ * OscillatorControls
+
+Instances:
+* amplitude
+* attack
+* bypass
+* cutoffFrequency
+* decay
+* delay
+* dryLevel
+* frequency
+* gain
+* hold
+* pulseWidth
+* ratio
+* release
+* resonance
+* sampleRate
+* sustain
+* threshold
+* waveform
+* wetDryRatio
+* wetLevel
 
 ### Groups
 * **[Port Groups](http://lv2plug.in/ns/ext/port-groups)** - multi-channel groups of LV2 ports.
@@ -160,6 +192,14 @@ Instances:
 
 * **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
 
+Classes:
+* AutoMorphPort
+* MorphPort
+
+Properties:
+* currentType
+* supportsType
+
 ### MIDNAM 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
   * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h)
@@ -167,11 +207,26 @@ Instances:
   * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
   * a-fluidsynth (of Ardour)
 
-## State
+## URID
 * **[URID](http://lv2plug.in/ns/ext/urid)** - map URIs to and from integers, usually for performance reasons.
+
+Instances:
+* map
+* unmap
+
+## State
 * **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
+
+**Do not complicate the state model** - Implementations can assume the following: a) The current port values and state dictionary completely describe a plugin instance, at least well enough that saving and restoring will yield an "identical" instance from the user's perspective. b) Hosts are not expected to save and/or restore any other attributes of a plugin instance.
+
+**The "Property Principle"** - The main benefit of this meaningful state model is that it can double as a plugin control/query mechanism. For plugins that require more advanced control than simple control ports, instead of defining a set of commands, define properties whose values can be set appropriately. This provides both a way to control and save that state "for free", since there is no need to define commands and a set of properties for storing their effects. In particular, this is a good way for UIs to achieve more advanced control of plugins.
+
+This "property principle" is summed up in the phrase: "Don't stop; set playing to false".
+
+
 * **[Options](http://lv2plug.in/ns/ext/options)** - allows hosts to configure plugins.
-* **[Patch](http://lv2plug.in/ns/ext/patch/)** - vocabulary defining messages used to access and manipulate properties.
+
+## Presets
 * **[Presets](http://lv2plug.in/ns/ext/presets)** - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
   * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
 * **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
@@ -201,18 +256,102 @@ Instances:
 ### MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
+Classes:
+* Chunk
+* HexByte
+* MidiEvent
+ * SystemMessage
+  * SystemCommon
+   * QuarterFrame
+   * SongPosition
+   * SongSelect
+   * TuneRequest
+  * SystemExclusive
+  * SystemRealtime
+   * ActiveSense
+   * Clock
+   * Continue
+   * Reset
+   * Start
+   * Stop
+  * VoiceMessage
+   * Aftertouch
+   * Bender
+   * ChannelPressure
+   * Controller
+   * NoteOff
+   * NoteOn
+   * ProgramChange
+
+Properties:
+* benderValue
+* binding
+* byteNumber
+* channel
+* chunk
+* controllerNumber
+* controllerValue
+* noteNumber
+* pressure
+* programNumber
+* property
+* songNumber
+* songPosition
+* status
+* statusMask
+* velocity
+
 ### OSC
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
+* [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
+
+### Patch
+* **[Patch](http://lv2plug.in/ns/ext/patch/)** - vocabulary defining messages used to access and manipulate properties.
+
+Classes:
+* Message
+ * Request
+ * Copy
+ * Delete
+ * Get
+ * Insert
+ * Move
+ * Patch
+ * Put
+ * Set
+* Response
+  * Ack
+  * Error
+	
+Properties:
+* accept
+* add
+* body
+* context
+* destination
+* property
+* readable
+* remove
+* request
+* sequenceNumber
+* subject
+* value
+* writable
+	
+Instances:
+* wildcard
 
 ## Files
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
 ## GUI
-* **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
+### UI
 * **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
+
+### Log
 * **[Log](http://lv2plug.in/ns/ext/log/log.html)** - allows plugins to print log messages with an API much like the standard C printf functions.
 
-Further info:
+### See also
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
