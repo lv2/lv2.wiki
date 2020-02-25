@@ -48,31 +48,141 @@ Additionally there MUST be at least one other `rdf:type` which more precisely de
 * `lv2:AudioPort` - connected to an array of length sample_count with elements of C type float.
 * `lv2:ControlPort` - connected to a pointer to a single value of C type float.
 * `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
+* `lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
 
 Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
 
 * `displayPriority` - Indicates how important a port is to controlling the plugin.
+* [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
 #### Properties
-* [Port Properties](http://lv2plug.in/ns/ext/port-props) - property vocabulary describing how a plugin can be controlled.
+* **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
 ** [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
 
 This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
 
-* [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
+Properties:
+* displayPriority
+* rangeSteps
+
+Instances:
+* causesArtifacts
+* continuousCV
+* discreteCV
+* expensive
+* hasStrictBounds
+* logarithmic
+* notAutomatic
+* notOnGUI
+* supportsStrictBounds
+* trigger
+
 
 #### Buffers
-* [Buf Size](http://lv2plug.in/ns/ext/buf-size) - block length and port buffer size info, and block length restriction.
-* [Resize Port](http://lv2plug.in/ns/ext/resize-port) - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
+* **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
+
+Properties:
+* maxBlockLength
+* minBlockLength
+* nominalBlockLength
+* sequenceSize
+
+Instances:
+* boundedBlockLength
+* coarseBlockLength
+* fixedBlockLength
+* powerOf2BlockLength
+
+* **[Resize Port](http://lv2plug.in/ns/ext/resize-port)** - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
+
+Properties:
+* asLargeAs
+* minimumSize
+	
+Instances:
+* resize
 
 #### Groups
-* [Port Groups](http://lv2plug.in/ns/ext/port-groups) - multi-channel groups of LV2 ports.
+* **[Port Groups](http://lv2plug.in/ns/ext/port-groups)** - multi-channel groups of LV2 ports.
   * [drobilla.net : GStreamer LV2 Surround](https://drobilla.net/2009/08/12/gstreamer-lv2-surround.html)
-* [Morph](http://lv2plug.in/ns/ext/morph) - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
 
+Classes:
+* Element
+* Group
+ * AmbisonicGroup
+  * AmbisonicBH1P0Group
+  * AmbisonicBH1P1Group
+  * AmbisonicBH2P0Group
+  * AmbisonicBH2P1Group
+  * AmbisonicBH2P2Group
+  * AmbisonicBH3P0Group
+  * AmbisonicBH3P1Group
+  * AmbisonicBH3P2Group
+  * AmbisonicBH3P3Group
+ * DiscreteGroup
+  * FivePointOneGroup
+  * FivePointZeroGroup
+  * FourPointZeroGroup
+  * MidSideGroup
+  * MonoGroup
+  * SevenPointOneGroup
+  * SevenPointOneWideGroup
+  * SixPointOneGroup
+  * StereoGroup
+  * ThreePointZeroGroup
+ * InputGroup
+ * OutputGroup
+
+Properties:
+* element
+* group
+* mainInput
+* mainOutput
+* sideChainOf
+* source
+* subGroupOf
+
+Instances:
+* center
+* centerLeft 
+* centerRight
+* left
+* lowFrequencyEffects
+* rearCenter
+* rearLeft
+* rearRight
+* right
+* side
+* sideLeft
+* sideRight
+
+* **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
+
+#### MIDNAM 
+* [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
+  * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h)
+  * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
+  * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
+  * a-fluidsynth (of Ardour)
+
+### State
+* **[URID](http://lv2plug.in/ns/ext/urid)** - map URIs to and from integers, usually for performance reasons.
+* **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
+* **[Options](http://lv2plug.in/ns/ext/options)** - allows hosts to configure plugins.
+* **[Patch](http://lv2plug.in/ns/ext/patch/)** - vocabulary defining messages used to access and manipulate properties.
+* **[Presets](http://lv2plug.in/ns/ext/presets)** - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
+  * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
+* **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
+  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
+
+### Units
+* **[Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+  * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
+* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+  * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
 
 ### Atoms
-* [Atom](http://lv2plug.in/ns/ext/atom) - generic value container and several data types.
+* **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
   * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
@@ -83,42 +193,16 @@ This vocabulary defines various properties for plugin ports, which can be used t
   * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
   * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
-### MIDI
-* [MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
-* [URID](http://lv2plug.in/ns/ext/urid) - map URIs to and from integers, usually for performance reasons.
-* [Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
-  * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
-* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
-  * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
-
-### MIDNAM 
-* [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
-  * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h)
-  * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
-  * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
-  * a-fluidsynth (of Ardour)
+#### MIDI
+* **[MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
 ### Files
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
-### State
-* [Options](http://lv2plug.in/ns/ext/options) - allows hosts to configure plugins.
-* [Patch](http://lv2plug.in/ns/ext/patch/) - vocabulary defining messages used to access and manipulate properties.
-* [Presets](http://lv2plug.in/ns/ext/presets) - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
-  * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
-* [State](http://lv2plug.in/ns/ext/state) - allows hosts to save and restore a plugin instance's state.
-* [Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest) - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
-  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
-
-### Processing
-* [Worker](http://lv2plug.in/ns/ext/worker) - allows scheduling of work to be performed in another thread.
-* [Threads](https://github.com/drobilla/lv2/pull/33) - inform plugins to set-up correct realtime schedule priorities for required background threads.
-
-
 ### GUI
-* [Parameters](http://lv2plug.in/ns/ext/parameters) - vocabulary of common parameters used to assign meaning to controls.
-* [UI](http://lv2plug.in/ns/extensions/ui) - used to create User Interfaces (UIs) for LV2 plugins.
-* [Log](http://lv2plug.in/ns/ext/log/log.html) - allows plugins to print log messages with an API much like the standard C printf functions.
+* **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
+* **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
+* **[Log](http://lv2plug.in/ns/ext/log/log.html)** - allows plugins to print log messages with an API much like the standard C printf functions.
 
 Further info:
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
