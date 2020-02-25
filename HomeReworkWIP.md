@@ -706,22 +706,15 @@ Instances
 
 # Libraries
 ## C
-
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
   * [Sord API](http://drobilla.net/docs/sord/)
 * [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 * [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
 
-
 ## C++
 * [LVTK](https://lvtk.org/) - an API for writing LV2 Plugins in C++.
 * https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
 * https://github.com/milasudril/lv2plug - Lightweight LV2 interface wrapper
-* https://github.com/adsr/lv2h
-* https://github.com/harryhaaren/Lv2Host - simple class that will load a LV2 plugin.
-
-## C#
-* https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
@@ -733,7 +726,6 @@ Instances
   * [LV2 crate implementation and design - Ecosystem / lv2 - Rust Audio](https://rust-audio.discourse.group/t/lv2-crate-implementation-and-design/71)
 * https://github.com/poidl/lv2_raw - Exposes the raw LV2 interface to Rust
 * https://github.com/allen-marshall/lv2-se-bundle - Rust library for reading/writing LV2 bundle RDF data.
-* https://github.com/pombredanne/rust-lilv - Rust bindings for lilv, a library for simple use of LV2 plugins
 
 ## Go
 * https://github.com/lvtk/go - LV2 related Go bindings and packages.
@@ -874,13 +866,23 @@ Other projects:
 * [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
 
-
 # LV2 hosts
 ## Libaries
+### C
 * [Lilv](http://drobilla.net/software/lilv) - host library.
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
   * https://github.com/moddevices/lilvlib - build script for lilvlib and its python3-lilv dependency.
+
+### C+
+* https://github.com/adsr/lv2h
+* https://github.com/harryhaaren/Lv2Host - simple class that will load a LV2 plugin.
+
+### C#
+* https://github.com/atsushieno/lilv-sharp - lilv C# binding (very immature) you cannot really generate the sources without fixed lilv.
+
+### Rust
+* https://github.com/pombredanne/rust-lilv - Rust bindings for lilv, a library for simple use of LV2 plugins
 
 ## Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
