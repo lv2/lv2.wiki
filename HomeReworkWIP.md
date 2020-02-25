@@ -606,8 +606,20 @@ Properties:
 Instances:
 * wildcard
 
-## GUI
-### UI
+## Log
+* **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
+
+Classes:
+* Entry
+ * Error
+ * Note
+ * Trace
+ * Warning
+
+Instances
+* log
+
+## UI
 * **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
 
 "UIs are implemented as an LV2UI_Descriptor loaded via lv2ui_descriptor() in a shared library, and are distributed in bundles just like plugins.
@@ -663,24 +675,66 @@ Instances
 * showInterface
 * touch
 
-### Log
-* **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
-
-Classes:
-* Entry
- * Error
- * Note
- * Trace
- * Warning
-
-Instances
-* log
-
-### See also
+* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - Robin Gareus, Mar 16
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
 * [Ardour: LV2 options for UI theme](https://github.com/Ardour/ardour/commit/80e30ea0d19815)
+* [\[LV2\] RFC: ui:requestParameter feature](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2020-February/001958.html) - David Robillard, Feb 16
+
+### Rendering and widget libraries
+Related to plugins:
+* [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
+* [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
+  * [lvtk/go-pugl](https://github.com/lvtk/go-pugl) - Go bindings for pugl
+* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
+  * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
+  * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
+* [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
+* [OpenAV AVTK](http://openavproductions.com/avtk/)
+  * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
+* https://github.com/x42/robtk - Robin's LV2 UI ToolKit. x42. Robin doesn't recommend using.
+  * https://github.com/domohawk/rtkgain - example lv2 plugin for robtk
+* https://github.com/alex-tee/ztoolkit - (Ztk) is a GUI toolkit for LV2 plugins heavily inspired by GTK, used by Zrythm
+* [MRuby-Zest](https://github.com/mruby-zest) - used by ZynAddSubFX
+  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
+* https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL, used by BSEQuencer, etc.
+  * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
+* https://github.com/geontime/redkite - small GUI toolkit, used by Geonkick
+* [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
+* https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining, further and improved widgets, used by Non-DAW
+
+Other projects:
+* https://github.com/Immediate-Mode-UI/Nuklear - a minimal-state, immediate-mode graphical user interface toolkit written in ANSI C and licensed under public domain.
+  * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about - Example LV2 plugin bundle for the nuklear GUI
+* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
+* https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
+  * https://github.com/jpcima/skeleton.lv2 - Quick-start template for LV2 plugins with GUI
+	* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
+* https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL.
+* [Yue](https://libyue.com/) - library for creating native cross-platform GUI apps.
+* [LittlevGL](https://littlevgl.com/) - embedded GUI Library.
+* [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
+* https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
+* [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
+* [SDL-widgets](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
+* https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
+* https://github.com/moddevices/modgui-embed - allows regular hosts to see MODGUIs as if they were LV2 X11 UIs.
+
+### File dialogs
+* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
+* https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
+* https://github.com/brummer10/XFileSelect - A simple file select dialog.
+
+### Drag & drop
+* https://github.com/lv2/suil/pull/12
+
+### Testing
+* https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
+* https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
+* https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
+* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
+* https://git.cuprictea.org/vkpugltest - Vulkan
 
 ## Further extensions
 ### MOD
@@ -766,58 +820,6 @@ Instances
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [iPlug2](https://github.com/iPlug2/iPlug2/issues/105) (ALPHA)
 
-# GUI
-* See the UI module link in Specifications above.
-* [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
-* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - Robin Gareus, Mar 16
-* [\[LV2\] RFC: ui:requestParameter feature](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2020-February/001958.html) - David Robillard, Feb 16
-
-## Rendering and widget toolkits
-Related to plugins:
-* [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
-  * [lvtk/go-pugl](https://github.com/lvtk/go-pugl) - Go bindings for pugl
-* https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
-  * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
-  * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
-* [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
-* [OpenAV AVTK](http://openavproductions.com/avtk/)
-  * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
-* https://github.com/x42/robtk - Robin's LV2 UI ToolKit. x42. Robin doesn't recommend using.
-  * https://github.com/domohawk/rtkgain - example lv2 plugin for robtk
-* https://github.com/alex-tee/ztoolkit - (Ztk) is a GUI toolkit for LV2 plugins heavily inspired by GTK, used by Zrythm
-* [MRuby-Zest](https://github.com/mruby-zest) - used by ZynAddSubFX
-  * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
-* https://github.com/sjaehn/BWidgets - Widget toolkit based on Cairo and PUGL, used by BSEQuencer, etc.
-  * https://github.com/sjaehn/BAmp - Simple amplifier LV2 plugin using BWidgets GUI.
-* https://github.com/geontime/redkite - small GUI toolkit, used by Geonkick
-* [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
-* https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining, further and improved widgets, used by Non-DAW
-
-Other projects:
-* https://github.com/Immediate-Mode-UI/Nuklear - a minimal-state, immediate-mode graphical user interface toolkit written in ANSI C and licensed under public domain.
-  * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about - Example LV2 plugin bundle for the nuklear GUI
-* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
-* https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
-  * https://github.com/jpcima/skeleton.lv2 - Quick-start template for LV2 plugins with GUI
-	* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
-* https://github.com/wrl/rutabaga - a toolkit for developing user interfaces with openGL.
-* [Yue](https://libyue.com/) - library for creating native cross-platform GUI apps.
-* [LittlevGL](https://littlevgl.com/) - embedded GUI Library.
-* [nana](https://github.com/cnjinhao/nana) - cross-platform GUI applications with modern C++11 style.
-* https://github.com/andlabs/libui - Simple and portable (but not inflexible) GUI library in C.
-* [GLV GUI Toolkit](http://w2.mat.ucsb.edu/glv/) - a GUI building toolkit written in C++ for Linux, OSX, and Win32.
-* [SDL-widgets](http://members.chello.nl/w.boeke/SDL-widgets/) - a GUI toolkit on top of the SDL libraries, written in C++.
-* https://github.com/lvtk/cefui - [CEF3](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage) powered LV2 UI
-* https://github.com/moddevices/modgui-embed - allows regular hosts to see MODGUIs as if they were LV2 X11 UIs.
-
-## File dialogs
-* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
-* https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
-* https://github.com/brummer10/XFileSelect - A simple file select dialog.
-
-## Drag & drop
-* https://github.com/lv2/suil/pull/12
-
 # Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html)
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
@@ -833,14 +835,6 @@ Other projects:
 * [LiamLombard/level-tester.lv2](https://github.com/LiamLombard/level-tester.lv2) - Simple LV2 audio plugin which logs input levels.
 * [x42/nodelay.lv2](https://github.com/x42/nodelay.lv2) - audio delay line with latency reporting.
 * [ventosus/patchdummy.lv2](https://github.com/ventosus/patchdummy.lv2) - Plugin to test static and dynamic properties in LV2 with patch extension
-
-## UI
-* https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
-* https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
-* https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
-* https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
-* https://git.cuprictea.org/vkpugltest - Vulkan
-
 
 # Command-line tools
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
