@@ -30,6 +30,106 @@ This wiki page is a living document, an incomplete work in progress. It was crea
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
 * [LV2: LV2 Core](https://lv2plug.in/doc/html/group__lv2core.html)
 
+Classes:
+* Designation
+ * Channel
+ * Parameter
+* ExtensionData
+* Feature
+* PluginBase
+ * Plugin
+  * DelayPlugin
+   * ReverbPlugin
+  * DistortionPlugin
+   * WaveshaperPlugin
+  * DynamicsPlugin
+   * AmplifierPlugin
+   * CompressorPlugin
+   * EnvelopePlugin
+   * ExpanderPlugin
+   * GatePlugin
+   * LimiterPlugin
+  * FilterPlugin
+   * AllpassPlugin
+   * BandpassPlugin
+   * CombPlugin
+   * EQPlugin
+    * MultiEQPlugin
+    * ParaEQPlugin
+   * HighpassPlugin
+   * LowpassPlugin
+* GeneratorPlugin
+ * ConstantPlugin
+ * InstrumentPlugin
+ * OscillatorPlugin
+* MIDIPlugin
+* ModulatorPlugin
+ * ChorusPlugin
+ * FlangerPlugin
+ * PhaserPlugin
+* ReverbPlugin
+* SimulatorPlugin
+ * ReverbPlugin
+* SpatialPlugin
+* SpectralPlugin
+ * PitchPlugin
+* UtilityPlugin
+ * AnalyserPlugin
+ * ConverterPlugin
+ * FunctionPlugin
+ * MixerPlugin
+* Point
+* ScalePoint
+* PortBase
+ * Port
+  * AudioPort
+  * CVPort
+  * ControlPort
+  * InputPort
+  * OutputPort
+* PortProperty
+* Specification
+* Symbol
+
+Properties:
+* appliesTo
+* binary
+* default
+* designation
+* documentation
+* enabled
+* extensionData
+* freeWheeling
+* index
+* latency
+* maximum
+* microVersion
+* minimum
+* minorVersion
+* name
+* optionalFeature
+* port
+* portProperty
+* project
+* prototype
+* requiredFeature
+* scalePoint
+* shortName
+* symbol
+
+Instances:
+* connectionOptional
+* control
+* enumeration
+* hardRTCapable
+* inPlaceBroken
+* integer
+* isLive
+* isSideChain
+* reportsLatency
+* sampleRate
+* toggled
+
 ## Bundles & paths
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
@@ -217,18 +317,84 @@ Instances:
 ## State
 * **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
 
+"The "state" defined here is conceptually a key:value dictionary, with URI keys and values of any type. For performance reasons the key and value type are actually a "URID", a URI mapped to an integer. A single key:value pair is called a "property".
+
+"This state model is simple yet has many benefits:
+
+* Both fast and extensible thanks to URID keys.
+* No limitations on possible value types.
+* Easy to serialise in almost any format.
+* Easy to store in a typical "map" or "dictionary" data structure.
+* Elegantly described in Turtle, so state can be described in LV2 data files (including presets).
+* Does not impose any file formats, data structures, or file system requirements.
+* Suitable for portable persistent state as well as fast in-memory snapshots.
+* Keys may be well-defined and used meaningfully across several implementations.
+* State may be dynamic, but plugins are not required to have a dynamic dictionary data structure available.
+
 **Do not complicate the state model** - Implementations can assume the following: a) The current port values and state dictionary completely describe a plugin instance, at least well enough that saving and restoring will yield an "identical" instance from the user's perspective. b) Hosts are not expected to save and/or restore any other attributes of a plugin instance.
 
 **The "Property Principle"** - The main benefit of this meaningful state model is that it can double as a plugin control/query mechanism. For plugins that require more advanced control than simple control ports, instead of defining a set of commands, define properties whose values can be set appropriately. This provides both a way to control and save that state "for free", since there is no need to define commands and a set of properties for storing their effects. In particular, this is a good way for UIs to achieve more advanced control of plugins.
 
 This "property principle" is summed up in the phrase: "Don't stop; set playing to false".
 
+Classes:
+* Changed
+* State
 
+Properties:
+* state
+
+Instances:
+* interface
+* loadDefaultState
+* makePath
+* mapPath
+* threadSafeRestore
+
+## Files
+Plugins may need to refer to existing files (e.g. loaded samples) in their state. This is done by storing the file's path as a property just like any other value. However, there are some rules which MUST be followed when storing paths, see state:mapPath for details. Plugins MUST use the type atom:Path for all paths in their state.
+
+Plugins are strongly encouraged to avoid creating files, instead storing all state as properties. However, occasionally the ability to create files is necessary. To make this possible, the host can provide the feature state:makePath which allocates paths for plugin-created files. Plugins MUST NOT create files in any other locations.
+
+* [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
+
+## Options
 * **[Options](http://lv2plug.in/ns/ext/options)** - allows hosts to configure plugins.
+
+Classes:
+* Option
+
+Properties:
+* requiredOption
+* supportedOption
+
+Instances:
+* interface
+* options
 
 ## Presets
 * **[Presets](http://lv2plug.in/ns/ext/presets)** - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
   * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
+
+"This vocabulary describes a format for presets (i.e. named sets of control values and possibly other state) for LV2 plugins. The structure of a pset:Preset is deliberately identical to that of an lv2:Plugin, and can be thought of as a plugin template or overlay.
+
+"Presets may be defined in any bundle, including the plugin's bundle, separate third party preset bundles, or user preset bundles saved by hosts. Since preset data tends to be large, it is recommended that plugins describe presets in a separate file(s) to avoid slowing down hosts. The manifest.ttl of a bundle containing presets should list the presets like so:
+
+> eg:mypreset
+>     a             pset:Preset ;
+>     lv2:appliesTo eg:myplugin ;
+>     rdfs:seeAlso  <mypreset.ttl> .
+
+Classes:
+* Bank
+* Preset
+
+Properties:
+* bank
+* preset
+* value
+
+## Dynamic Manifest
 * **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
   * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
 
@@ -239,19 +405,82 @@ This "property principle" is summed up in the phrase: "Don't stop; set playing t
 ## Time
 * [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
   * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
-* [timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
+
+Classes:
+* Position
+ * Rate
+ * Time
+
+Properties:
+* bar
+* barBeat
+* beat
+* beatUnit
+* beatsPerBar
+* beatsPerMinute
+* frame
+* framesPerSecond
+* position
+* speed
+
+* [OMK timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 
 ## Atoms
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
-  * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
-  * [util.h](http://lv2plug.in/doc/html/util_8h.html)
-  * [ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
-  * [netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
+
+An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
+
+Every atom starts with an LV2_Atom header, followed by the contents. This allows code to process atoms without requiring special code for every type of data. For example, plugins that mutually understand a type can be used together in a host that does not understand that type, because the host is only required to copy atoms, not interpret their contents. Similarly, plugins (such as routers, delays, or data structures) can meaningfully process atoms of a type unknown to them.
+
+Atoms should be used anywhere values of various types must be stored or transmitted. The port type AtomPort can be used to transmit atoms via ports. An AtomPort that contains an Sequence can be used for sample accurate event communication, such as MIDI, and replaces the earlier event extension.
+
+Classes
+* Atom
+ * Bool
+ * Chunk
+ * Literal
+ * Number
+  * Double
+  * Float
+  * Int
+  * Long
+ * Object
+  * Blank
+  * Resource
+ * Property
+ * Sequence
+ * String
+  * URI
+  * Path
+ * Tuple
+ * URID
+ * Vector
+  * Sound
+* AtomPort
+* Event
+
+Properties:
+* beatTime
+* bufferType
+* cType
+* childType
+* frameTime
+* supports
+	
+Instances:
+* atomTransfer
+* eventTransfer
+
+* [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
+* [util.h](http://lv2plug.in/doc/html/util_8h.html)
 * [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
-  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
-  * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
+* [OMK ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
+* [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
+* [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
+* [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
+
 
 ### MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
@@ -306,7 +535,7 @@ Properties:
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
 
 ### Patch
-* **[Patch](http://lv2plug.in/ns/ext/patch/)** - vocabulary defining messages used to access and manipulate properties.
+* **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
 
 Classes:
 * Message
@@ -341,15 +570,75 @@ Properties:
 Instances:
 * wildcard
 
-## Files
-* [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
-
 ## GUI
 ### UI
 * **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
 
+"UIs are implemented as an LV2UI_Descriptor loaded via lv2ui_descriptor() in a shared library, and are distributed in bundles just like plugins.
+
+"UIs are associated with plugins in data:
+
+> @prefix ui: <http://lv2plug.in/ns/extensions/ui#> .
+
+> <http://my.plugin>   ui:ui     <http://my.pluginui> .
+> <http://my.pluginui> a         ui:GtkUI ;
+>                      ui:binary <myui.so> .
+
+where <http://my.plugin> is the URI of the plugin, <http://my.pluginui> is the URI of the plugin UI and <myui.so> is the relative URI to the shared object file.
+
+"It is possible to have multiple UIs for the same plugin, or to have the UI for a plugin in a different bundle from the actual plugin - this way people other than the plugin author can write plugin UIs independently without editing the original plugin bundle.
+
+"Note that the process that loads the shared object file containing the UI code and the process that loads the shared object file containing the actual plugin implementation are not necessarily the same process (and not even necessarily on the same machine). This means that plugin and UI code MUST NOT use singletons and global variables and expect them to refer to the same objects in the UI and the actual plugin. The function callback interface defined in this header is the only method of communication between UIs and plugin instances (extensions may define more, though this is discouraged unless absolutely necessary since the significant benefits of network transparency and serialisability are lost)."
+
+Classes	
+* PortNotification
+* PortProtocol
+* UI
+ * CocoaUI
+ * Gtk3UI
+ * GtkUI
+ * Qt4UI
+ * Qt5UI
+ * WindowsUI
+ * X11UI
+
+Properties	
+* binary
+* notifyType
+* plugin
+* portIndex
+* portNotification
+* protocol
+* ui
+* updateRate
+* windowTitle
+
+Instances
+* fixedSize
+* floatProtocol
+* idleInterface
+* makeSONameResident
+* noUserResize
+* parent
+* peakProtocol
+* portMap
+* portSubscribe
+* resize
+* showInterface
+* touch
+
 ### Log
-* **[Log](http://lv2plug.in/ns/ext/log/log.html)** - allows plugins to print log messages with an API much like the standard C printf functions.
+* **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
+
+Classes:
+* Entry
+ * Error
+ * Note
+ * Trace
+ * Warning
+
+Instances
+* log
 
 ### See also
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
@@ -358,11 +647,16 @@ Instances:
 * [Ardour: LV2 options for UI theme](https://github.com/Ardour/ardour/commit/80e30ea0d19815)
 
 ## Further extensions
+### MOD
 * [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
-* [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext/) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
+
+### KXStudio
+* [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
   * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
   * [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
   * [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
+
+### OMK
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
 
