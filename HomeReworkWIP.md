@@ -166,6 +166,9 @@ Instances:
 * sampleRate
 * toggled
 
+* https://wiki.audacityteam.org/wiki/LV2_Categories
+* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
+
 ## Bundles & paths
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * .ttl - [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) / [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax)) / [RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
@@ -750,10 +753,6 @@ Other projects:
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
 
-## to sort
-* https://wiki.audacityteam.org/wiki/LV2_Categories
-* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
-
 # Libraries
 ## C
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
@@ -769,7 +768,6 @@ Other projects:
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
-* https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple.
 * https://github.com/poidl/lv2 - Minimal lv2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
   * [Prokopyl comments on lv2rs: Creating LV2 plugins in Rust](https://old.reddit.com/r/rust/comments/bawmbs/lv2rs_creating_lv2_plugins_in_rust/ekf32o7/)
@@ -784,13 +782,9 @@ Other projects:
 ## ECL Common Lisp
 * https://github.com/psilord/lv2-ecl - LV2 plugins in Embeddable Common-Lisp
 
-## OCaml
-* https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
-
 ## Pure
 * https://github.com/agraef/pure-lang/tree/master/pure-lv2 - generic LV2 plugin wrapper for Pure.
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
-* https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
 # Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
@@ -870,6 +864,13 @@ Other projects:
 
 ### Rust
 * https://github.com/pombredanne/rust-lilv - Rust bindings for lilv, a library for simple use of LV2 plugins
+* https://github.com/wmedrano/lilv-sys-rs - FFI for lilv, a C library to make the use of LV2 plugins simple.
+
+### OCaml
+* https://github.com/savonet/ocaml-lilv - OCaml bindings to the lilv library for using LV2 plugins.
+
+### Pure
+* https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
 ## Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
