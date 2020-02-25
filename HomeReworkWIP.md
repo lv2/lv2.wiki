@@ -706,10 +706,7 @@ Instances
 
 # Libraries
 ## C
-* [Lilv](http://drobilla.net/software/lilv) - host library.
-  * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
-  * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
-  * https://github.com/moddevices/lilvlib - build script for lilvlib and its python3-lilv dependency.
+
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
   * [Sord API](http://drobilla.net/docs/sord/)
 * [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
@@ -879,6 +876,32 @@ Other projects:
 
 
 # LV2 hosts
+## Libaries
+* [Lilv](http://drobilla.net/software/lilv) - host library.
+  * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
+  * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
+  * https://github.com/moddevices/lilvlib - build script for lilvlib and its python3-lilv dependency.
+
+## Standalone
+* [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
+  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
+* [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
+  * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
+* carla-single - single plugin of Carla
+* [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
+* https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
+* https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
+  * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
+
+## Audio editing / processing
+* [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
+* [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
+* [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
+* [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
+* [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
+* [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
+  * https://github.com/wwmm/pulseeffects
+
 ## Graph & rack routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for JACK and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
@@ -907,26 +930,6 @@ Other projects:
 * Any DAW that supports VST2 by using Carla as a plugin.
 * Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst).
 * Any DAW that supports VST2/VST3/AU/AAX by using Element as a plugin.
-
-## Standalone
-* [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
-  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
-* [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
-  * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
-* carla-single - single plugin of Carla
-* [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
-* https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
-* https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
-  * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
-
-## Audio editing / processing
-* [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
-* [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
-* [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
-* [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
-* [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
-* [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
-  * https://github.com/wwmm/pulseeffects
 
 ## DJing
 * [Mixxx](https://mixxx.org/) - [lv2_support](https://www.mixxx.org/wiki/doku.php/lv2_support)
