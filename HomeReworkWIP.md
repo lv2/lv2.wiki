@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 **LV2** is a plugin standard for audio systems. It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles".
 
 * [LV2 homepage](http://lv2plug.in)
