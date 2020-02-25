@@ -6,7 +6,6 @@
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video by unfa.
 * [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview video by falkTX.
-* [Let's make some plugins!](https://media.ccc.de/v/minilac16-ltsmakesomeplugins) - video of LAC 2016 talk by falkTX.
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
@@ -22,6 +21,7 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+* [harryhaaren: Writing Lv2 plugins : An Lv2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
@@ -793,8 +793,8 @@ Other projects:
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
 
 # Frameworks
-## DPF
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
+  * [Let's make some plugins!](https://media.ccc.de/v/minilac16-ltsmakesomeplugins) - video of LAC 2016 talk by falkTX.
   * https://github.com/DISTRHO/DPF/tree/master/examples
   * https://github.com/DISTRHO/gl-examples - examples and test code for the DPF UI toolkit.
   * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
