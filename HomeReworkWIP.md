@@ -932,7 +932,7 @@ Other projects:
 ## Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
-# Hardware
+## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
   * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com/)
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
