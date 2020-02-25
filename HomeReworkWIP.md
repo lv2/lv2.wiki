@@ -11,10 +11,46 @@
 
 This wiki page is a living document, an incomplete work in progress. It was created to assist developers and users who are interested in the LV2 plugin standard by providing an overview of the tools and bundles so far available. Content order and formatting will be revised. If you think there is some information or a project that could be listed here, or the information could be better ordered or headlined, please do make a change. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
 
-# Developer and user communications
+# Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad, #lau, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
 * Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48&sid=b033b367752df12f885da49f7372b635)
+
+# Development
+* [Developing](http://lv2plug.in/pages/developing.html)
+* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
+* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
+* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+* https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
+* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
+
+## Example code
+* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+  * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
+    * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
+    * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
+    * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
+  * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
+  * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
+  * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2)
+  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
+  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
+  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
+* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
+* [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
+* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
+* https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
+* https://gitlab.com/gabrbedd/lv2-amp-example-c
+* https://gitlab.com/gabrbedd/lv2-amp-example-cpp
+* https://gitlab.com/gabrbedd/lv2-sampler-example
+* https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
+* https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
+* https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
+* https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
+* https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
+* https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
+* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
+* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
 # Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
@@ -664,46 +700,6 @@ Instances
 * https://wiki.audacityteam.org/wiki/LV2_Categories
 * https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
 
-# Command-line tools
-* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
-* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
-
-# Development
-* [Developing](http://lv2plug.in/pages/developing.html)
-* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
-* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
-* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
-* https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
-* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
-
-## Example code
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
-  * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
-    * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
-    * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
-    * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
-  * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
-  * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
-  * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2)
-  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
-  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
-  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
-* [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
-* [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
-* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
-* https://gitlab.com/gabrbedd/lv2-amp-example-c
-* https://gitlab.com/gabrbedd/lv2-amp-example-cpp
-* https://gitlab.com/gabrbedd/lv2-sampler-example
-* https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
-* https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
-* https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
-* https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
-* https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
-* https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
-* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
-* https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
-
 # Libraries
 ## C
 * [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
@@ -845,7 +841,10 @@ Other projects:
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
 
-# Further tools
+
+# Command-line tools
+* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
+* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 * [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
 * [lv2_list_plugin_presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_list_plugin_presets.py) - list all preset URIs of an LV2 plugin with the given URI
 * https://gitlab.com/Jofemodo/preset2lv2 - converts several native preset formats to an LV2 bundle containing one or more banks
@@ -859,12 +858,6 @@ Other projects:
 
 # Packaging
 * [DebianMultimedia/Policy/LV2 - Debian Wiki](https://wiki.debian.org/DebianMultimedia/Policy/LV2) - describes the packaging of LV2 core specification within the Debian GNU/Linux distribution and the policy requirements for packaged LV2 hosts, plugins and extensions.
-
-# Further information
-* LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
-* [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
-* [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
-* [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
 
 # LV2 hosts
 ## Libaries
@@ -1282,9 +1275,14 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 ## Feature detection
 * https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 
-
 # To sort
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
+
+# Related information
+* LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
+* [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
+* [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
+* [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
 
 # Issues / disadvantages?
 * The examples still use GTK which is not recommended these days.
