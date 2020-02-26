@@ -1277,7 +1277,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 ## Feature detection
 * https://github.com/dsheeler/harmonizer.lv2 - note detection using aubio.
 
-# To sort
+## Streaming
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
 
 # Related information
