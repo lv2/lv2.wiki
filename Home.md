@@ -833,7 +833,7 @@ Other projects:
 * https://github.com/jpcima/lv2-plugin-checker
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
 * [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
-  * [https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html drobilla.net : Benchmarking LV2 plugins]
+  * [drobilla.net : Benchmarking LV2 plugins](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
 * [moddevices/lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
