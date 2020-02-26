@@ -1,15 +1,18 @@
 # Overview 
 **LV2** is a plugin standard for audio systems. It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles".
 
+"LV2 is what I call a 'click' technology (like LISP or RDF), it seems insane until it "clicks" and you get it. You really need that little enlightenment experience to be able to work with it well (and especially to be able to work on it)."  --[drobilla.net : Writing an LV2 Book](https://drobilla.net/2012/11/29/writing-an-lv2-book.html)
+
 * [LV2 homepage](http://lv2plug.in)
   * [Why LV2?](http://lv2plug.in/pages/why-lv2.html) - outline and overview of LV2 benefits
 * [LV2](https://en.wikipedia.org/wiki/LV2) - Wikipedia
 * [Open-Source Audio Plug-In Formats: LV2](https://www.youtube.com/watch?v=Ulks8T6z6BU&t=205s) - quick overview video by unfa.
 * [Sonoj 2018: Plugin Formats: An explanation of various formats and why they exist](https://youtu.be/1DJ5aEU-JkA?t=2358) - longer overview video by falkTX.
+* [https://lv2plug.in/gmpi.html LV2 Achievement of GMPI Requirements]
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
-This wiki page is a living document, an incomplete work in progress. It was created to assist developers and users who are interested in the LV2 plugin standard by providing an overview of the tools and bundles so far available. Content order and formatting will be revised. If you think there is some information or a project that could be listed here, or the information could be better ordered or headlined, please do make a change. For convenience, see also the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).	
+This wiki page is a living document, an incomplete work in progress. It was created to assist developers and users who are interested in the LV2 plugin standards by providing an overview of the tools and bundles available. Content order and formatting will be revised. If you think there is some information that could be listed here, or the information could be better ordered or headlined, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
@@ -294,7 +297,7 @@ Classes:
     * AmbisonicBH2P1Group
     * AmbisonicBH2P2Group
     * AmbisonicBH3P0Group
-   * AmbisonicBH3P1Group
+    * AmbisonicBH3P1Group
     * AmbisonicBH3P2Group
     * AmbisonicBH3P3Group
   * DiscreteGroup
@@ -401,6 +404,7 @@ Plugins may need to refer to existing files (e.g. loaded samples) in their state
 
 Plugins are strongly encouraged to avoid creating files, instead storing all state as properties. However, occasionally the ability to create files is necessary. To make this possible, the host can provide the feature state:makePath which allocates paths for plugin-created files. Plugins MUST NOT create files in any other locations.
 
+* [drobilla.net : Host-generated LV2 file choosers](https://drobilla.net/2013/01/10/host-generated-lv2-file-choosers.html)
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
 ## Options
@@ -473,6 +477,8 @@ Properties:
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
+  * [https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html drobilla.net : LV2 atom and state serialisation]
+  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
 
 An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
 
@@ -523,7 +529,6 @@ Tools and guides:
 * [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
 * [OMK ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
 * [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
-* [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
 ### MIDI
@@ -827,6 +832,7 @@ Other projects:
 * https://github.com/jpcima/lv2-plugin-checker
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
 * [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
+  * [https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html drobilla.net : Benchmarking LV2 plugins]
 * [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
 * [moddevices/lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
@@ -903,6 +909,7 @@ Other projects:
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for JACK and LV2 based systems.
   * [LAC 2015: "Ingen: A Meta-Modular Plugin Environment"](http://lac.linuxaudio.org/2015/video.php?id=21&h=576) - video of talk by David Robillard
   * [Ingen: A Meta-Modular Plugin Environment](https://lac.linuxaudio.org/2015/papers/24.pdf) - PDF by David E. Robillard.
+  * [drobilla.net : Ingen as LV2 in Ardour](https://drobilla.net/2013/06/08/ingen-as-lv2-in-ardour.html)
 * [Carla](https://kx.studio/Applications:Carla) - fully-featured audio plugin host, both a stand-alone programme and an LV2 plugin, graph and rack modes, support for many audio drivers, plugin and soundfont formats, as well as sessions, MIDI and OSC control.
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - video of talk by Filipe Coelho.
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
