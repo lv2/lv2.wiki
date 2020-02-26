@@ -852,6 +852,7 @@ Other projects:
 * [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
 * [lv2-ttl-generator](https://github.com/lv2-porting-project/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
+  * [Automatically generate lv2 ttl data · zynaddsubfx/](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
 * [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
 * https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
