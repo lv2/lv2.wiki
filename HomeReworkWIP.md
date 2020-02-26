@@ -80,62 +80,62 @@ W3C Recommendation, 25 February 2014
 
 Classes:
 * Designation
- * Channel
- * Parameter
+  * Channel
+  * Parameter
 * ExtensionData
 * Feature
 * PluginBase
- * Plugin
-  * DelayPlugin
-   * ReverbPlugin
-  * DistortionPlugin
-   * WaveshaperPlugin
-  * DynamicsPlugin
-   * AmplifierPlugin
-   * CompressorPlugin
-   * EnvelopePlugin
-   * ExpanderPlugin
-   * GatePlugin
-   * LimiterPlugin
-  * FilterPlugin
-   * AllpassPlugin
-   * BandpassPlugin
-   * CombPlugin
-   * EQPlugin
-    * MultiEQPlugin
-    * ParaEQPlugin
-   * HighpassPlugin
-   * LowpassPlugin
-* GeneratorPlugin
- * ConstantPlugin
- * InstrumentPlugin
- * OscillatorPlugin
-* MIDIPlugin
-* ModulatorPlugin
- * ChorusPlugin
- * FlangerPlugin
- * PhaserPlugin
-* ReverbPlugin
-* SimulatorPlugin
- * ReverbPlugin
-* SpatialPlugin
-* SpectralPlugin
- * PitchPlugin
-* UtilityPlugin
- * AnalyserPlugin
- * ConverterPlugin
- * FunctionPlugin
- * MixerPlugin
+  * Plugin
+    * DelayPlugin
+      * ReverbPlugin
+    * DistortionPlugin
+      * WaveshaperPlugin
+    * DynamicsPlugin
+      * AmplifierPlugin
+      * CompressorPlugin
+      * EnvelopePlugin
+      * ExpanderPlugin
+      * GatePlugin
+      * LimiterPlugin
+    * FilterPlugin
+      * AllpassPlugin
+      * BandpassPlugin
+      * CombPlugin
+      * EQPlugin
+        * MultiEQPlugin
+        * ParaEQPlugin
+      * HighpassPlugin
+      * LowpassPlugin
+    * GeneratorPlugin
+      * ConstantPlugin
+      * InstrumentPlugin
+      * OscillatorPlugin
+    * MIDIPlugin
+      * ModulatorPlugin
+      * ChorusPlugin
+      * FlangerPlugin
+      * PhaserPlugin
+    * ReverbPlugin
+    * SimulatorPlugin
+      * ReverbPlugin
+    * SpatialPlugin
+    * SpectralPlugin
+      * PitchPlugin
+    * UtilityPlugin
+    * AnalyserPlugin
+    * ConverterPlugin
+    * FunctionPlugin
+    * MixerPlugin
 * Point
-* ScalePoint
+  * ScalePoint
 * PortBase
- * Port
-  * AudioPort
-  * CVPort
-  * ControlPort
-  * InputPort
-  * OutputPort
-* PortProperty
+  * Port
+    * AudioPort
+    * CVPort
+    * ControlPort
+    * InputPort
+    * OutputPort
+  * PortProperty
 * Specification
 * Symbol
 
@@ -251,12 +251,12 @@ Instances:
 ### Parameters
 * **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
 
-Classes	
+Classes:
 * ControlGroup
- * CompressorControls
- * EnvelopeControls
- * FilterControls
- * OscillatorControls
+  * CompressorControls
+  * EnvelopeControls
+  * FilterControls
+  * OscillatorControls
 
 Instances:
 * amplitude
@@ -287,29 +287,29 @@ Instances:
 Classes:
 * Element
 * Group
- * AmbisonicGroup
-  * AmbisonicBH1P0Group
-  * AmbisonicBH1P1Group
-  * AmbisonicBH2P0Group
-  * AmbisonicBH2P1Group
-  * AmbisonicBH2P2Group
-  * AmbisonicBH3P0Group
-  * AmbisonicBH3P1Group
-  * AmbisonicBH3P2Group
-  * AmbisonicBH3P3Group
- * DiscreteGroup
-  * FivePointOneGroup
-  * FivePointZeroGroup
-  * FourPointZeroGroup
-  * MidSideGroup
-  * MonoGroup
-  * SevenPointOneGroup
-  * SevenPointOneWideGroup
-  * SixPointOneGroup
-  * StereoGroup
-  * ThreePointZeroGroup
- * InputGroup
- * OutputGroup
+  * AmbisonicGroup
+    * AmbisonicBH1P0Group
+    * AmbisonicBH1P1Group
+    * AmbisonicBH2P0Group
+    * AmbisonicBH2P1Group
+    * AmbisonicBH2P2Group
+    * AmbisonicBH3P0Group
+   * AmbisonicBH3P1Group
+    * AmbisonicBH3P2Group
+    * AmbisonicBH3P3Group
+  * DiscreteGroup
+    * FivePointOneGroup
+    * FivePointZeroGroup
+    * FourPointZeroGroup
+    * MidSideGroup
+    * MonoGroup
+    * SevenPointOneGroup
+    * SevenPointOneWideGroup
+    * SixPointOneGroup
+    * StereoGroup
+    * ThreePointZeroGroup
+  * InputGroup
+  * OutputGroup
 
 Properties:
 * element
@@ -454,8 +454,8 @@ Properties:
 
 Classes:
 * Position
- * Rate
- * Time
+  * Rate
+  * Time
 
 Properties:
 * bar
@@ -482,26 +482,26 @@ Atoms should be used anywhere values of various types must be stored or transmit
 
 Classes
 * Atom
- * Bool
- * Chunk
- * Literal
- * Number
-  * Double
-  * Float
-  * Int
-  * Long
- * Object
-  * Blank
-  * Resource
- * Property
- * Sequence
- * String
-  * URI
-  * Path
- * Tuple
- * URID
- * Vector
-  * Sound
+  * Bool
+  * Chunk
+  * Literal
+  * Number
+    * Double
+    * Float
+    * Int
+    * Long
+  * Object
+    * Blank
+    * Resource
+  * Property
+  * Sequence
+  * String
+    * URI
+    * Path
+  * Tuple
+  * URID
+  * Vector
+    * Sound
 * AtomPort
 * Event
 
@@ -526,7 +526,6 @@ Tools and guides:
 * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
-
 ### MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
 
@@ -534,28 +533,28 @@ Classes:
 * Chunk
 * HexByte
 * MidiEvent
- * SystemMessage
-  * SystemCommon
-   * QuarterFrame
-   * SongPosition
-   * SongSelect
-   * TuneRequest
-  * SystemExclusive
-  * SystemRealtime
-   * ActiveSense
-   * Clock
-   * Continue
-   * Reset
-   * Start
-   * Stop
-  * VoiceMessage
-   * Aftertouch
-   * Bender
-   * ChannelPressure
-   * Controller
-   * NoteOff
-   * NoteOn
-   * ProgramChange
+  * SystemMessage
+    * SystemCommon
+      * QuarterFrame
+      * SongPosition
+      * SongSelect
+      * TuneRequest
+    * SystemExclusive
+    * SystemRealtime
+      * ActiveSense
+      * Clock
+      * Continue
+      * Reset
+      * Start
+      * Stop
+    * VoiceMessage
+      * Aftertouch
+      * Bender
+      * ChannelPressure
+    * Controller
+      * NoteOff
+      * NoteOn
+      * ProgramChange
 
 Properties:
 * benderValue
@@ -584,18 +583,18 @@ Properties:
 
 Classes:
 * Message
- * Request
- * Copy
- * Delete
- * Get
- * Insert
- * Move
- * Patch
- * Put
- * Set
+  * Request
+  * Copy
+  * Delete
+  * Get
+  * Insert
+  * Move
+  * Patch
+  * Put
+  * Set
 * Response
-  * Ack
-  * Error
+   * Ack
+   * Error
 	
 Properties:
 * accept
@@ -620,10 +619,10 @@ Instances:
 
 Classes:
 * Entry
- * Error
- * Note
- * Trace
- * Warning
+  * Error
+  * Note
+  * Trace
+  * Warning
 
 Instances
 * log
@@ -651,13 +650,13 @@ Classes
 * PortNotification
 * PortProtocol
 * UI
- * CocoaUI
- * Gtk3UI
- * GtkUI
- * Qt4UI
- * Qt5UI
- * WindowsUI
- * X11UI
+  * CocoaUI
+  * Gtk3UI
+  * GtkUI
+  * Qt4UI
+  * Qt5UI
+  * WindowsUI
+  * X11UI
 
 Properties	
 * binary
@@ -895,7 +894,7 @@ Other projects:
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
- * https://wiki.audacityteam.org/wiki/LV2_Categories
+  * https://wiki.audacityteam.org/wiki/LV2_Categories
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 * [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
   * https://github.com/wwmm/pulseeffects
