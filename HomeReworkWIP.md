@@ -444,7 +444,7 @@ Properties:
   * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
 
 ## Units
-* **[Units](http://lv2plug.in/ns/extensions/units) - vocabulary of units for use in processing.
+* **[Units](http://lv2plug.in/ns/extensions/units)** - vocabulary of units for use in processing.
   * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
 
 ## Time
