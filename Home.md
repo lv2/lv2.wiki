@@ -354,6 +354,7 @@ Properties:
   * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
   * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
   * a-fluidsynth (of Ardour)
+* [Carla](https://github.com/falkTX/Carla/search?utf8=%E2%9C%93&q=midnam)
 
 ## URID
 * **[URID](http://lv2plug.in/ns/ext/urid)** - map URIs to and from integers, usually for performance reasons.
