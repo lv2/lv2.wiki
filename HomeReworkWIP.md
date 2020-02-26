@@ -58,7 +58,6 @@ This wiki page is a living document, an incomplete work in progress. It was crea
   * [LV2](https://gitlab.com/lv2/lv2) - git repo, "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins."
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
   * [lv2specgen](https://gitlab.com/lv2/lv2/tree/master/lv2specgen)
-* [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
@@ -73,11 +72,11 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
 * [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) -
 W3C Recommendation, 25 February 2014
+* [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
-* [LV2: LV2 Core](https://lv2plug.in/doc/html/group__lv2core.html)
 
 Classes:
 * Designation
@@ -179,9 +178,6 @@ Instances:
 * sampleRate
 * toggled
 
-* https://wiki.audacityteam.org/wiki/LV2_Categories
-* https://github.com/ewilderj/doap - an XML/RDF vocabulary to describe software projects.
-
 ## Ports
 Plugins communicate via "ports", which can transmit any type of data. Data is processed by first "connecting" each port to a buffer, then repeatedly calling a plugin's run() method to process blocks of data.
 
@@ -242,6 +238,7 @@ Instances:
 * fixedBlockLength
 * powerOf2BlockLength
 
+#### Resize
 * **[Resize Port](http://lv2plug.in/ns/ext/resize-port)** - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
 
 Properties:
@@ -896,6 +893,7 @@ Other projects:
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
+ * https://wiki.audacityteam.org/wiki/LV2_Categories
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 * [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
   * https://github.com/wwmm/pulseeffects
