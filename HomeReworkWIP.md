@@ -69,9 +69,11 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 ### Turtle metadata
 .ttl
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
+* [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
+* [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
 * [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) -
 W3C Recommendation, 25 February 2014
-* [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
+
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
