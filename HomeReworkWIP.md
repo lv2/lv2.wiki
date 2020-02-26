@@ -334,6 +334,7 @@ Instances:
 * sideLeft
 * sideRight
 
+#### Morph
 * **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
 
 Classes:
@@ -447,8 +448,9 @@ Properties:
   * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
 
 ## Time
-* [Time](http://lv2plug.in/ns/ext/time) - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+* **[Time](http://lv2plug.in/ns/ext/time)** - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
   * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
+* [OMK timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 
 Classes:
 * Position
@@ -466,8 +468,6 @@ Properties:
 * framesPerSecond
 * position
 * speed
-
-* [OMK timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 
 ## Atoms
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
@@ -517,6 +517,7 @@ Instances:
 * atomTransfer
 * eventTransfer
 
+Tools and guides:
 * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
 * [util.h](http://lv2plug.in/doc/html/util_8h.html)
 * [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
@@ -683,6 +684,7 @@ Instances
 * showInterface
 * touch
 
+Further information:
 * [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - Robin Gareus, Mar 16
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
