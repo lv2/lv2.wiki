@@ -776,6 +776,7 @@ Other projects:
 * [LVTK](https://lvtk.org/) - an API for writing LV2 Plugins in C++.
 * https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
 * https://github.com/milasudril/lv2plug - Lightweight LV2 interface wrapper
+* [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
@@ -826,7 +827,25 @@ Other projects:
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [iPlug2](https://github.com/iPlug2/iPlug2/issues/105) (ALPHA)
 
-# Testing
+# Utilities
+* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
+* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
+* [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
+
+## Presets
+* [lv2_list_plugin_presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_list_plugin_presets.py) - list all preset URIs of an LV2 plugin with the given URI
+* https://gitlab.com/Jofemodo/preset2lv2 - converts several native preset formats to an LV2 bundle containing one or more banks
+* [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
+
+## Development
+* https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
+* [lv2-ttl-generator](https://github.com/lv2-porting-project/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
+  * [Automatically generate lv2 ttl data · zynaddsubfx/](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
+* https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
+* https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
+* https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
+
+## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html)
 * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
   * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in)
@@ -842,21 +861,6 @@ Other projects:
 * [LiamLombard/level-tester.lv2](https://github.com/LiamLombard/level-tester.lv2) - Simple LV2 audio plugin which logs input levels.
 * [x42/nodelay.lv2](https://github.com/x42/nodelay.lv2) - audio delay line with latency reporting.
 * [ventosus/patchdummy.lv2](https://github.com/ventosus/patchdummy.lv2) - Plugin to test static and dynamic properties in LV2 with patch extension
-
-# Command-line tools
-* [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
-* [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
-* [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
-* [lv2_list_plugin_presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_list_plugin_presets.py) - list all preset URIs of an LV2 plugin with the given URI
-* https://gitlab.com/Jofemodo/preset2lv2 - converts several native preset formats to an LV2 bundle containing one or more banks
-* [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
-* https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
-* [lv2-ttl-generator](https://github.com/lv2-porting-project/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
-  * [Automatically generate lv2 ttl data · zynaddsubfx/](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
-* [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
-* https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
-* https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
-* https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 
 # Packaging
 * [DebianMultimedia/Policy/LV2 - Debian Wiki](https://wiki.debian.org/DebianMultimedia/Policy/LV2) - describes the packaging of LV2 core specification within the Debian GNU/Linux distribution and the policy requirements for packaged LV2 hosts, plugins and extensions.
