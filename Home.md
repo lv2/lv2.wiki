@@ -40,6 +40,12 @@ This wiki page is a living document, an incomplete work in progress. It was crea
   * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
   * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
   * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
+* https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
+* https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
+* https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
+* https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
+* https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
+* https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
@@ -47,12 +53,6 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
-* https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
-* https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
-* https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
-* https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
-* https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
-* https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
 * https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
