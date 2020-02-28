@@ -79,6 +79,8 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
+Every plugin must have its own URI, and the URI for this plugin is http://ll-plugins.nongnu.org/lv2/lv2pftci/silence. The following 4 lines declare that this resource (our plugin) is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
+
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
 @prefix doap: <http://usefulinc.com/ns/doap#>.
@@ -90,7 +92,7 @@ W3C Recommendation, 25 February 2014
   doap:license <http://usefulinc.com/doap/licenses/gpl>;
 ```
 
-"Every port must have all these properties, every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports."
+Every port must have all these properties, the rest of the file describes the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
