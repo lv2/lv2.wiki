@@ -70,13 +70,25 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
 ### Turtle metadata
-.ttl
+RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
+
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
 * [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
 * [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
 * [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) -
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
+
+> @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
+> @prefix doap: <http://usefulinc.com/ns/doap#>.
+>
+> <http://ll-plugins.nongnu.org/lv2/lv2pftci/silence>
+>   a lv2:Plugin;
+>   lv2:binary <silence.so>;
+>   doap:name "Silence";
+>   doap:license <http://usefulinc.com/doap/licenses/gpl>;
+
+"Every port must have all these properties, every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports."
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
@@ -200,24 +212,24 @@ Additionally there MUST be at least one other `rdf:type` which more precisely de
 
 `displayPriority` - Indicates how important a port is to controlling the plugin.
 
-### Audio
-`lv2:AudioPort` - Ports of this type will be connected to an array of length sample_count with elements of C type float.
-
-Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). 
-
-### Control
+#### Control
 `lv2:ControlPort` - connected to a pointer to a single value of C type float.
 
 Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
 
-### CV
+#### Audio
+`lv2:AudioPort` - Ports of this type will be connected to an array of length sample_count with elements of C type float.
+
+Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). 
+
+#### CV
 `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
 
 "Ports of this type have the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control. It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers."
 
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
-### Atoms
+#### Atoms
 `lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
 
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
@@ -278,7 +290,7 @@ Tools and guides:
 * [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
-#### MIDI
+#####  MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
   * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
 
@@ -329,15 +341,21 @@ Properties:
 * statusMask
 * velocity
 
-#### OSC
+##### OSC
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
 
-#### Patch
+##### Patch
 * **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
   * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
 
-"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts."
+"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts. The main feature of this design is that the messages themselves are described in the same format as the data they work with. In particular, messages can be serialised as a binary Object or in Turtle (or any other RDF serialisation).
+
+"The idea behind using a property-based interface for control is to prevent an an explosion of message types. Instead of a custom message for each action, control is achieved via manipulating properties (which are likely already defined for other reasons). Note, however, that this is purely conceptual; there is no requirement that the receiver actually implement a store of resources with properties.
+
+"For example, consider an object that can blink. Rather than define a specific interface to control this (e.g. obj.start_blinking(); obj.stop_blinking()), set a "blinking" property to true or false (e.g. obj.set(blinking, true)) to achieve the desired behaviour. One benefit of this approach is that a persistent state model is available "for free": simply serialise the "blinking" property.
+
+"This specification is strictly metadata and does not define any binary mechanism, though it can be completely expressed by standard types in the LV2 Atom extension. Thus, hosts can be expected to be capable of transmitting it between plugins, or between a plugin and its UI, making it a good choice for advanced plugin control."
 
 Classes:
 * Message
@@ -401,8 +419,7 @@ Properties:
 Instances:
 * resize
 
-### Control
-#### Port Properties
+### Properties
 * **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
  * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
 
@@ -424,9 +441,11 @@ Instances:
 * supportsStrictBounds
 * trigger
 
-#### Parameters
+### Parameters
 * **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
   * [Parameters API](http://lv2plug.in/ns/ext/parameters/)
+
+"This vocabulary describes parameters common in audio processing software. A "parameter" is purely a metadata concept, unrelated to any particular code mechanism. Parameters are used to assign meaning to controls (e.g. using lv2:designation for ports) so they can be used more intelligently or presented to the user more efficiently."
 
 Classes:
 * ControlGroup
