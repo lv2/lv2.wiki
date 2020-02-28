@@ -1,5 +1,5 @@
 # Overview 
-**LV2** is a plugin standard for audio systems. It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles".
+**LV2** is a a platform-agnostic [Free Software](https://www.gnu.org/philosophy/free-sw.html) plugin specification with a liberal [license](https://opensource.org/licenses/ISC). It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles". LV2 separates static metadata from code, so information about installed plugins can be discovered without loading any modules or executing any third-party code. Audio, control, "control voltage" (audio-rate control), and event (MIDI/OSC) ports are available with expressive and semantic property metadata. Message-based plugin communication, for advanced plugin control from UIs or other code is used. Extensibility allows almost any feature to be possible within LV2.
 
 "LV2 is what I call a 'click' technology (like LISP or RDF), it seems insane until it "clicks" and you get it. You really need that little enlightenment experience to be able to work with it well (and especially to be able to work on it)."  --[drobilla.net : Writing an LV2 Book](https://drobilla.net/2012/11/29/writing-an-lv2-book.html)
 
@@ -25,6 +25,7 @@ This wiki page is a living document, an incomplete work in progress. It was crea
 * [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
 * [harryhaaren: Writing Lv2 plugins : An Lv2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
+* [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
@@ -81,6 +82,8 @@ W3C Recommendation, 25 February 2014
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
   * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
+
+"The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins."
 
 Classes:
 * Designation
@@ -210,6 +213,8 @@ Control ports contain single float values, which are fixed and valid for the dur
 ### CV
 `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
 
+"Ports of this type have the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control. It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers."
+
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
 ### Atoms
@@ -276,6 +281,8 @@ Tools and guides:
 #### MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
   * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
+
+"This specification defines a data type for a MIDI message, midi:MidiEvent, which is normalised for fast and convenient real-time processing. MIDI is the "Musical Instrument Digital Interface", a ubiquitous binary standard for controlling digital music devices. For plugins that process MIDI (or other situations where MIDI is sent via a generic transport) the main type defined here, midi:MidiEvent, can be mapped to an integer and used as the type of an LV2 Atom or Event. This specification also defines a complete human and machine readable description of the MIDI standard (except for standard controller numbers). These descriptions are detailed enough to express any MIDI message as properties."
 
 Classes:
 * Chunk
@@ -368,6 +375,8 @@ Instances:
 ### Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
   * [Buffer Size API](https://lv2plug.in/doc/html/group__buf-size.html)
+
+"This extension defines a facility for plugins to get information about the block length (the sample_count parameter of LV2_Descriptor::run) and port buffer sizes, as well as several features which can be used to restrict the block length. This extension defines features and properties but has no special purpose API of its own. The host provides all the relevant information to the plugin as options."
 
 Properties:
 * maxBlockLength
@@ -1406,6 +1415,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 * [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
+* [Linux support \[help wanted\] · Issue #105 · iPlug2/iPlug2](https://github.com/iPlug2/iPlug2/issues/105) - regarding framework support for LV2 vs VST3 vs VST2
 
 # Issues / disadvantages?
 * The examples still use GTK which is not recommended these days.
