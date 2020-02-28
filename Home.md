@@ -194,15 +194,176 @@ All LV2 port descriptions MUST have a `rdf:type` that is one of:
 
 ### Types
 Additionally there MUST be at least one other `rdf:type` which more precisely describes type of the port:
-* `lv2:AudioPort` - connected to an array of length sample_count with elements of C type float.
-* `lv2:ControlPort` - connected to a pointer to a single value of C type float.
-* `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
-* `lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
 
-Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
+`displayPriority` - Indicates how important a port is to controlling the plugin.
 
-* `displayPriority` - Indicates how important a port is to controlling the plugin.
+### Audio
+`lv2:AudioPort` - Ports of this type will be connected to an array of length sample_count with elements of C type float.
+
+Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). 
+
+### Control
+`lv2:ControlPort` - connected to a pointer to a single value of C type float.
+
+Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
+
+### CV
+`lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
+
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
+
+### Atoms
+`lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
+
+* **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
+  * [Atom API](https://lv2plug.in/doc/html/group__atom.html)
+  * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+  * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
+  * [https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html drobilla.net : LV2 atom and state serialisation]
+  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
+
+An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
+
+Every atom starts with an LV2_Atom header, followed by the contents. This allows code to process atoms without requiring special code for every type of data. For example, plugins that mutually understand a type can be used together in a host that does not understand that type, because the host is only required to copy atoms, not interpret their contents. Similarly, plugins (such as routers, delays, or data structures) can meaningfully process atoms of a type unknown to them.
+
+Atoms should be used anywhere values of various types must be stored or transmitted. The port type AtomPort can be used to transmit atoms via ports. An AtomPort that contains an Sequence can be used for sample accurate event communication, such as MIDI, and replaces the earlier event extension.
+
+Classes
+* Atom
+  * Bool
+  * Chunk
+  * Literal
+  * Number
+    * Double
+    * Float
+    * Int
+    * Long
+  * Object
+    * Blank
+    * Resource
+  * Property
+  * Sequence
+  * String
+    * URI
+    * Path
+  * Tuple
+  * URID
+  * Vector
+    * Sound
+* AtomPort
+* Event
+
+Properties:
+* beatTime
+* bufferType
+* cType
+* childType
+* frameTime
+* supports
+	
+Instances:
+* atomTransfer
+* eventTransfer
+
+Tools and guides:
+* [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
+* [util.h](http://lv2plug.in/doc/html/util_8h.html)
+* [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
+* [OMK ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
+* [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
+* [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
+
+#### MIDI
+* **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
+  * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
+
+Classes:
+* Chunk
+* HexByte
+* MidiEvent
+  * SystemMessage
+    * SystemCommon
+      * QuarterFrame
+      * SongPosition
+      * SongSelect
+      * TuneRequest
+    * SystemExclusive
+    * SystemRealtime
+      * ActiveSense
+      * Clock
+      * Continue
+      * Reset
+      * Start
+      * Stop
+    * VoiceMessage
+      * Aftertouch
+      * Bender
+      * ChannelPressure
+    * Controller
+      * NoteOff
+      * NoteOn
+      * ProgramChange
+
+Properties:
+* benderValue
+* binding
+* byteNumber
+* channel
+* chunk
+* controllerNumber
+* controllerValue
+* noteNumber
+* pressure
+* programNumber
+* property
+* songNumber
+* songPosition
+* status
+* statusMask
+* velocity
+
+#### OSC
+* [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
+* [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
+
+#### Patch
+* **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
+  * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
+
+"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts."
+
+Classes:
+* Message
+  * Request
+  * Copy
+  * Delete
+  * Get
+  * Insert
+  * Move
+  * Patch
+  * Put
+  * Set
+* Response
+   * Ack
+   * Error
+	
+Properties:
+* accept
+* add
+* body
+* context
+* destination
+* property
+* readable
+* remove
+* request
+* sequenceNumber
+* subject
+* value
+* writable
+	
+Instances:
+* wildcard
 
 ### Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
@@ -493,157 +654,6 @@ Properties:
 * framesPerSecond
 * position
 * speed
-
-## Atoms
-* **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
-  * [Atom API](https://lv2plug.in/doc/html/group__atom.html)
-  * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
-  * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
-  * [https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html drobilla.net : LV2 atom and state serialisation]
-  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
-
-An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
-
-Every atom starts with an LV2_Atom header, followed by the contents. This allows code to process atoms without requiring special code for every type of data. For example, plugins that mutually understand a type can be used together in a host that does not understand that type, because the host is only required to copy atoms, not interpret their contents. Similarly, plugins (such as routers, delays, or data structures) can meaningfully process atoms of a type unknown to them.
-
-Atoms should be used anywhere values of various types must be stored or transmitted. The port type AtomPort can be used to transmit atoms via ports. An AtomPort that contains an Sequence can be used for sample accurate event communication, such as MIDI, and replaces the earlier event extension.
-
-Classes
-* Atom
-  * Bool
-  * Chunk
-  * Literal
-  * Number
-    * Double
-    * Float
-    * Int
-    * Long
-  * Object
-    * Blank
-    * Resource
-  * Property
-  * Sequence
-  * String
-    * URI
-    * Path
-  * Tuple
-  * URID
-  * Vector
-    * Sound
-* AtomPort
-* Event
-
-Properties:
-* beatTime
-* bufferType
-* cType
-* childType
-* frameTime
-* supports
-	
-Instances:
-* atomTransfer
-* eventTransfer
-
-Tools and guides:
-* [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
-* [util.h](http://lv2plug.in/doc/html/util_8h.html)
-* [Sratom](http://drobilla.net/software/sratom) - a library for serialising LV2 atoms to and from RDF/Turtle.
-* [OMK ser_atom.lv2](https://gitlab.com/OpenMusicKontrollers/ser_atom.lv2) - general purpose LV2 atom forge serializer.
-* [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
-* [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
-
-### MIDI
-* **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
-  * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
-
-Classes:
-* Chunk
-* HexByte
-* MidiEvent
-  * SystemMessage
-    * SystemCommon
-      * QuarterFrame
-      * SongPosition
-      * SongSelect
-      * TuneRequest
-    * SystemExclusive
-    * SystemRealtime
-      * ActiveSense
-      * Clock
-      * Continue
-      * Reset
-      * Start
-      * Stop
-    * VoiceMessage
-      * Aftertouch
-      * Bender
-      * ChannelPressure
-    * Controller
-      * NoteOff
-      * NoteOn
-      * ProgramChange
-
-Properties:
-* benderValue
-* binding
-* byteNumber
-* channel
-* chunk
-* controllerNumber
-* controllerValue
-* noteNumber
-* pressure
-* programNumber
-* property
-* songNumber
-* songPosition
-* status
-* statusMask
-* velocity
-
-### OSC
-* [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
-* [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
-
-### Patch
-* **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
-  * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
-
-"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts."
-
-Classes:
-* Message
-  * Request
-  * Copy
-  * Delete
-  * Get
-  * Insert
-  * Move
-  * Patch
-  * Put
-  * Set
-* Response
-   * Ack
-   * Error
-	
-Properties:
-* accept
-* add
-* body
-* context
-* destination
-* property
-* readable
-* remove
-* request
-* sequenceNumber
-* subject
-* value
-* writable
-	
-Instances:
-* wildcard
 
 ## Log
 * **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
