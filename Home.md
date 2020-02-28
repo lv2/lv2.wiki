@@ -204,29 +204,6 @@ Audio ports contain arrays with one float element per sample, allowing a block o
 * `displayPriority` - Indicates how important a port is to controlling the plugin.
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
-### Properties
-* **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
- * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
-
-This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
-
-Properties:
-* displayPriority
-* rangeSteps
-
-Instances:
-* causesArtifacts
-* continuousCV
-* discreteCV
-* expensive
-* hasStrictBounds
-* logarithmic
-* notAutomatic
-* notOnGUI
-* supportsStrictBounds
-* trigger
-
-
 ### Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
   * [Buffer Size API](https://lv2plug.in/doc/html/group__buf-size.html)
@@ -254,7 +231,30 @@ Properties:
 Instances:
 * resize
 
-### Parameters
+### Control
+#### Port Properties
+* **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
+ * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
+
+This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
+
+Properties:
+* displayPriority
+* rangeSteps
+
+Instances:
+* causesArtifacts
+* continuousCV
+* discreteCV
+* expensive
+* hasStrictBounds
+* logarithmic
+* notAutomatic
+* notOnGUI
+* supportsStrictBounds
+* trigger
+
+#### Parameters
 * **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
   * [Parameters API](http://lv2plug.in/ns/ext/parameters/)
 
@@ -422,7 +422,7 @@ Plugins are strongly encouraged to avoid creating files, instead storing all sta
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
 ## Options
-* **[Options](http://lv2plug.in/ns/ext/options)** - allows hosts to configure plugins.
+* **[Options](http://lv2plug.in/ns/ext/options)** - Instantiation time options from hosts to plugins.
   * [Options API](https://lv2plug.in/doc/html/group__options.html)
 
 "This extension defines a facility for "options", which are dynamic properties that may be changed at run time. There are two facilities for passing options to an instance: opts:options allows passing options at instantiation time, and the opts:interface interface allows options to be dynamically set and retrieved after instantiation. Note that this extension is only for allowing hosts to configure plugins, and is not a "live" control mechanism. For real-time control, use event-based control via an atom:AtomPort with an atom:Sequence buffer.
