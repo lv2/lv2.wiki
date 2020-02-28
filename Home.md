@@ -789,17 +789,17 @@ Other projects:
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
 
-# Processing
-## Worker
+## Processing
+### Worker
 * **[LV2 Worker](http://lv2plug.in/ns/ext/worker/)** - allows scheduling of work to be performed in another thread.
   * [Worker API](https://lv2plug.in/doc/html/group__worker.html)
 
 "This extension allows plugins to schedule work that must be performed in another thread. Plugins can use this interface to safely perform work that is not real-time safe, and receive the result in the run context. The details of threading are managed by the host, allowing plugins to be simple and portable while using resources more efficiently."
 
-## Thread
+### Thread
 * [Prototype thread extension by x42 · Pull Request #33 · lv2/lv2](https://github.com/lv2/lv2/pull/33) - inform plugins to set-up correct realtime schedule priorities for required background threads.
 
-## Instance / Data Access
+### Instance / Data Access
 * [LV2 Instance Access](http://lv2plug.in/ns/ext/instance-access)
   * [LV2: Instance Access](https://lv2plug.in/doc/html/group__instance-access.html)
 
