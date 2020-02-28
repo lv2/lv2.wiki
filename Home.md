@@ -604,22 +604,23 @@ Properties:
 ### Patch
 * **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
   * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
+
 "This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts."
 
 Classes:
-* Message | | |
-  * Request | | |
-  * Copy | | |
-  * Delete | | |
-  * Get | | |
-  * Insert | | |
-  * Move | | |
-  * Patch | | |
-  * Put | | |
-  * Set | | |
-* Response | ||
-   * Ack | | |
-   * Error | | |
+* Message
+  * Request
+  * Copy
+  * Delete
+  * Get
+  * Insert
+  * Move
+  * Patch
+  * Put
+  * Set
+* Response
+   * Ack
+   * Error
 	
 Properties:
 * accept
@@ -777,16 +778,56 @@ Other projects:
 ## Instance / Data Access
 * [LV2 Instance Access](http://lv2plug.in/ns/ext/instance-access)
   * [LV2: Instance Access](https://lv2plug.in/doc/html/group__instance-access.html)
+
+"This extension defines a feature which allows plugin UIs to get a direct handle to an LV2 plugin instance (LV2_Handle), if possible. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
+
 * [LV2 Data Access](http://lv2plug.in/ns/ext/data-access)
   * [LV2: Data Access](https://lv2plug.in/doc/html/group__data-access.html)
 
-"This extension defines a feature which allows plugin UIs to get a direct handle to an LV2 plugin instance (LV2_Handle), if possible. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
+"This extension defines a feature, LV2_Extension_Data_Feature, which provides access to LV2_Descriptor::extension_data() for plugin UIs or other potentially remote users of a plugin. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
 
 "the Data Access and Instance Access extensions are really just parts of the same thing and should live together" --drobilla
 
 ## Further extensions
 ### MOD
-* [MOD](http://moddevices.com/ns/mod) - properties for describing MOD Devices related data.
+* **[MOD](http://moddevices.com/ns/mod)** - properties for describing MOD Devices related data.
+
+"This is a vocabulary for describing extra plugin data specific to MOD software and devices."
+
+Classes:
+* ControlVoltagePlugin
+* DelayPlugin
+* DistortionPlugin
+* DynamicsPlugin
+* FilterPlugin
+* GeneratorPlugin
+* MIDIPlugin
+* MaxGenPlugin
+* ModulatorPlugin
+* ReverbPlugin
+* SimulatorPlugin
+* SpatialPlugin
+* SpectralPlugin
+* UtilityPlugin
+
+Properties:
+* brand
+* builderVersion
+* default
+* label
+* maximum
+* minimum
+* rangeSteps
+* releaseNumber
+
+Instances	
+* notStompboxCapable
+* tapTempo
+* tempoRelatedDynamicScalePoints
+
+Files:
+* mod.doap.ttl
+* mod.ttl
 
 ### KXStudio
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
