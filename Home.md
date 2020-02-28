@@ -344,7 +344,7 @@ Instances:
 
 #### Morph
 * **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
-  * [LV2: Morph](https://lv2plug.in/doc/html/group__morph.html)
+  * [Morph API](https://lv2plug.in/doc/html/group__morph.html)
 
 "This extension defines two port types: morph:MorphPort, which has a host-configurable type, and morph:AutoMorphPort, which may automatically change type when a MorphPort's type is changed."
 
@@ -463,15 +463,27 @@ Properties:
 
 ## Dynamic Manifest
 * **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
-  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges)- allow you to use plugins developed for other plugin standards in LV2 hosts.
+  * [Dynamic Manifest API](https://lv2plug.in/doc/html/group__dynmanifest.html)
+  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges) - allow you to use plugins developed for other plugin standards in LV2 hosts.
+
+"The LV2 API, on its own, cannot be used to write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers), since LV2 requires needed information to be provided in one or more static data (RDF) files. This API addresses this limitation by extending the LV2 API."
+
+"it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Units
 * **[Units](http://lv2plug.in/ns/extensions/units)** - vocabulary of units for use in processing.
+  * [Units API](https://lv2plug.in/doc/html/group__units.html)
   * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
+
+This vocabulary defines a number of units for use in audio processing."
 
 ## Time
 * **[Time](http://lv2plug.in/ns/ext/time)** - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
+  * [Time API](https://lv2plug.in/doc/html/group__time.html)
   * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
+
+"This is a vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms. In addition to real time (e.g. seconds), two units of time are used: "frames" and "beats". A frame is a numbered quantum of time. Frame time is related to real-time by the "frame rate" or "sample rate", time:framesPerSecond. A beat is a single pulse of musical time. Beat time is related to real-time by the "tempo", time:beatsPerMinute. Musical time additionally has a "meter" which describes passage of time in terms of musical "bars". A bar is a higher level grouping of beats. The meter describes how many beats are in one bar."
+
 * [OMK timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
 
 Classes:
@@ -493,6 +505,7 @@ Properties:
 
 ## Atoms
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
+  * [Atom API](https://lv2plug.in/doc/html/group__atom.html)
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
   * [https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html drobilla.net : LV2 atom and state serialisation]
@@ -550,7 +563,8 @@ Tools and guides:
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
 ### MIDI
-* **[MIDI](http://lv2plug.in/ns/ext/midi) - normalised definition of raw MIDI.
+* **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
+  * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
 
 Classes:
 * Chunk
@@ -658,7 +672,7 @@ Instances
 
 ## UI
 * **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
-  * [LV2: User Interfaces](https://lv2plug.in/doc/html/group__ui.html)
+  * [User Interfaces API](https://lv2plug.in/doc/html/group__ui.html)
 
 "UIs are implemented as an LV2UI_Descriptor loaded via lv2ui_descriptor() in a shared library, and are distributed in bundles just like plugins.
 
@@ -774,6 +788,16 @@ Other projects:
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
+
+# Processing
+## Worker
+* **[LV2 Worker](http://lv2plug.in/ns/ext/worker/)** - allows scheduling of work to be performed in another thread.
+  * [Worker API](https://lv2plug.in/doc/html/group__worker.html)
+
+"This extension allows plugins to schedule work that must be performed in another thread. Plugins can use this interface to safely perform work that is not real-time safe, and receive the result in the run context. The details of threading are managed by the host, allowing plugins to be simple and portable while using resources more efficiently."
+
+## Thread
+* [Prototype thread extension by x42 · Pull Request #33 · lv2/lv2](https://github.com/lv2/lv2/pull/33) - inform plugins to set-up correct realtime schedule priorities for required background threads.
 
 ## Instance / Data Access
 * [LV2 Instance Access](http://lv2plug.in/ns/ext/instance-access)
