@@ -79,7 +79,7 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
-Every plugin must have its own URI, and the URI for this plugin is http://ll-plugins.nongnu.org/lv2/lv2pftci/silence. The following 4 lines declare that this resource (our plugin) is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
+First the lv2 and doap ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
 
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
@@ -90,9 +90,18 @@ Every plugin must have its own URI, and the URI for this plugin is http://ll-plu
   lv2:binary <silence.so>;
   doap:name "Silence";
   doap:license <http://usefulinc.com/doap/licenses/gpl>;
+ 
+  lv2:port [
+    a lv2:AudioPort, lv2:OutputPort;
+    lv2:index 0;
+    lv2:symbol "output";
+    lv2:name "Output";
+  ].
 ```
 
-Every port must have all these properties, the rest of the file describes the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
+The rest of the file describes the plugin's input and output ports. The plugin only above has one single port with the name Output, the symbol output, the index 0 and the types lv2:AudioPort and lv2:OutputPort. Every port must have all these properties, with the rest of the file describing the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
+
+If the manifest files contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
