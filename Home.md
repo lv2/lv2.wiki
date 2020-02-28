@@ -342,7 +342,7 @@ Instances:
 * sideLeft
 * sideRight
 
-#### Morph
+### Morph
 * **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
   * [Morph API](https://lv2plug.in/doc/html/group__morph.html)
 
@@ -460,15 +460,6 @@ Properties:
 * bank
 * preset
 * value
-
-## Dynamic Manifest
-* **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
-  * [Dynamic Manifest API](https://lv2plug.in/doc/html/group__dynmanifest.html)
-  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges) - allow you to use plugins developed for other plugin standards in LV2 hosts.
-
-"The LV2 API, on its own, cannot be used to write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers), since LV2 requires needed information to be provided in one or more static data (RDF) files. This API addresses this limitation by extending the LV2 API."
-
-"it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Units
 * **[Units](http://lv2plug.in/ns/extensions/units)** - vocabulary of units for use in processing.
@@ -811,6 +802,15 @@ Other projects:
 "This extension defines a feature, LV2_Extension_Data_Feature, which provides access to LV2_Descriptor::extension_data() for plugin UIs or other potentially remote users of a plugin. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
 
 "the Data Access and Instance Access extensions are really just parts of the same thing and should live together" --drobilla
+
+## Dynamic Manifest
+* **[Dynamic Manifest](http://lv2plug.in/ns/ext/dynmanifest)** - write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers).
+  * [Dynamic Manifest API](https://lv2plug.in/doc/html/group__dynmanifest.html)
+  * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges) - allow you to use plugins developed for other plugin standards in LV2 hosts.
+
+"The LV2 API, on its own, cannot be used to write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers), since LV2 requires needed information to be provided in one or more static data (RDF) files. This API addresses this limitation by extending the LV2 API."
+
+"it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Further extensions
 ### MOD
