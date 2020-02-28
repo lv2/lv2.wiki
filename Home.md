@@ -79,6 +79,7 @@ W3C Recommendation, 25 February 2014
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
+  * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
 
 Classes:
@@ -228,6 +229,7 @@ Instances:
 
 ### Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
+  * [Buffer Size API](https://lv2plug.in/doc/html/group__buf-size.html)
 
 Properties:
 * maxBlockLength
@@ -243,6 +245,7 @@ Instances:
 
 #### Resize
 * **[Resize Port](http://lv2plug.in/ns/ext/resize-port)** - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
+  * [Resize Port API](https://lv2plug.in/doc/html/group__resize-port.html)
 
 Properties:
 * asLargeAs
@@ -253,6 +256,7 @@ Instances:
 
 ### Parameters
 * **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
+  * [Parameters API](http://lv2plug.in/ns/ext/parameters/)
 
 Classes:
 * ControlGroup
@@ -285,6 +289,7 @@ Instances:
 
 ### Groups
 * **[Port Groups](http://lv2plug.in/ns/ext/port-groups)** - multi-channel groups of LV2 ports.
+  * [Port Groups API](https://lv2plug.in/doc/html/group__port-groups.html)
   * [drobilla.net : GStreamer LV2 Surround](https://drobilla.net/2009/08/12/gstreamer-lv2-surround.html)
 
 Classes:
@@ -339,6 +344,9 @@ Instances:
 
 #### Morph
 * **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
+  * [LV2: Morph](https://lv2plug.in/doc/html/group__morph.html)
+
+"This extension defines two port types: morph:MorphPort, which has a host-configurable type, and morph:AutoMorphPort, which may automatically change type when a MorphPort's type is changed."
 
 Classes:
 * AutoMorphPort
@@ -347,6 +355,8 @@ Classes:
 Properties:
 * currentType
 * supportsType
+
+"nobody cares about Morph and it's not in a state that really belongs in the "recommended standard" list (sorry, flagrant abuse of power on my part there)" --[drobilla](https://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html)
 
 ### MIDNAM 
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
@@ -358,6 +368,9 @@ Properties:
 
 ## URID
 * **[URID](http://lv2plug.in/ns/ext/urid)** - map URIs to and from integers, usually for performance reasons.
+  * [URID API](https://lv2plug.in/doc/html/group__urid.html)
+
+"This extension defines a simple mechanism for plugins to map URIs to and from integers, usually for performance reasons (e.g. processing events typed by URIs in real time). Typically, plugins map URIs to integers for things they "understand" at instantiation time, and store those values for use in the audio thread without doing any string comparison. This allows for the extensibility of RDF but with the performance of integers."
 
 Instances:
 * map
@@ -365,7 +378,7 @@ Instances:
 
 ## State
 * **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
-
+  * [State API](https://lv2plug.in/doc/html/group__state.html)
 "The "state" defined here is conceptually a key:value dictionary, with URI keys and values of any type. For performance reasons the key and value type are actually a "URID", a URI mapped to an integer. A single key:value pair is called a "property".
 
 "This state model is simple yet has many benefits:
@@ -410,6 +423,9 @@ Plugins are strongly encouraged to avoid creating files, instead storing all sta
 
 ## Options
 * **[Options](http://lv2plug.in/ns/ext/options)** - allows hosts to configure plugins.
+  * [Options API](https://lv2plug.in/doc/html/group__options.html)
+
+"This extension defines a facility for "options", which are dynamic properties that may be changed at run time. There are two facilities for passing options to an instance: opts:options allows passing options at instantiation time, and the opts:interface interface allows options to be dynamically set and retrieved after instantiation. Note that this extension is only for allowing hosts to configure plugins, and is not a "live" control mechanism. For real-time control, use event-based control via an atom:AtomPort with an atom:Sequence buffer.
 
 Classes:
 * Option
@@ -424,6 +440,7 @@ Instances:
 
 ## Presets
 * **[Presets](http://lv2plug.in/ns/ext/presets)** - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
+  * [Presets API](https://lv2plug.in/doc/html/group__presets.html)
   * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
 
 "This vocabulary describes a format for presets (i.e. named sets of control values and possibly other state) for LV2 plugins. The structure of a pset:Preset is deliberately identical to that of an lv2:Plugin, and can be thought of as a plugin template or overlay.
@@ -586,21 +603,23 @@ Properties:
 
 ### Patch
 * **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
+  * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
+"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts."
 
 Classes:
-* Message
-  * Request
-  * Copy
-  * Delete
-  * Get
-  * Insert
-  * Move
-  * Patch
-  * Put
-  * Set
-* Response
-   * Ack
-   * Error
+* Message | | |
+  * Request | | |
+  * Copy | | |
+  * Delete | | |
+  * Get | | |
+  * Insert | | |
+  * Move | | |
+  * Patch | | |
+  * Put | | |
+  * Set | | |
+* Response | ||
+   * Ack | | |
+   * Error | | |
 	
 Properties:
 * accept
@@ -622,6 +641,9 @@ Instances:
 
 ## Log
 * **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
+  * [Log API](https://lv2plug.in/doc/html/group__log.html)
+
+"This extension defines a feature, log:log, which allows plugins to print log messages with an API much like the standard C printf functions. This allows, for example, plugin logs to be nicely presented to the user in a graphical user interface."
 
 Classes:
 * Entry
@@ -635,6 +657,7 @@ Instances
 
 ## UI
 * **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
+  * [LV2: User Interfaces](https://lv2plug.in/doc/html/group__ui.html)
 
 "UIs are implemented as an LV2UI_Descriptor loaded via lv2ui_descriptor() in a shared library, and are distributed in bundles just like plugins.
 
@@ -750,6 +773,16 @@ Other projects:
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
+
+## Instance / Data Access
+* [LV2 Instance Access](http://lv2plug.in/ns/ext/instance-access)
+  * [LV2: Instance Access](https://lv2plug.in/doc/html/group__instance-access.html)
+* [LV2 Data Access](http://lv2plug.in/ns/ext/data-access)
+  * [LV2: Data Access](https://lv2plug.in/doc/html/group__data-access.html)
+
+"This extension defines a feature which allows plugin UIs to get a direct handle to an LV2 plugin instance (LV2_Handle), if possible. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
+
+"the Data Access and Instance Access extensions are really just parts of the same thing and should live together" --drobilla
 
 ## Further extensions
 ### MOD
