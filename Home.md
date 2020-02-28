@@ -1040,7 +1040,7 @@ Files:
 * https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
   * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
 
-## Audio editing / processing
+## Audio processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
 * [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
@@ -1083,10 +1083,10 @@ Files:
 ## DJing
 * [Mixxx](https://mixxx.org/) - [lv2_support](https://www.mixxx.org/wiki/doku.php/lv2_support)
 
-## Audio & video editing / processing
-* [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
-* [ffmpeg filter](https://ffmpeg.org/ffmpeg-filters.html#lv2)
+## Audio & video processing
+* [ffmpeg](https://ffmpeg.org/ffmpeg-filters.html#lv2)
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
+* [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [Liquidsoap](https://github.com/savonet/liquidsoap/issues/245) - a swiss-army knife for multimedia streaming.
 
 ## Windows
