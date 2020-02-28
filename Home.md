@@ -79,14 +79,16 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
-> @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
-> @prefix doap: <http://usefulinc.com/ns/doap#>.
->
-> <http://ll-plugins.nongnu.org/lv2/lv2pftci/silence>
->   a lv2:Plugin;
->   lv2:binary <silence.so>;
->   doap:name "Silence";
->   doap:license <http://usefulinc.com/doap/licenses/gpl>;
+```
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
+@prefix doap: <http://usefulinc.com/ns/doap#>.
+
+<http://ll-plugins.nongnu.org/lv2/lv2pftci/silence>
+  a lv2:Plugin;
+  lv2:binary <silence.so>;
+  doap:name "Silence";
+  doap:license <http://usefulinc.com/doap/licenses/gpl>;
+```
 
 "Every port must have all these properties, every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports."
 
@@ -636,10 +638,12 @@ Instances:
 
 "Presets may be defined in any bundle, including the plugin's bundle, separate third party preset bundles, or user preset bundles saved by hosts. Since preset data tends to be large, it is recommended that plugins describe presets in a separate file(s) to avoid slowing down hosts. The manifest.ttl of a bundle containing presets should list the presets like so:
 
-> eg:mypreset
->     a             pset:Preset ;
->     lv2:appliesTo eg:myplugin ;
->     rdfs:seeAlso  <mypreset.ttl> .
+```
+eg:mypreset
+    a             pset:Preset ;
+    lv2:appliesTo eg:myplugin ;
+    rdfs:seeAlso  <mypreset.ttl> .
+```
 
 Classes:
 * Bank
@@ -707,11 +711,13 @@ Instances
 
 "UIs are associated with plugins in data:
 
-> @prefix ui: <http://lv2plug.in/ns/extensions/ui#> .
+```
+@prefix ui: <http://lv2plug.in/ns/extensions/ui#> .
 
-> <http://my.plugin>   ui:ui     <http://my.pluginui> .
-> <http://my.pluginui> a         ui:GtkUI ;
->                      ui:binary <myui.so> .
+<http://my.plugin>   ui:ui     <http://my.pluginui> .
+<http://my.pluginui> a         ui:GtkUI ;
+                     ui:binary <myui.so> .
+```
 
 where <http://my.plugin> is the URI of the plugin, <http://my.pluginui> is the URI of the plugin UI and <myui.so> is the relative URI to the shared object file.
 
