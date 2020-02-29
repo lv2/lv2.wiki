@@ -65,12 +65,16 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
+LV2 is an interface for writing audio processors, or "plugins", in C/C++ which can be dynamically loaded into many applications, or "hosts". This "core" specification is simple and minimal, but is designed so that "extensions" can be defined to add more advanced features, making it possible to implement nearly any feature imaginable.
+
 ## Bundles
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
+LV2 maintains a strong distinction between "code" and "data". Plugin code is in a shared library, while data is in a companion data file written in Turtle. Code, data, and any other resources (e.g. waveforms) are shipped together in a "bundle" directory. The code contains only the executable portions of the plugin which inherently must be written in code. All other data is provided in the data file(s). This makes plugin data flexible and extensible, and allows the host to do everything but run the plugin without loading or executing any code. Among other advantages, this makes hosts more robust (broken plugins can't crash a host during discovery) and allows generic tools and non-C programs to work with LV2 data. LV2 itself and extensions are distributed in a similar way.
+
 ### Turtle metadata
-RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
+RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a metadata syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
 
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
 * [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
@@ -79,7 +83,7 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
-First the lv2 and doap ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
+In the example below, first the lv2 and doap ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
 
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
@@ -108,7 +112,9 @@ If the manifest files contain a lot of data this can be very slow. So instead, w
   * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
   * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
 
-"The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins."
+The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins.
+
+An LV2 plugin library is suitable for dynamic loading (e.g. via dlopen()) and provides one or more plugin descriptors via lv2_descriptor() or lv2_lib_descriptor(). These can be instantiated to create plugin "instances", which can be run directly on data or connected together to perform advanced signal processing tasks.
 
 Classes:
 * Designation
@@ -213,36 +219,33 @@ Instances:
 ## Ports
 Plugins communicate via "ports", which can transmit any type of data. Data is processed by first "connecting" each port to a buffer, then repeatedly calling a plugin's run() method to process blocks of data.
 
-The core specification defines two types of port; lv2:ControlPort and lv2:AudioPort.
-
 All LV2 port descriptions MUST have a `rdf:type` that is one of:
 * `lv2:Port`
 * `lv2:InputPort`
 * `lv2:OutputPort`.
 
-### Types
 Additionally there MUST be at least one other `rdf:type` which more precisely describes type of the port:
 
 `displayPriority` - Indicates how important a port is to controlling the plugin.
 
-#### Control
+### Control
 `lv2:ControlPort` - connected to a pointer to a single value of C type float.
 
 Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
 
-#### Audio
+### Audio
 `lv2:AudioPort` - Ports of this type will be connected to an array of length sample_count with elements of C type float.
 
 Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). 
 
-#### CV
+### CV
 `lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
 
 "Ports of this type have the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control. It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers."
 
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
-#### Atoms
+### Atom
 `lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
 
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
@@ -303,7 +306,7 @@ Tools and guides:
 * [OMK netatom.lv2](https://gitlab.com/OpenMusicKontrollers/netatom.lv2) - utility header for (de)serializing LV2 atoms in binary form.
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
-#####  MIDI
+####  MIDI
 * **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
   * [MIDI API](https://lv2plug.in/doc/html/group__midi.html)
 
@@ -354,11 +357,11 @@ Properties:
 * statusMask
 * velocity
 
-##### OSC
+#### OSC
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
 
-##### Patch
+#### Patch
 * **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
   * [Patch API](https://lv2plug.in/doc/html/group__patch.html)
 
@@ -403,7 +406,7 @@ Properties:
 Instances:
 * wildcard
 
-### Buffers
+## Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
   * [Buffer Size API](https://lv2plug.in/doc/html/group__buf-size.html)
 
@@ -421,7 +424,7 @@ Instances:
 * fixedBlockLength
 * powerOf2BlockLength
 
-#### Resize
+### Resize
 * **[Resize Port](http://lv2plug.in/ns/ext/resize-port)** - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
   * [Resize Port API](https://lv2plug.in/doc/html/group__resize-port.html)
 
@@ -432,7 +435,7 @@ Properties:
 Instances:
 * resize
 
-### Properties
+## Properties
 * **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
  * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
 
@@ -454,7 +457,7 @@ Instances:
 * supportsStrictBounds
 * trigger
 
-### Parameters
+## Parameters
 * **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
   * [Parameters API](http://lv2plug.in/ns/ext/parameters/)
 
@@ -781,7 +784,7 @@ Further information:
 * [Ardour: LV2 options for UI theme](https://github.com/Ardour/ardour/commit/80e30ea0d19815)
 * [\[LV2\] RFC: ui:requestParameter feature](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2020-February/001958.html) - David Robillard, Feb 16
 
-### Rendering and widget libraries
+### Libraries
 Related to plugins:
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
