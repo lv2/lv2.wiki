@@ -62,6 +62,7 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
   * [LV2](https://gitlab.com/lv2/lv2) - git repo, "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins."
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
   * [lv2specgen](https://gitlab.com/lv2/lv2/tree/master/lv2specgen) - a documentation generator for LV2 specifications.
+  * 
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
@@ -437,7 +438,7 @@ Instances:
 
 ## Properties
 * **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
- * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
+  * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html)
 
 This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
 
@@ -923,9 +924,9 @@ Files:
 
 # Libraries
 ## C
-* [Sord](https://drobilla.net/software/sord) - lightweight library for storing RDF data in memory.
+* [Sord](https://drobilla.net/software/sord) - lightweight C library for storing RDF data in memory.
   * [Sord API](http://drobilla.net/docs/sord/)
-* [Serd](https://drobilla.net/software/serd) - lightweight library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
+* [Serd](https://drobilla.net/software/serd) - lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 * [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
 
 ## C++
@@ -1002,21 +1003,25 @@ Files:
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 
 ## Testing
-* [sord_validate](http://drobilla.net/man/sord_validate.1.html)
-* [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
-  * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in)
-* https://github.com/jpcima/lv2-plugin-checker
-* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about/) - check whether a given LV2 plugin is up to the specification.
+* [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
+  * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
+  * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in) - Validate the given ttl files against the installed LV2 spec using sord_validate.
+* [https://github.com/jpcima/lv2-plugin-checker lv2-plugin-checker] - outputs basic plugin information.
+* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about) - check whether a given LV2 plugin is up to the specification.
+* [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
+
+### Benchmarking
 * [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
   * [drobilla.net : Benchmarking LV2 plugins](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
-* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins.
-* [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
-* [moddevices/lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
-* [x42/mididebug.lv2](https://github.com/x42/mididebug.lv2) - MIDI message generator.
-* [jpcima/midifuzz](https://github.com/jpcima/midifuzz) - MIDI Fuzzer to test plugin robustness
+* [lv2bm](https://github.com/moddevices/lv2bm) - a benchmark tool for LV2 plugins, inspired in the lv2bench of lilv utils and the Torture tester.
+
+### Audio
 * [LiamLombard/level-tester.lv2](https://github.com/LiamLombard/level-tester.lv2) - Simple LV2 audio plugin which logs input levels.
 * [x42/nodelay.lv2](https://github.com/x42/nodelay.lv2) - audio delay line with latency reporting.
-* [ventosus/patchdummy.lv2](https://github.com/ventosus/patchdummy.lv2) - Plugin to test static and dynamic properties in LV2 with patch extension
+
+### MIDI
+* [x42/mididebug.lv2](https://github.com/x42/mididebug.lv2) - MIDI message generator.
+* [jpcima/midifuzz](https://github.com/jpcima/midifuzz) - MIDI Fuzzer to test plugin robustness
 
 # LV2 hosts
 ## Libaries
