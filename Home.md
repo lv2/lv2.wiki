@@ -62,7 +62,6 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
   * [LV2](https://gitlab.com/lv2/lv2) - git repo, "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins."
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
   * [lv2specgen](https://gitlab.com/lv2/lv2/tree/master/lv2specgen) - a documentation generator for LV2 specifications.
-  * 
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
