@@ -923,6 +923,7 @@ Files:
 
 # Libraries
 ## C
+* [lv2kit](https://github.com/lv2/lv2kit) - Meta-repository for building all LV2 libraries at once
 * [Sord](https://drobilla.net/software/sord) - lightweight C library for storing RDF data in memory.
   * [Sord API](http://drobilla.net/docs/sord/)
 * [Serd](https://drobilla.net/software/serd) - lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
