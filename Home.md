@@ -30,14 +30,14 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
 * http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
 
 ## Example code
-* [lv2-examples](https://github.com/drobilla/lv2/tree/master/plugins) - official LV2 examples.
+* [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
   * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
     * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
     * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
     * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
   * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
   * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
-  * [eg-metro.lv2](https://github.com/drobilla/lv2/tree/master/plugins/eg-metro.lv2)
+  * [eg-metro.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-metro.lv2)
   * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
   * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
   * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
