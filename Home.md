@@ -1289,6 +1289,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [GxLiveLooper.lv2](https://linuxmusicians.com/viewtopic.php?t=12991) - a basic, 4 tape loop machine, to record/play loops forward or backwards.
 
 ## MIDI
+* [OMK Midi Matrix](https://open-music-kontrollers.ch/lv2/midi_matrix/) - An LV2 MIDI channel matrix patcher
 * [x42 Onset Trigger](http://x42-plugins.com/x42/x42-onsettrigger) - audio to MIDI, for kick drum doubling or replacement.
 * https://github.com/metachronica/audio-dsp-midi-trigger - generates MIDI notes by detected audio signal peaks.
 * [x42 Midifilter.lv2](http://x42.github.io/midifilter.lv2/) - a collection of MIDI data filters.
@@ -1296,7 +1297,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [x42 Rule Based MIDI Filter](https://x42-plugins.com/x42/x42-midimap) - rule based MIDI mapper.
 * https://github.com/blablack/midimsg-lv2 - collection of basic plugins to translate MIDI messages to usable values.
 * https://github.com/morbidrsa/humanizer.lv2 - adds a random value between -20 and 20 to velocity with with probability of 50%.
-* https://gitlab.com/alextee/zchordz - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard.
+* [ZChordz](https://gitlab.com/alextee/zchordz) - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard, comes with Zrythm.
 * [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
 * https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
