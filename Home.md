@@ -834,11 +834,12 @@ Other projects:
 * https://github.com/lv2/suil/pull/12
 
 ### Inline display
-Requires the use of Instance Access.
+Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
 
 * [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 * [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 * [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
+* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
 * [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 
 ### Testing
