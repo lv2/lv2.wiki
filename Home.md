@@ -54,8 +54,10 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
-* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
+* https://gitlab.com/ColinKinloch/simple.lv2 - Simple set of LV2 plugins.
+* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
+* https://github.com/YruamaLairba/rust-lv2-more-examples
 
 # Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
@@ -1163,7 +1165,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 
 ## Clock & tempo
 * [x42/mclk.lv2](https://github.com/x42/mclk.lv2) - MIDI Clock and MIDI realtime-message generator. 
-* [OMK link.lv2](https://git.open-music-kontrollers.ch/lv2/link.lv2) - Ableton link LV2 plugin bundle.
+* [OMK link.lv2](https://git.open-music-kontrollers.ch/lv2/link.lv2) - Ableton Link LV2 plugin bundle.
 
 ## Synthesis
 ### Modular
@@ -1338,6 +1340,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/sboukortt/intersect-lv2 - given a stereo audio stream, “expands” it to three channels.
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 * https://github.com/nettings/sm.lv2 - A simple speaker management LV2 plugin with global master volume and per-channel trim, delay, and low-shelf.
+* https://gitlab.com/OpenMusicKontrollers/monitors.lv2
 
 ## Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
