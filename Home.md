@@ -833,6 +833,13 @@ Other projects:
 ### Drag & drop
 * https://github.com/lv2/suil/pull/12
 
+### Inline display
+Requires the use of Instance Access.
+
+* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+
 ### Testing
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
