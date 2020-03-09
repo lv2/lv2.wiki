@@ -78,10 +78,10 @@ LV2 maintains a strong distinction between "code" and "data". Plugin code is in 
 ### Turtle metadata
 RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a metadata syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
 
-* [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer/)
+* [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer)
 * [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
 * [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
-* [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/) -
+* [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle) -
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
@@ -1200,7 +1200,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 ### Additive
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
 * [The Infamous Cellular Automaton Synth](http://ssj71.github.io/infamousPlugins/plugs.html)
-* [ryukau/IterativeSinCluster](https://github.com/ryukau/LV2Plugins#IterativeSinCluster) - an additive synthesizer, computes 512 sine waves for each note to make tone cluster.
+* [IterativeSinCluster](https://github.com/ryukau/LV2Plugins#IterativeSinCluster) - an additive synthesizer, computes 512 sine waves for each note to make tone cluster.
 
 ### Wavetable
 * [x42/gmsynth.lv2](https://github.com/x42/gmsynth.lv2) - a General MIDI sample player plugin.
@@ -1231,6 +1231,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Jools64/Hammond-Novachord-LV2-Plugin](https://github.com/Jools64/Hammond-Novachord-LV2-Plugin) - attempts to emulate the sound of the Hammond Novachord.
 
 ### Modelled
+* https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
 * [timowest/flute-lv2](https://github.com/timowest/flute-lv2) - waveguide based physical flute model.
 * [linuxmao-org/WaveNetVA](https://github.com/linuxmao-org/WaveNetVA) - feed-forward WaveNet for black-box virtual analog modeling, implemented using JUCE.
@@ -1245,7 +1246,6 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
 * https://github.com/milasudril/happychords - for producing electronic dance hooks.
 * https://github.com/magnusjonsson/qin - for plucking and striking sounds.
-* https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
 * https://github.com/Themaister/airsynth - simple polyphonic softsynth.
 * https://github.com/shanipribadi/bytes - four oscillators, 1-bit wavetables and hard sync.
 * https://github.com/brummer10/Xmonk.lv2 - simple sound generator to have some fun with.
@@ -1482,3 +1482,4 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * Turtle, even though it's not XML, still puts some developers off.
 * The order that hosts handle multiple plugin UIs is undefined
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
+* Some are put off by Turtle. If there were a JSON-LD library written in C, then "LV3" might happen.
