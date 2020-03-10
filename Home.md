@@ -27,7 +27,7 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
 * [harryhaaren: Writing Lv2 plugins : An Lv2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
-* http://ll-plugins.nongnu.org/lv2pftci - warning, slightly outdated.
+* http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
 
 ## Example code
 * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
@@ -50,7 +50,7 @@ This wiki page is a living document providing a WIP overview of the LV2 format a
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://gitlab.com/stazed/lv2-example - An example lv2 for testing.
+* https://gitlab.com/stazed/lv2-example - An example LV2 for testing.
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
@@ -85,7 +85,7 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
-In the example below, first the lv2 and doap ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
+In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOAP) ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
 
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
@@ -842,6 +842,16 @@ Support for displaying a miniaturized generic view directly in the host's GUI. R
 * [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
 * [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 
+### KXStudio UI
+* [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
+
+In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it. 
+
+* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
+  * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
+
+The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
+
 ### Testing
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
@@ -922,10 +932,9 @@ Files:
 * mod.doap.ttl
 * mod.ttl
 
-### KXStudio
+### KXStudio 
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
   * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
-  * [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
   * [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
 
 ### OMK
@@ -1091,7 +1100,6 @@ Files:
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo.
 * [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD
-  * [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
   * [mod-app](https://github.com/moddevices/mod-app) - MOD desktop application
 * [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.
   * [Element turorials](https://www.youtube.com/playlist?list=PLc_ONeemluXuMohWTQ1YLYkTj2PVn8G_S) - video playlist.
@@ -1376,7 +1384,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/jeremysalwen/Stutter-LV2
-* https://github.com/BramGiesen/ringModulator_lv2 - A simple lv2 ringmodulator plugin
+* https://github.com/BramGiesen/ringModulator_lv2 - A simple LV2 ringmodulator plugin
 * https://github.com/jpcima/stone-phaser - classic analog phaser effect, made with DPF and Faust
 * https://github.com/jkbd/scannervibrato - tonewheel organ Chorus/Vibrato modulation.
 * https://github.com/Houston4444/plujain-ramp - rhythmic tremolo.
@@ -1384,7 +1392,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Power Cut](https://ssj71.github.io/infamousPlugins/plugs.html#powercut) - tape stop effect.
 * [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup) - tape start effect.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
-* https://github.com/JWBverheesen/cabinet-simulator - an lv2 cabinet simulator
+* https://github.com/JWBverheesen/cabinet-simulator - an LV2 cabinet simulator
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
