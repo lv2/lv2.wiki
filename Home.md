@@ -254,7 +254,7 @@ Audio ports contain arrays with one float element per sample, allowing a block o
   * [Atom API](https://lv2plug.in/doc/html/group__atom.html)
   * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
   * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
-  * [https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html drobilla.net : LV2 atom and state serialisation]
+  * [drobilla.net : LV2 atom and state serialisation](https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html)
   * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
 
 An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
