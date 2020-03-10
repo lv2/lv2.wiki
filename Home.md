@@ -798,7 +798,7 @@ Related to plugins:
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
 * https://github.com/x42/robtk - Robin's LV2 UI ToolKit. x42. Robin doesn't recommend using.
-  * https://github.com/domohawk/rtkgain - example lv2 plugin for robtk
+  * https://github.com/domohawk/rtkgain - example LV2 plugin for robtk
 * https://github.com/alex-tee/ztoolkit - (Ztk) is a GUI toolkit for LV2 plugins heavily inspired by GTK, used by Zrythm
 * [MRuby-Zest](https://github.com/mruby-zest) - used by ZynAddSubFX
   * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
@@ -958,7 +958,7 @@ Files:
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
-* https://github.com/poidl/lv2 - Minimal lv2 interface for Rust
+* https://github.com/poidl/lv2 - Minimal LV2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
   * [Prokopyl comments on lv2rs: Creating LV2 plugins in Rust](https://old.reddit.com/r/rust/comments/bawmbs/lv2rs_creating_lv2_plugins_in_rust/ekf32o7/)
   * [LV2 crate implementation and design - Ecosystem / lv2 - Rust Audio](https://rust-audio.discourse.group/t/lv2-crate-implementation-and-design/71)
@@ -1071,7 +1071,7 @@ Files:
 
 ## Standalone
 * [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
-  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select lv2 plugins for run with jalv.
+  * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select LV2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
   * [PedalPi PluginsManager](https://github.com/PedalPi/PluginsManager) - Pythonic management of LV2 audio plugins with mod-host.
 * carla-single - single plugin of Carla
@@ -1187,9 +1187,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 ## Synthesis
 ### Modular
 See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thread on LinuxMusicians.com for more details.
-* [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
 * [blablack/ams-lv2](https://github.com/blablack/ams-lv2) - port of Alsa Modular Synth internal modules into LV2.
-* [harryhaaren/avw.lv2](https://github.com/harryhaaren/avw.lv2) - port of the AlsaModularSynth (AMS) internal modules into LV2 plugins.
 * [Fomp](http://drobilla.net/software/fomp) - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
@@ -1197,6 +1195,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
 * [BramGiesen/cv-lfo-blender-lv2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
 * [ZLFO](https://git.zrythm.org/cgit/ZLFO/) - fully featured LFO for CV-based automation
+* [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
 
 ### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
