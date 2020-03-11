@@ -1149,6 +1149,7 @@ These lists are not exhaustive.
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * [zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins)
+* [swh-lv2](https://github.com/swh/lv2/tree/master/plugins) - port of the SWH plugins.
 * [ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins)
 * [Teliasopia Plugins](https://sourceforge.net/projects/teliasopia/)
 * [ArtyFX](http://openavproductions.com/artyfx/) - artistic real-time audio effects from OpenAV.
@@ -1156,7 +1157,6 @@ These lists are not exhaustive.
 * [ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) - Rakarrack effects ported to LV2.
 * [MDA-LV2](http://drobilla.net/software/mda-lv2) - port of the MDA plugins by Paul Kellett.
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
-* [swh-lv2](https://github.com/swh/lv2/tree/master/plugins) - port of the SWH plugins.
 * [moddevices/tap-lv2](https://github.com/moddevices/tap-lv2) - port of the TAP (Tom's Audio Processing) plugins.
 * [linuxmao-org/njl-lv2](https://github.com/linuxmao-org/njl-lv2) - port of Nick Lambs njl plugins.
 * [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
@@ -1171,19 +1171,19 @@ These lists are not exhaustive.
 Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x42, Open Music Kontrollers, and come bundled with Carla, Ardour, as well as the non-free XT plugins with Harrison Mixbus.
 
 ## Tools
-* https://gitlab.com/OpenMusicKontrollers/sherlock.lv2 - visualizing LV2 atom, MIDI and OSC events.
-* https://gitlab.com/OpenMusicKontrollers/tracker.lv2 - A simple tracker for LV2 events
-* https://gitlab.com/OpenMusicKontrollers/moony.lv2 - realtime Lua as programmable glue in LV2.
+* [OpenMusicKontrollers/sherlock.lv2](https://gitlab.com/OpenMusicKontrollers/sherlock.lv2) - visualizing LV2 atom, MIDI and OSC events.
+* [OpenMusicKontrollers/tracker.lv2](https://gitlab.com/OpenMusicKontrollers/tracker.lv2) - A simple tracker for LV2 events
+* [OpenMusicKontrollers/moony.lv2](https://gitlab.com/OpenMusicKontrollers/moony.lv2) - realtime Lua as programmable glue in LV2.
   * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
   * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
-* https://gitlab.com/OpenMusicKontrollers/vm.lv2 - programmable virtual machine LV2 plugin.
-* [OMK outer](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
+* [OpenMusicKontrollers/vm.lv2](https://gitlab.com/OpenMusicKontrollers/vm.lv2) - programmable virtual machine LV2 plugin.
+* [OpenMusicKontrollers/router.lv2](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
 * [x42/plumbing.lv2](https://github.com/x42/plumbing.lv2) - small set of plugins for routing audio and MIDI data.
 
 ## Clock & tempo
 * [x42/mclk.lv2](https://github.com/x42/mclk.lv2) - MIDI Clock and MIDI realtime-message generator. 
-* [OMK link.lv2](https://git.open-music-kontrollers.ch/lv2/link.lv2) - Ableton Link LV2 plugin bundle.
+* [OpenMusicKontrollers/link.lv2](https://git.open-music-kontrollers.ch/lv2/link.lv2) - Ableton Link LV2 plugin bundle.
 
 ## Synthesis
 ### Modular
@@ -1233,30 +1233,30 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 ### Organ
 * [DISTRHO/Nekobi](https://github.com/DISTRHO/Nekobi) - Simple single-oscillator synth based on the Roland TB-303.
-* [setBfree](http://setbfree.org/) - tonewheel organ.
+* [x42/setBfree](https://x42-plugins.com/x42/setBfree) - tonewheel organ.
   * https://github.com/vallsv/setbfree-controller.lv2 - LV2 controller to tune setBFree synthetizer
-* [sampov2/foo-yc20](https://github.com/sampov2/foo-yc20_ - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
-* [Jools64/Hammond-Novachord-LV2-Plugin](https://github.com/Jools64/Hammond-Novachord-LV2-Plugin) - attempts to emulate the sound of the Hammond Novachord.
+* [sampov2/foo-yc20](https://github.com/sampov2/foo-yc20) - Faust implementation of a 1969 designed Yamaha combo organ, the YC-20.
+* [Jools64/Hammond-Novachord](https://github.com/Jools64/Hammond-Novachord-LV2-Plugin) - attempts to emulate the sound of the Hammond Novachord.
 
 ### Modelled
-* https://github.com/DISTRHO/Kars - simple karplus-strong plucked string synth.
+* [DISTRHO/Kars](https://github.com/DISTRHO/Kars) - simple karplus-strong plucked string synth.
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
 * [timowest/flute-lv2](https://github.com/timowest/flute-lv2) - waveguide based physical flute model.
 * [linuxmao-org/WaveNetVA](https://github.com/linuxmao-org/WaveNetVA) - feed-forward WaveNet for black-box virtual analog modeling, implemented using JUCE.
 * [jpcima/string-machine](https://github.com/jpcima/string-machine) - Digital model of electronic string ensemble instrument	
 
 ### Granular
-* https://github.com/kneitinger/syncrose
+* [kneitinger/syncrose](https://github.com/kneitinger/syncrose)
 
 ### Various / to sort
-* https://github.com/jeremysalwen/So-synth-LV2 - ports of 50m30n3's synthesizers.
-* https://github.com/linuxmao-org/Minicomputer - makes experimental electronic sounds for industrial, glitch and IDM.
-* https://github.com/falkTX/Paraphrasis - spectral modelling synthesizer.
-* https://github.com/milasudril/happychords - for producing electronic dance hooks.
-* https://github.com/magnusjonsson/qin - for plucking and striking sounds.
-* https://github.com/Themaister/airsynth - simple polyphonic softsynth.
-* https://github.com/shanipribadi/bytes - four oscillators, 1-bit wavetables and hard sync.
-* https://github.com/brummer10/Xmonk.lv2 - simple sound generator to have some fun with.
+* [jeremysalwen/So-synth-LV2](https://github.com/jeremysalwen/So-synth-LV2) - ports of 50m30n3's synthesizers.
+* [linuxmao-org/Minicomputer](https://github.com/linuxmao-org/Minicomputer) - makes experimental electronic sounds for industrial, glitch and IDM.
+* [falkTX/Paraphrasis](https://github.com/falkTX/Paraphrasis) - spectral modelling synthesizer.
+* [milasudril/happychords](https://github.com/milasudril/happychords) - for producing electronic dance hooks.
+* [magnusjonsson/qin](https://github.com/magnusjonsson/qin) - for plucking and striking sounds.
+* [Themaister/airsynth](https://github.com/Themaister/airsynth) - simple polyphonic softsynth.
+* [shanipribadi/bytes](https://github.com/shanipribadi/bytes) - four oscillators, 1-bit wavetables and hard sync.
+* [brummer10/Xmonk.lv2](https://github.com/brummer10/Xmonk.lv2) - simple sound generator to have some fun with.
 * [ryukau/SyncSawSynth](https://github.com/ryukau/LV2Plugins#SyncSawSynth) - a synthesizer with up to 10th order PTR sawtooth oscillator.
 * [ryukau/TrapezoidSynth](https://github.com/ryukau/LV2Plugins#TrapezoidSynth) - a monophonic synthesizer equipped with trapezoid oscillator made from a 5th order PTR ramp function.
 * [The Newtonator](http://newtonator.sourceforge.net/)
@@ -1266,15 +1266,15 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Cut Through Recordings](https://www.cutthroughrecordings.com/store) - commercial
 
 ## Drum synth
-* https://gitlab.com/geontime/geonkick - percussion synthesizer.
-* [WaveCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
-* [FDNCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - sounds like hitting a metal plate.
+* [Geonkick](https://gitlab.com/geontime/geonkick) - percussion synthesizer.
+* [ryukau/WaveCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - a banded wave-guide synthesizer and an attempt to make cymbal sounds.
+* [ryukau/FDNCymbal](https://github.com/ryukau/LV2Plugins#fdncymbal) - sounds like hitting a metal plate.
 * [Stegosaurus](https://github.com/thunderox/stegosaurus) - drum synth.
 
 ## Test signal
-* https://github.com/x42/testsignal.lv2 - test-signals with 9 operation modes. C
-* https://github.com/upachler/lv2-signal-gen - generates a sine wave with variable frequency. Rust.
-* https://github.com/jkbd/lv2osc - simple LV2 osc example in C++.
+* [x42/testsignal.lv2](https://github.com/x42/testsignal.lv2) - test-signals with 9 operation modes. C
+* [upachler/lv2-signal-gen](https://github.com/upachler/lv2-signal-gen) - generates a sine wave with variable frequency. Rust.
+* [jkbd/lv2osc](https://github.com/jkbd/lv2osc) - simple LV2 osc example in C++.
 
 ## Metronome
 * [CAPS Click](http://quitte.de/dsp/caps.html#Click) - A sample-accurate metronome.
