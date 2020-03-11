@@ -791,6 +791,7 @@ Related to plugins:
 * [Suil](https://drobilla.net/software/suil) - lightweight library for loading and wrapping LV2 plugin UIs.
 * [Pugl](https://drobilla.net/software/pugl) - a minimal portable API for OpenGL GUIs. [API](https://lv2.gitlab.io/pugl)
   * [lvtk/go-pugl](https://github.com/lvtk/go-pugl) - Go bindings for pugl
+  * [osch/lua-lpugl](https://github.com/osch/lua-lpugl) - a minimal Lua-API for building GUIs
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
   * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
