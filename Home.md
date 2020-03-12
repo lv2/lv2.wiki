@@ -853,6 +853,8 @@ In MOD Devices, every plugin has a real pedal like representation in a web based
 
 The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
 
+* https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
+
 ### Testing
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
@@ -1134,12 +1136,13 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
-  * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com/)
+  * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com)
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
   * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [Pedal Pi](https://github.com/PedalPi) - DIY programmable guitar pedal using a Raspberry Pi Zero.
-* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi/) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
+  * [PluginsManager documentation](https://pedalpi-pluginsmanager.readthedocs.io)
+* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
 # LV2 plugins
 These lists are not exhaustive.
@@ -1175,7 +1178,8 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 * [OpenMusicKontrollers/sherlock.lv2](https://gitlab.com/OpenMusicKontrollers/sherlock.lv2) - visualizing LV2 atom, MIDI and OSC events.
 * [OpenMusicKontrollers/tracker.lv2](https://gitlab.com/OpenMusicKontrollers/tracker.lv2) - A simple tracker for LV2 events
 * [OpenMusicKontrollers/moony.lv2](https://gitlab.com/OpenMusicKontrollers/moony.lv2) - realtime Lua as programmable glue in LV2.
-  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31)
+  * [Moony Manual](https://openmusickontrollers.gitlab.io/moony.lv2/)
+  * [LAC 2017: Moony - rapid prototyping of LV2 (MIDI) event filters in Lua](https://www.youtube.com/watch?v=JdnQcSQiW7Q&list=PLpEMKw8jHgdRA3ydjZvt73q4Nc4W0jvuz&index=31) - video
   * https://github.com/SpotlightKid/moony-lv2-scripts
 * https://github.com/jessecrossen/csynth - An LV2 soft-synth instrument where the patches are C++ code.
 * [OpenMusicKontrollers/vm.lv2](https://gitlab.com/OpenMusicKontrollers/vm.lv2) - programmable virtual machine LV2 plugin.
