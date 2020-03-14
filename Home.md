@@ -78,6 +78,8 @@ LV2 maintains a strong distinction between "code" and "data". Plugin code is in 
 ### Turtle metadata
 RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a metadata syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
 
+"The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
+
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer)
 * [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
 * [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
@@ -1495,4 +1497,5 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * Turtle, even though it's not XML, still puts some developers off.
 * The order that hosts handle multiple plugin UIs is undefined
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
-* Some are put off by Turtle. If there were a JSON-LD library written in C, then "LV3" might happen.
+* Some are put off by Turtle. If there were a JSON-LD library written in C, then "LV3" _might_ happen.
+* Most plugins don't maintain a Turtle web presence for their uri., do data isn't "linked"
