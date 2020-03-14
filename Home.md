@@ -585,6 +585,8 @@ Instances:
 * map
 * unmap
 
+* https://gitlab.com/OpenMusicKontrollers/mapper.lv2 - Concurrent lock-free implementation of the LV2 URID extension
+
 ## State
 * **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
   * [State API](https://lv2plug.in/doc/html/group__state.html)
