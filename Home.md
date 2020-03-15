@@ -1212,7 +1212,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/thunderox/Minaton - A monophonic, subtractive, beefy analogue style bass and lead synth. 
 * [amsynth](http://amsynth.github.io/) - easy-to-use with a classic subtractive synthesizer topology.
 * [thunderox/triceratops](https://github.com/thunderox/triceratops) - A polyphonic virtual analogue synthesizer plugin.
-* [nicoroulet/RaffoSynth]https://github.com/nicoroulet/RaffoSynth) - Minimoog emulator, Rust
+* [nicoroulet/RaffoSynth](https://github.com/nicoroulet/RaffoSynth) - Minimoog emulator, Rust
 
 ### Additive
 * [padthv1](https://padthv1.sourceforge.io/) - old-school polyphonic additive synthesizer with stereo fx.
@@ -1249,10 +1249,10 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 ### Modelled
 * [DISTRHO/Kars](https://github.com/DISTRHO/Kars) - simple karplus-strong plucked string synth.
-* [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
+* [jpcima/string-machine](https://github.com/jpcima/string-machine) - Digital model of electronic string ensemble instrument
 * [timowest/flute-lv2](https://github.com/timowest/flute-lv2) - waveguide based physical flute model.
 * [linuxmao-org/WaveNetVA](https://github.com/linuxmao-org/WaveNetVA) - feed-forward WaveNet for black-box virtual analog modeling, implemented using JUCE.
-* [jpcima/string-machine](https://github.com/jpcima/string-machine) - Digital model of electronic string ensemble instrument	
+* [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
 
 ### Granular
 * [kneitinger/syncrose](https://github.com/kneitinger/syncrose)
