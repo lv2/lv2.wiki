@@ -29,6 +29,8 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
 
+See also the [frameworks](#frameworks) section.
+
 ## Example code
 * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
   * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
