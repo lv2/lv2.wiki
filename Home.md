@@ -1255,6 +1255,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Pianoteq 6](https://www.modartt.com/pianoteq) - commercial physically modelled virtual instruments.
 
 ### Granular
+* [DISTRHO/argotlunar](https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports/argotlunar)
 * [kneitinger/syncrose](https://github.com/kneitinger/syncrose)
 
 ### Various / to sort
