@@ -1494,11 +1494,14 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Linux support \[help wanted\] · Issue #105 · iPlug2/iPlug2](https://github.com/iPlug2/iPlug2/issues/105) - regarding framework support for LV2 vs VST3 vs VST2
 
 # Issues / disadvantages?
-* The examples still use GTK which is not recommended these days.
-* No changing number of ports after starting an LV2 plugin.
-* No control ramp extension (yet).
-* Turtle, even though it's not XML, still puts some developers off.
+* The examples still use GTK which is not recommended these days
+* No changing number of ports after starting an LV2 plugin
+* No control ramp extension (yet)
+* Turtle, even though it's not XML, still puts some developers off
 * The order that hosts handle multiple plugin UIs is undefined
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
 * Some are put off by Turtle. If there were a JSON-LD library written in C, then "LV3" _might_ happen.
-* Most plugins don't maintain a Turtle web presence for their uri., do data isn't "linked"
+* Most plugins don't maintain a Turtle web presence for their uri., so data isn't "Linked" like the semantic web
+* Differing host UX affects how plugins develop. Some routing graphs show control ports, some don't
+* There exist differing conventions regarding CV normalisation (AMS vs MOD)
+* Relational/semantic aspect of plugin metadata isn't leveraged (use of properties like minimum, maximum and unit)
