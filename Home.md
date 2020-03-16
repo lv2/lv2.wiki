@@ -1,5 +1,5 @@
 # Overview 
-**LV2** is a platform-agnostic [Free Software](https://www.gnu.org/philosophy/free-sw.html) plugin specification with a liberal [license](https://opensource.org/licenses/ISC). It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles". LV2 separates static metadata from code, so information about installed plugins can be discovered without loading any modules or executing any third-party code. Audio, control, "control voltage" (audio-rate control), and event (MIDI/OSC/etc.) ports are available, with expressive and semantic metadata for a property-centric design. Message-based plugin communication is used for plugin control from UIs or other code. Extensibility allows almost any feature to be possible within LV2.
+**LV2** is a platform-agnostic [Free Software](https://www.gnu.org/philosophy/free-sw.html) plugin specification with a liberal [license](https://opensource.org/licenses/ISC). It defines a minimal yet extensible C API for plugin code and a format for plugin "bundles". LV2 separates static semantic metadata from code, so information about installed plugins can be discovered without loading any modules or executing any third-party code. A property-centric design combined with audio, control, "control voltage" (audio-rate control), and event message (MIDI/OSC/control/GUI/etc.) ports for plugin control from UIs, other code or the outside world. Extensibility allows almost any feature to be possible within LV2.
 
 "LV2 is what I call a 'click' technology (like LISP or RDF), it seems insane until it "clicks" and you get it. You really need that little enlightenment experience to be able to work with it well (and especially to be able to work on it)."  --[drobilla.net : Writing an LV2 Book](https://drobilla.net/2012/11/29/writing-an-lv2-book.html)
 
@@ -12,7 +12,7 @@
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
-This wiki page is a living document providing a WIP overview of the LV2 format and the tools and bundles available. Beware, some sections are stubs, and content order and formatting will be revised. If you think there is some information that could be listed here, or the information could be better ordered or headlined, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js).
+This is page is a WIP overview of the LV2 standards, the bundles and tools available. Beware; some sections are stubs with order and formatting to be revised. If you have some information or a link worth listing, or something is in the wrong section, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
