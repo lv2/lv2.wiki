@@ -1404,7 +1404,8 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Power Cut](https://ssj71.github.io/infamousPlugins/plugs.html#powercut) - tape stop effect.
 * [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup) - tape start effect.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
-* https://github.com/JWBverheesen/cabinet-simulator - an LV2 cabinet simulator
+* https://github.com/sadko4u/tamgamp.lv2 - a guitar amp simulator
+* https://github.com/JWBverheesen/cabinet-simulator - a cabinet simulator
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
