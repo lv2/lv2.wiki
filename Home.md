@@ -83,9 +83,9 @@ RDF is a way to store information as very simple relations. A chunk of RDF data 
 "The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
 
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer)
-* [RDF and Turtle Serialization](https://www.youtube.com/watch?v=PADwVsHA7H0) - 15m overview video
+* [RDF and Turtle Serialization](https://www.youtube.com/watch?v=M2Nqr8VIzS8&list=PLoOmvuyo5UAcBXlhTti7kzetSsi1PpJGR&index=9) - 15m syntax overview video.
 * [Wikipedia: Turtle (syntax)](https://en.wikipedia.org/wiki/Turtle_(syntax))
-* [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle) -
+* [RDF 1.1 Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle) - full specification,
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
