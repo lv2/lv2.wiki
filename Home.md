@@ -78,7 +78,7 @@ LV2 is an interface for writing audio processors, or "plugins", in C/C++ which c
 LV2 maintains a strong distinction between "code" and "data". Plugin code is in a shared library, while data is in a companion data file written in Turtle. Code, data, and any other resources (e.g. waveforms) are shipped together in a "bundle" directory. The code contains only the executable portions of the plugin which inherently must be written in code. All other data is provided in the data file(s). This makes plugin data flexible and extensible, and allows the host to do everything but run the plugin without loading or executing any code. Among other advantages, this makes hosts more robust (broken plugins can't crash a host during discovery) and allows generic tools and non-C programs to work with LV2 data. LV2 itself and extensions are distributed in a similar way.
 
 ### Turtle metadata
-RDF is a way to store information as very simple relations. A chunk of RDF data is basically a relational database with one single table. RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 plugins use a metadata syntax called Turtle, ending .ttl. The RDF data for an LV2 bundle should be in a file called manifest.ttl.
+RDF is very simply yet power way to store information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 stores plugin metadata in Turtle files that end .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
 
 "The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
 
@@ -111,7 +111,7 @@ In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOA
 
 The rest of the file describes the plugin's input and output ports. The plugin only above has one single port with the name Output, the symbol output, the index 0 and the types lv2:AudioPort and lv2:OutputPort. Every port must have all these properties, with the rest of the file describing the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
 
-If the manifest files contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
+If the manifest.ttl file contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
 
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
