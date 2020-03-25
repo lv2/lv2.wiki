@@ -1157,6 +1157,7 @@ These lists are not exhaustive.
 ## Collections and listings
 * [DISTRHO Ports](https://distrho.sourceforge.io/ports.php) - cross-platform audio plugins.
 * [x42-plugins](http://x42-plugins.com/x42/) - professional audio processing units.
+* [sadko4u/lsp-plugins](https://github.com/sadko4u/lsp-plugins) - tuned audio dsp plugins.
 * [GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) - a set of extra plugins from the Guitarix project.
 * [mod-utilities](https://github.com/moddevices/mod-utilities) - MOD utility LV2 plugins.
 * [zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins)
