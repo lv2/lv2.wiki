@@ -1422,6 +1422,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
 * [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
 * [Auburn Sounds Couture](https://www.auburnsounds.com/products/Couture.html) - Transient Designer
+* [mzuther/Squeezer](https://github.com/mzuther/Squeezer) - Flexible general-purpose compressor with a touch of citrus
 
 ## Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
