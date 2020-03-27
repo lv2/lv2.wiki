@@ -1173,7 +1173,6 @@ These lists are not exhaustive.
 * [caps-lv2](https://github.com/moddevices/caps-lv2) - port for the CAPS Audio Plugin Suite.
 * [moddevices/tap-lv2](https://github.com/moddevices/tap-lv2) - port of the TAP (Tom's Audio Processing) plugins.
 * [linuxmao-org/njl-lv2](https://github.com/linuxmao-org/njl-lv2) - port of Nick Lambs njl plugins.
-* [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
 * [linuxmao-org/shiru-plugins](https://github.com/linuxmao-org/shiru-plugins) - port of Shiru's plugins, using DPF.
 * https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
 * [DISTRHO ndc Plugs](https://github.com/DISTRHO/ndc-Plugs) - DPF'ied ports of some plugins from Niall Moody.
@@ -1206,11 +1205,13 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [blablack/ams-lv2](https://github.com/blablack/ams-lv2) - port of Alsa Modular Synth internal modules into LV2.
 * [Fomp](http://drobilla.net/software/fomp) - an LV2 port of the MCP, VCO, FIL, and WAH plugins by Fons Adriaensen.
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
-* [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
-* [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 * [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
 * [BramGiesen/cv-lfo-blender-lv2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
-* [ZLFO](https://git.zrythm.org/cgit/ZLFO/) - fully featured LFO for CV-based automation
+* [ZLFO](https://git.zrythm.org/cgit/zplugins/tree/plugins/lfo) - fully featured LFO for CV-based automation
+* [Uhhyou LV2 CVPort Plugins](https://github.com/ryukau/LV2Plugins/tree/master/lv2cvport)
+* [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
+* [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
+* [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
 * [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
 
 ### Subtractive
@@ -1302,7 +1303,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [drumkv1](https://drumkv1.sourceforge.io/) - an old-school all-digital drum-kit sampler synthesizer with stereo fx.
 * [openAV-Fabla](http://openavproductions.com/fabla/) - drum sampler plugin instrument.
 * [ninjas2](https://github.com/rghvdberg/ninjas2) - rewrite of Ninjas sample slicer.
-* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2)
+* [beatslash-lv2](http://web.archive.org/web/20150801164612/https://objectivewave.wordpress.com/beatslash-lv2) (has CV support)
 
 ## Sample banks
 * [LinuxSampler](https://www.linuxsampler.org) - SoundFont sampler with high stability, efficiency and very low latency.
