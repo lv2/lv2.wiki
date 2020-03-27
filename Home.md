@@ -78,7 +78,7 @@ LV2 is an interface for writing audio processors, or "plugins", in C/C++ which c
 LV2 maintains a strong distinction between "code" and "data". Plugin code is in a shared library, while data is in a companion data file written in Turtle. Code, data, and any other resources (e.g. waveforms) are shipped together in a "bundle" directory. The code contains only the executable portions of the plugin which inherently must be written in code. All other data is provided in the data file(s). This makes plugin data flexible and extensible, and allows the host to do everything but run the plugin without loading or executing any code. Among other advantages, this makes hosts more robust (broken plugins can't crash a host during discovery) and allows generic tools and non-C programs to work with LV2 data. LV2 itself and extensions are distributed in a similar way.
 
 ### Turtle metadata
-RDF is very simply yet power way to store information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. LV2 stores plugin metadata in Turtle files that end .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
+RDF is very simple yet powerful way to codify information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. A modern way of representing RDF is the Turtle syntax, and LV2 plugins use this to stores metadata files ending .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
 
 "The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
 
@@ -265,7 +265,7 @@ Audio ports contain arrays with one float element per sample, allowing a block o
 * [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
 
 ### Atom
-`lv2:AtomPort` - contains an Sequence can be used for sample accurate event communication, such as MIDI.
+`lv2:AtomPort` - contains an Sequence of Atoms for control, UI, and sample accurate event communication, such as MIDI.
 
 * **[Atom](http://lv2plug.in/ns/ext/atom)** - generic value container and several data types.
   * [Atom API](https://lv2plug.in/doc/html/group__atom.html)
