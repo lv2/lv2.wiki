@@ -115,6 +115,17 @@ If the manifest.ttl file contain a lot of data this can be very slow. So instead
 
 A plugin URI is a unique reference to the "form" of ports and abilities that plugin provides. All plugin versions with the same URI are compatible by definition. Replacing a resource with a newer version of that resource MUST NOT break anything. If a change violates this rule, then the URI of the resource (which serves as the major version) MUST be changed.
 
+### Binaries
+```
+  lv2:binary <silence.so>;
+```
+
+The lv2:binary value of an lv2:Plugin MUST be noted in the bundle's manifest.ttl file and MUST be a URI that resolves to a shared library object containing the lv2_descriptor() or lv2_lib_descriptor() function.
+
+This property may be used similarly by extensions to relate other resources to their implementations.
+
+If multiple binary files are declared, suggested host behaviour is to try and execute each in turn, though this is not official.
+
 ## Core
 * **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
   * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
