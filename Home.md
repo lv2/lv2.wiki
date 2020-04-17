@@ -1029,7 +1029,7 @@ Files:
 
 # Utilities
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
-  * To output plugin url and name together; `IFS=$'\n' arr=($(lv2ls)) && IFS=$'\n' arr2=($(lv2ls -n)) && for (( i=0; i<${#arr[*]}; ++i)); printf "%s %s\n" "${arr[$i]}" "${arr2[$i]}"`
+  * To output plugin url and name together; `IFS=$'\n' arr=($(lv2ls)) && IFS=$'\n' arr2=($(lv2ls -n)) && for (( i=0; i<${#arr[*]}; ++i)); do printf "%s %s\n" "${arr[$i]}" "${arr2[$i]}"; done`
 * [lv2info](http://drobilla.net/man/lv2info.1.html) - print information about an installed LV2 plugin.
 * [lv_plugin_uris.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/lv2/lv2_plugin_uris.py) - print URIs associated with an LV2 plugin
 
