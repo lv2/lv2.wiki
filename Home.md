@@ -817,6 +817,8 @@ Related to plugins:
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
+* https://gitlab.com/OpenMusicKontrollers/d2tk - performant, dyamic, immediate-mode GUI tool kit in C which partially renders on-change only by massively hashing-and-cashing of vector drawing instructions and on-demand rendered sprites.
+  * https://gitlab.com/OpenMusicKontrollers/d2tk.lv2 - Example LV2 plugin bundle for d2tk based GUIs
 * https://github.com/x42/robtk - Robin's LV2 UI ToolKit. x42. Robin doesn't recommend using.
   * https://github.com/domohawk/rtkgain - example LV2 plugin for robtk
 * https://github.com/alex-tee/ztoolkit - (Ztk) is a GUI toolkit for LV2 plugins heavily inspired by GTK, used by Zrythm
