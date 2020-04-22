@@ -1108,7 +1108,7 @@ Files:
 
 ## Audio processing
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
-* [LV2proc](https://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
+* [LV2proc](http://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
 * [Audacity](https://sourceforge.net/projects/audacity) - a free, easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems.
   * https://wiki.audacityteam.org/wiki/LV2_Categories
