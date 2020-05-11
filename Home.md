@@ -799,7 +799,7 @@ Instances
 * touch
 
 Further information:
-* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - Robin Gareus, Mar 16
+* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - regarding the major problem when a plugin uses Qt or GTK, Robin Gareus, Mar 16
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
