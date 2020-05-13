@@ -115,6 +115,16 @@ If the manifest.ttl file contain a lot of data this can be very slow. So instead
 
 A plugin URI is a unique reference to the "form" of ports and abilities that plugin provides. All plugin versions with the same URI are compatible by definition. Replacing a resource with a newer version of that resource MUST NOT break anything. If a change violates this rule, then the URI of the resource (which serves as the major version) MUST be changed.
 
+### Translation
+Turtle has a syntax for translating values, an example of which can be seen in the 
+[noise-repellent ttl](https://github.com/lucianodato/noise-repellent/blob/master/lv2ttl/nrepel.ttl);
+
+```
+  doap:name "Noise repellent",
+    "Repelente de ruido"@es ,
+    "Répulseur de bruit"@fr ;
+```
+
 ### Binaries
 ```
   lv2:binary <silence.so>;
