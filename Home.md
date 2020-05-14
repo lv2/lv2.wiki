@@ -100,6 +100,7 @@ In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOA
   lv2:binary <silence.so>;
   doap:name "Silence";
   doap:license <http://usefulinc.com/doap/licenses/gpl>;
+  rdfs:comment "This is an example plugin that includes an example plugin description."
  
   lv2:port [
     a lv2:AudioPort, lv2:OutputPort;
