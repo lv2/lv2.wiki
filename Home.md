@@ -392,6 +392,7 @@ Here is an example of an Atom that contains every currently defined Atom type, s
                 "4"^^xsd:int
             ) ;
         ] ;
+  ].
 ```
 
 Tools and guides:
@@ -456,6 +457,8 @@ Properties:
 Here is an example of MIDI atoms, serialised to Turtle by sratom:
 
 ```
+[]
+    rdf:value [
         eg:seq [
             a atom:Sequence ;
             rdf:value (
