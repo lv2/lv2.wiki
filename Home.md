@@ -259,21 +259,48 @@ Additionally there MUST be at least one other `rdf:type` which more precisely de
 `displayPriority` - Indicates how important a port is to controlling the plugin.
 
 ### Control
-`lv2:ControlPort` - connected to a pointer to a single value of C type float.
-
-Control ports contain single float values, which are fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
+A `lv2:ControlPort` is connected to a pointer to a single value of C type float. This value is fixed and valid for the duration of the call to run(). Thus the "control rate" is determined by the block size, which is controlled by the host (and not necessarily constant).
 
 ### Audio
 `lv2:AudioPort` - Ports of this type will be connected to an array of length sample_count with elements of C type float.
 
 Audio ports contain arrays with one float element per sample, allowing a block of audio to be processed in a single call to run(). 
 
+```
+  lv2:port [
+    a lv2:AudioPort, lv2:InputPort;
+    lv2:index 4;
+    lv2:symbol "input_4";
+    lv2:name "Mixer Channel 4";
+  ].
+```
+
 ### CV
-`lv2:CVPort` - same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio.
+A `lv2:CVPort` port has the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. This is to be used for modular synthesis and automation.
 
-"Ports of this type have the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control. It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers."
+Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control.
 
-* [On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - post regarding the CV port type
+It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers.
+
+AMS LV2 modules use between 0 and 1 and -1 and 1. MOD Devices LV2 modules use a range from up to 10 and down to -10.
+
+The [MOD Devices vocabulary](http://moddevices.com/ns/mod/#CVPort) notes it's requirements: "Ports with the type mod:CVPort MUST define their minimum and maximum values. and those need to be within the possible 3 cases: - Unipolar mode (minimum: -10, maximum: 0), Bipolar mode (minimum: -5, maximum: +5), + Unipolar mode (minimum: 0, maximum: +10).
+
+A unit can also be noted for hosts to optionally display or calculate with.
+
+```
+  lv2:port [
+    a lv2:CVPort, lv2:InputPort;
+    lv2:index 1;
+    lv2:symbol "osc1_freq";
+    lv2:name "Osc A Freq";
+	lv2:maximum "0"
+    lv2:maximum "20000"
+    units:unit   units:hz
+  ].
+```
+
+* [LinuxMusicians.com: On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - forum post regarding the CV port type etc.
 
 ### Atom
 `lv2:AtomPort` - contains an Sequence of Atoms for control, UI, and sample accurate event communication, such as MIDI.
@@ -327,6 +354,45 @@ Properties:
 Instances:
 * atomTransfer
 * eventTransfer
+
+Here is an example of an Atom that contains every currently defined Atom type, serialised to Turtle by sratom:
+
+```
+[]
+    rdf:value [
+        a eg:Object ;
+        eg:one "1"^^xsd:int ;
+        eg:two "2"^^xsd:long ;
+        eg:three "3.0"^^xsd:float ;
+        eg:four "4.0"^^xsd:double ;
+        eg:true true ;
+        eg:false false ;
+        eg:path </foo/bar> ;
+        eg:uri eg:value ;
+        eg:urid eg:value ;
+        eg:string "hello" ;
+        eg:langlit "bonjour"@fra ;
+        eg:typelit "value"^^eg:Type ;
+        eg:blank [
+            a eg:Object ;
+        ] ;
+        eg:tuple [
+            a atom:Tuple ;
+            rdf:value (
+                "foo"
+                true
+            ) ;
+        ] ;
+        eg:vector [
+            a atom:Vector ;
+            rdf:value (
+                "1"^^xsd:int
+                "2"^^xsd:int
+                "3"^^xsd:int
+                "4"^^xsd:int
+            ) ;
+        ] ;
+```
 
 Tools and guides:
 * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
@@ -387,6 +453,24 @@ Properties:
 * statusMask
 * velocity
 
+Here is an example of MIDI atoms, serialised to Turtle by sratom:
+
+```
+        eg:seq [
+            a atom:Sequence ;
+            rdf:value (
+                [
+                    atom:frameTime 1 ;
+                    rdf:value "901A01"^^midi:MidiEvent ;
+                ] [
+                    atom:frameTime 3 ;
+                    rdf:value "902B02"^^midi:MidiEvent ;
+                ]
+            ) ;
+        ] ;
+    ] .
+```
+
 #### OSC
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
@@ -435,6 +519,25 @@ Properties:
 	
 Instances:
 * wildcard
+
+For example, if a plugin defines a eg:volume parameter, it can be controlled by the host by sending a Set message to the plugin instance:
+
+```
+[
+    a patch:Set ;
+    patch:property eg:volume ;
+    patch:value 11.0 ;
+]
+
+Similarly, the host could get the current value for this parameter by sending a Get message:
+
+[
+    a patch:Get ;
+    patch:property eg:volume ;
+]
+```
+
+The plugin would then respond with the same Set message as above. In this case, the plugin instance is implicitly the subject, but a specific subject can also be given for deeper control.
 
 ## Buffers
 * **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
