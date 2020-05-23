@@ -395,6 +395,9 @@ Here is an example of an Atom that contains every currently defined Atom type, s
   ].
 ```
 
+Examples of AtomSequences for plugin <-> UI communication:
+* EQ10Q equalizer
+
 Tools and guides:
 * [forge.h](http://lv2plug.in/doc/html/forge_8h.html)
 * [util.h](http://lv2plug.in/doc/html/util_8h.html)
