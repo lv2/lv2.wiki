@@ -790,9 +790,9 @@ Instances:
   * [Presets API](https://lv2plug.in/doc/html/group__presets.html)
   * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
 
-"This vocabulary describes a format for presets (i.e. named sets of control values and possibly other state) for LV2 plugins. The structure of a pset:Preset is deliberately identical to that of an lv2:Plugin, and can be thought of as a plugin template or overlay.
+This vocabulary describes a format for presets (i.e. named sets of control values and possibly other state) for LV2 plugins. The structure of a pset:Preset is deliberately identical to that of an lv2:Plugin, and can be thought of as a plugin template or overlay so existing predicates can be used to describe any data associated with the preset.
 
-"Presets may be defined in any bundle, including the plugin's bundle, separate third party preset bundles, or user preset bundles saved by hosts. Since preset data tends to be large, it is recommended that plugins describe presets in a separate file(s) to avoid slowing down hosts. The manifest.ttl of a bundle containing presets should list the presets like so:
+Presets may be defined in any bundle, including the plugin's bundle, separate third party preset bundles, or user preset bundles saved by hosts. Since preset data tends to be large, it is recommended that plugins describe presets in a separate file(s) to avoid slowing down hosts. The manifest.ttl of a bundle containing presets should list the presets like so:
 
 ```
 eg:mypreset
@@ -809,6 +809,10 @@ Properties:
 * bank
 * preset
 * value
+
+Hosts SHOULD save user presets to a bundle in the user-local LV2 directory (for example `~/.lv2`) with a name like <Plugin_Name>_<Preset_Name>.preset.lv2 (for example LV2_Amp_At_Eleven.preset.lv2), where names are transformed to be valid LV2 symbols for maximum compatibility.
+
+It depends on the host how the presets are sorted. Some sort by [uri](https://github.com/falkTX/Carla/blob/develop/source/utils/CarlaLv2Utils.hpp#L2612). It is suggested to use a prefix since starting identifiers with numbers in general is a bad idea, such as "stock" or something, remembering that all the bundled presets aren't necessarily all of the presets as the user can save some, or there can be third-party/host installed ones, etc.
 
 ## Units
 * **[Units](http://lv2plug.in/ns/extensions/units)** - vocabulary of units for use in processing.
