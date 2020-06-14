@@ -1167,6 +1167,7 @@ Files:
 * [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
 
 ## Development
+* https://github.com/DISTRHO/PawPaw - a Cross-Platform build scripts setup for static libraries and audio plugins
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
 * [lv2-ttl-generator](https://github.com/lv2-porting-project/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
   * [Automatically generate lv2 ttl data · zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
