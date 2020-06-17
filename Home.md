@@ -1289,6 +1289,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com)
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
   * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
+  * [MOD-DOCKER](https://github.com/ajboni/mod-docker) - a MOD DUO emulator using Docker.
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [Pedal Pi](https://github.com/PedalPi) - DIY programmable guitar pedal using a Raspberry Pi Zero.
   * [PluginsManager documentation](https://pedalpi-pluginsmanager.readthedocs.io)
