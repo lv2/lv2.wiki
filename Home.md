@@ -1150,6 +1150,7 @@ Files:
 * https://github.com/pierreguillot/Camomile - a plugin with Pure Data embedded that offers to load and to control patches inside a digital audio workstation.
 * https://github.com/hotguac/Sprola - a DSL with the purpose of simplifying the creation of an audio plugin in the LV2 format. Other plugin targets and GUI creation is out of the project's scope.
 * https://github.com/bgribble/mfp - Music For Programmers, a graphical patching language, patches can be saved as LV2 plugins
+* https://github.com/bipscript/bipscript - a scripting language for creating music with [LV2](http://www.bipscript.org/en/api/Lv2/index.html) features
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) and [DISTRHO/JUCE](https://github.com/DISTRHO/juce) - forks only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123)
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
