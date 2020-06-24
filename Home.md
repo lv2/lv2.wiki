@@ -937,6 +937,8 @@ Related to plugins:
   * [lvtk/go-pugl](https://github.com/lvtk/go-pugl) - Go bindings for Pugl
   * [osch/lua-lpugl](https://github.com/osch/lua-lpugl) - a minimal Lua-API for building GUIs
   * [johannes-mueller/pugl-sys](https://github.com/johannes-mueller/pugl-sys) - a rust wrapper for Pugl
+  * [johannes-mueller/pugl-ui](https://github.com/johannes-mueller/pugl-ui) - Rust stub crate for GUI-toolkits using pugl
+  * [johannes-mueller/jilar](https://github.com/johannes-mueller/jilar) - Johannes' pugl-ui widget set for LV2 plugins
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
   * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
