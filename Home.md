@@ -1188,6 +1188,7 @@ Files:
 * [https://github.com/jpcima/lv2-plugin-checker lv2-plugin-checker] - outputs basic plugin information.
 * [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about) - check whether a given LV2 plugin is up to the specification.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
+* [falkTX/lv2-state-test](https://github.com/falkTX/lv2-state-test) - A simple and dumb lv2 plugin to test host state support.
 
 ### Benchmarking
 * [lv2bench](https://drobilla.net/2012/08/22/benchmarking-lv2-plugins.html)
