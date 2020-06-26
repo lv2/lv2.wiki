@@ -949,6 +949,7 @@ Related to plugins:
   * https://gitlab.com/OpenMusicKontrollers/d2tk.lv2 - Example LV2 plugin bundle for d2tk based GUIs
 * https://github.com/x42/robtk - Robin's LV2 UI ToolKit. x42. Robin doesn't recommend using.
   * https://github.com/domohawk/rtkgain - example LV2 plugin for robtk
+  * [LV2 JACK wrapper](https://github.com/x42/robtk/blob/master/jackwrap.c#L638-L671)
 * https://github.com/alex-tee/ztoolkit - (Ztk) is a GUI toolkit for LV2 plugins heavily inspired by GTK, used by Zrythm
 * [MRuby-Zest](https://github.com/mruby-zest) - used by ZynAddSubFX
   * [LAC 2018: MRuby-Zest: a Scriptable Audio GUI Framework](https://media.ccc.de/v/lac2018-38-mruby_zest_a_scriptable_audio_gui_framework) - video of talk by Mark McCurry.
