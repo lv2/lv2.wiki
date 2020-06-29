@@ -1099,7 +1099,7 @@ Files:
 ## C
 * [lv2kit](https://github.com/lv2/lv2kit) - Meta-repository for building all LV2 libraries at once
 * [Sord](https://drobilla.net/software/sord) - lightweight C library for storing RDF data in memory.
-  * [Sord API](http://drobilla.net/docs/sord/)
+  * [Sord API](http://drobilla.net/docs/sord)
 * [Serd](https://drobilla.net/software/serd) - lightweight C library for RDF syntax which supports reading and writing Turtle, TRiG, NTriples, and NQuads.
 * [props.lv2](https://gitlab.com/OpenMusicKontrollers/props.lv2) - utility header for property based LV2 plugins.
 
@@ -1111,6 +1111,7 @@ Files:
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
+  * https://github.com/YruamaLairba/yru-rust-lv2-plugins
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
 * https://github.com/poidl/lv2 - Minimal LV2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
