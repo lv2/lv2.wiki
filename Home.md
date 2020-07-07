@@ -1647,9 +1647,14 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [DebianMultimedia/Policy/LV2 - Debian Wiki](https://wiki.debian.org/DebianMultimedia/Policy/LV2) - describes the packaging of LV2 core specification within the Debian GNU/Linux distribution and the policy requirements for packaged LV2 hosts, plugins and extensions.
 
 # Related information
+## History
+From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on probably the first (now defunct) LV2 host [zynjacku](http://web.archive.org/web/20091220220352/http://home.gna.org/zynjacku/) and the (also defunct) zynadd.lv2 plugin. ll-plugins were one of the very first plugins, with its custom MIDI spec. Ardour, Carla and Ingen are the oldest hosts that are still actively developed today. The LV2core documentation was first published 2008-02-10, LV2 "version 8", aka 1.0.0. The pre-Git SVN history was not migrated.
+
 * LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 * [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
+
+## Other
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
 * [Linux support \[help wanted\] · Issue #105 · iPlug2/iPlug2](https://github.com/iPlug2/iPlug2/issues/105) - regarding framework support for LV2 vs VST3 vs VST2
 * [fontaudio](https://github.com/fefanto/fontaudio) - font icon toolkit with LV2 glyph
