@@ -1561,6 +1561,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/JWBverheesen/cabinet-simulator - a cabinet simulator
 * https://github.com/VeJa-Plugins/Cabinet-Simulator
 * https://github.com/VeJa-Plugins/Bass-Cabinets
+* https://github.com/VeJa-Plugins/Marshall-1960 - with selectable microphones, distance towards the speaker and axis angle
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
