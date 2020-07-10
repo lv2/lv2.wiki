@@ -923,12 +923,33 @@ Instances
 * touch
 
 Further information:
-* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - regarding the major problem when a plugin uses Qt or GTK, Robin Gareus, Mar 16
 * [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
 * [Ardour: LV2 options for UI theme](https://github.com/Ardour/ardour/commit/80e30ea0d19815)
 * [\[LV2\] RFC: ui:requestParameter feature](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2020-February/001958.html) - David Robillard, Feb 16
+
+### Avoid GUI frameworks
+"I wouldn't say general GUI frameworks are inherently not suitable for plugins, but virtually all of them (in particular Gtk and Qt) aren't because of the above problems. (Some of which, in some cases, are sort of surmountable, maybe, but that's sort of beside the point)" --drobilla, #lv2, July 20
+
+"1) meshing with the event loop of the host, 2) global state, 3) dynamic linker conflicts. "general purpose" UI toolkits own the whole application event loop by default and it's extra legwork to make them work with the host having its own already. When you add to the fact that there's no "de facto" cross-toolkit event loop on linux the way there is on windows or macos, you end up with something like suil which has to handle the messy details of specific combinations of plugin/host toolkit interop" --wrl, #lv2, July 20
+
+* [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - regarding the major problem when a plugin uses Qt or GTK, Robin Gareus, Mar 16
+
+"**Please avoid big toolkit and be careful with C++**
+
+"gtk2 + gtk3 cannot exist in the same memory-space, likewise Qt4 + Qt5.
+This means a gtk2 host cannot load plugins with a gtk3 GUI, nor can
+you load a Qt4 plugin at the same time as plugin using a Qt5 GUI.
+
+"While gtk and Qt allows for nicely portable applications, that is
+definitely not true for plugin GUIs. fltk is not trivial either.
+There are all sorts of edge-cases: e.g. relocating the library
+(dependent paths, modules), static initialization/unloading and ABI
+compatibility...
+
+"The latter also extends to dependencies direct or indirect. A recent
+example is sigc++ gcc4/gcc5 ABI incompatibility (gtkmm uses sigc++)."
 
 ### Libraries
 Related to plugins:
