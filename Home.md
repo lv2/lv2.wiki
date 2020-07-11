@@ -1567,6 +1567,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
 * https://github.com/nickolas360/waveshaper - powerful LV2 waveshaper plugin.
+* https://github.com/johannes-mueller/envolvigo - transient designer plugin in LV2 format, made with rust-lv2.
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
 * https://github.com/jeremysalwen/Stutter-LV2
