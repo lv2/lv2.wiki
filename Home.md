@@ -69,9 +69,19 @@ See also the [frameworks](#frameworks) section.
 * [Data Structures](http://lv2plug.in/doc/html/annotated.html) - list of data structures with brief descriptions.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
+## Core
+* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
+  * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
+  * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
+  * [lv2core.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2core.meta.ttl)
+
 LV2 is an interface for writing audio processors, or "plugins", in C/C++ which can be dynamically loaded into many applications, or "hosts". This "core" specification is simple and minimal, but is designed so that "extensions" can be defined to add more advanced features, making it possible to implement nearly any feature imaginable.
 
-## Bundles
+The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins.
+
+An LV2 plugin library is suitable for dynamic loading (e.g. via dlopen()) and provides one or more plugin descriptors via lv2_descriptor() or lv2_lib_descriptor(). These can be instantiated to create plugin "instances", which can be run directly on data or connected together to perform advanced signal processing tasks.
+
+### Bundles
 * [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
 * [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
 
@@ -114,44 +124,9 @@ The rest of the file describes the plugin's input and output ports. The plugin o
 
 If the manifest.ttl file contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
 
-A plugin URI is a unique reference to the "form" of ports and abilities that plugin provides. All plugin versions with the same URI are compatible by definition. Replacing a resource with a newer version of that resource MUST NOT break anything. If a change violates this rule, then the URI of the resource (which serves as the major version) MUST be changed.
-
-### Translation
-Turtle has a syntax for translating values, an example of which can be seen in the 
-[noise-repellent ttl](https://github.com/lucianodato/noise-repellent/blob/master/lv2ttl/nrepel.ttl);
-
-```
-  doap:name "Noise repellent",
-    "Repelente de ruido"@es ,
-    "Répulseur de bruit"@fr ;
-```
-
-### Binaries
-```
-  lv2:binary <silence.so>;
-```
-
-The lv2:binary value of an lv2:Plugin MUST be noted in the bundle's manifest.ttl file and MUST be a URI that resolves to a shared library object containing the lv2_descriptor() or lv2_lib_descriptor() function.
-
-This property may be used similarly by extensions to relate other resources to their implementations.
-
-If multiple binary files are declared, suggested host behaviour is to try and execute each in turn, though this is not official.
-
-## Core
-* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
-  * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html)
-  * [lv2core.lv2](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl)
-
-The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins.
-
-An LV2 plugin library is suitable for dynamic loading (e.g. via dlopen()) and provides one or more plugin descriptors via lv2_descriptor() or lv2_lib_descriptor(). These can be instantiated to create plugin "instances", which can be run directly on data or connected together to perform advanced signal processing tasks.
-
 Classes:
-* Designation
-  * Channel
-  * Parameter
-* ExtensionData
-* Feature
+* Specification
+* Markdown
 * PluginBase
   * Plugin
     * DelayPlugin
@@ -194,57 +169,87 @@ Classes:
     * ConverterPlugin
     * FunctionPlugin
     * MixerPlugin
-* Point
-  * ScalePoint
 * PortBase
   * Port
-    * AudioPort
-    * CVPort
-    * ControlPort
     * InputPort
     * OutputPort
+    * ControlPort
+    * AudioPort
+    * CVPort
   * PortProperty
-* Specification
 * Symbol
+* Designation
+  * Channel
+  * Parameter
+* Point
+  * ScalePoint
+* Feature
+* ExtensionData
 
 Properties:
-* appliesTo
-* binary
-* default
-* designation
 * documentation
-* enabled
-* extensionData
-* freeWheeling
-* index
-* latency
-* maximum
-* microVersion
-* minimum
-* minorVersion
-* name
-* optionalFeature
 * port
-* portProperty
 * project
 * prototype
-* requiredFeature
-* scalePoint
-* shortName
+* minorVersion
+* microVersion
+* binary
+* appliesTo
+* index
 * symbol
+* name
+* shortName
+* designation
+* latency
+* freeWheeling
+* enabled
+* scalePoint
+* default
+* minimum
+* maximum
+* optionalFeature
+* requiredFeature
+* extensionData
+* portProperty
 
 Instances:
-* connectionOptional
-* control
-* enumeration
-* hardRTCapable
-* inPlaceBroken
-* integer
 * isLive
-* isSideChain
+* inPlaceBroken
+* hardRTCapable
+* connectionOptional
 * reportsLatency
-* sampleRate
 * toggled
+* sampleRate
+* integer
+* enumeration
+* isSideChain
+* control
+
+### Translation
+Turtle has a syntax for translating values, an example of which can be seen in the 
+[noise-repellent ttl](https://github.com/lucianodato/noise-repellent/blob/master/lv2ttl/nrepel.ttl);
+
+```
+  doap:name "Noise repellent",
+    "Repelente de ruido"@es ,
+    "Répulseur de bruit"@fr ;
+```
+
+### URI and versioning
+A plugin URI is a unique reference to the "form" of ports and abilities that plugin provides. All plugin versions with the same URI are compatible by definition. Replacing a resource with a newer version of that resource MUST NOT break anything. If a change violates this rule, then the URI of the resource (which serves as the major version) MUST be changed.
+
+
+### Binaries
+```
+  lv2:binary <silence.so>;
+```
+
+The lv2:binary value of an lv2:Plugin MUST be noted in the bundle's manifest.ttl file and MUST be a URI that resolves to a shared library object containing the lv2_descriptor() or lv2_lib_descriptor() function.
+
+This property may be used similarly by extensions to relate other resources to their implementations.
+
+If multiple binary files are declared, suggested host behaviour is to try and execute each in turn, though this is not official.
+
 
 ## Ports
 Plugins communicate via "ports", which can transmit any type of data. Data is processed by first "connecting" each port to a buffer, then repeatedly calling a plugin's run() method to process blocks of data.
