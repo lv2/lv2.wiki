@@ -1504,7 +1504,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/morbidrsa/humanizer.lv2 - adds a random value between -20 and 20 to velocity with with probability of 50%.
 * [ZChordz](https://gitlab.com/alextee/zchordz) - maps the chords of a whole Minor or Major scale onto the white keys of a piano keyboard, comes with Zrythm.
 * [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
-* https://github.com/BramGiesen/arpeggiator_LV2 - a LV2 arpeggiator
+* https://github.com/BramGiesen/arpeggiator_LV2 - a, LV2 arpeggiator
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
 * https://github.com/nickolas360/midislide - allows you to use slide notes with plugins that accept MIDI input.
 * https://github.com/Volcomix/guitarswitch - enable Guitar articulations on Midi notes.
