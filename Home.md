@@ -99,7 +99,7 @@ RDF is a very simple yet powerful way to codify information about data and its r
 W3C Recommendation, 25 February 2014
 * [schemas.lv2](https://gitlab.com/lv2/lv2/tree/master/schemas.lv2) - third-party vocabularies used in the LV2 specifications.
 
-In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOAP) ontology are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
+In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOAP) ontology prefix/namespaces are declared. Next, every plugin must have its own URI. Then the 4 following lines declare that this resource is of the type lv2:Plugin, has a shared library with the filename silence.so, is known under the name Silence and is licensed under the GNU GPL. These 4 properties are mandatory for an LV2 plugin - if a plugin does not have all of them a host might not load it.
 
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
