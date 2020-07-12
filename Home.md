@@ -1167,6 +1167,10 @@ Files:
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
     * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
+* JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
+  * [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
+  * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, using the previous "single file" version 
+    * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
   * https://github.com/AuburnSounds/Dplug/wiki/Dplug-LV2-Guide
@@ -1182,8 +1186,6 @@ Files:
 * https://github.com/bgribble/mfp - Music For Programmers, a graphical patching language, patches can be saved as LV2 plugins
 * https://github.com/bipscript/bipscript - a scripting language for creating music with [LV2](http://www.bipscript.org/en/api/Lv2/index.html) features
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
-* [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) and [DISTRHO/JUCE](https://github.com/DISTRHO/juce) - forks only, [no official support](https://github.com/WeAreROLI/JUCE/issues/123)
-  * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [iPlug2](https://github.com/iPlug2/iPlug2/issues/105) (ALPHA)
 
 # Utilities
@@ -1207,10 +1209,6 @@ Files:
 * https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 * https://github.com/steveb/firce - Genenerates LV2 Impulse Response plugins from audio files
-
-## JUCE
-* [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
-* [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, uses the previous "single file" version 
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
