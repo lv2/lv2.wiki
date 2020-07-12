@@ -1208,6 +1208,10 @@ Files:
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 * https://github.com/steveb/firce - Genenerates LV2 Impulse Response plugins from audio files
 
+## JUCE
+* [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
+* [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, uses the previous "single file" version 
+
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
   * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
@@ -1231,7 +1235,7 @@ Files:
 * [jpcima/midifuzz](https://github.com/jpcima/midifuzz) - MIDI Fuzzer to test plugin robustness
 
 # LV2 hosts
-## Libaries
+## Libraries
 ### C
 * [Lilv](http://drobilla.net/software/lilv) - host library.
   * [Lilv API Reference](https://drobilla.net/docs/lilv/) - a simple yet powerful C API for using LV2 plugins.
@@ -1255,7 +1259,7 @@ Files:
 ### Pure
 * https://github.com/agraef/pure-lang/tree/master/pure-lilv - provides a Pure module for Lilv.
 
-## Standalone
+## Standalone hosts
 * [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
   * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select LV2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
@@ -1265,7 +1269,7 @@ Files:
 * https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
   * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
 
-## Audio processing
+## Audio processing tool
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
 * [LV2proc](http://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
