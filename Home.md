@@ -1214,8 +1214,8 @@ Files:
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
   * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
   * [lv2_validate](https://gitlab.com/lv2/lv2/blob/master/util/lv2_validate.in) - Validate the given ttl files against the installed LV2 spec using sord_validate.
-* [https://github.com/jpcima/lv2-plugin-checker lv2-plugin-checker] - outputs basic plugin information.
-* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about) - check whether a given LV2 plugin is up to the specification.
+* [lv2lint](https://git.open-music-kontrollers.ch/lv2/lv2lint/about) - check whether a given LV2 plugin is up to the specification. `for uri in $(lv2ls | grep example.org/lv2/plugin); do lv2lint $uri; done`
+* [lv2-plugin-checker](https://github.com/jpcima/lv2-plugin-checker) - outputs basic plugin information.
 * [Torture tester](http://carlh.net/plugins/torture.php) - a program to help with testing of LADSPA and LV2 plugins.
 * [falkTX/lv2-state-test](https://github.com/falkTX/lv2-state-test) - A simple and dumb lv2 plugin to test host state support.
 
