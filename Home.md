@@ -1021,6 +1021,7 @@ Support for displaying a miniaturized generic view directly in the host's GUI. R
 
 ### KXStudio UI
 * [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
+  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-external-ui.lv2
 
 In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it. 
 
@@ -1111,11 +1112,15 @@ Files:
 * mod.doap.ttl
 * mod.ttl
 
-### KXStudio 
+### KXStudio
+See also **KXStudio UI**
+
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
-  * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
-  * [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
-  * See also **KXStudio UI**
+  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-meta
+* [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
+  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-programs.lv2
+* [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
+  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-rtmempool.lv2
 
 ### OMK
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
