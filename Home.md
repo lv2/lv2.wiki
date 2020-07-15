@@ -29,7 +29,7 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 See also the [frameworks](#frameworks) section.
 
 ## Example code
-* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective." ([lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.)
+* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective." ([rust-lv2](https://rustaudio.github.io/rust-lv2/) - A "translation" of the LV2 Book into Rust.)
   * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
   * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
     * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
