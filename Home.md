@@ -29,19 +29,18 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 See also the [frameworks](#frameworks) section.
 
 ## Example code
-* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective."
-* [lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.
+* [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective." ([lv2rs-book](https://janonard.github.io/lv2rs-book) - A "translation" of the LV2 Book into Rust.)
   * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
   * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
     * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
     * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
     * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
-  * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2)
+  * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2) - MIDI input and control of audio, with options and readable labels.
   * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
-  * [eg-metro.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-metro.lv2)
-  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2)
-  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2)
-  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2)
+  * [eg-metro.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
+  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2) - basic mechanism for parameters and control port state.
+  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2) - loads a .wav file and plays it on a MIDI node input event.
+  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2) - waveform of an incoming audio signal using Cairo GUI.
 * https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
   * https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
   * https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
@@ -56,9 +55,11 @@ See also the [frameworks](#frameworks) section.
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
+* https://github.com/YruamaLairba/yru-simple-LV2-C - simple-echo, simple-tremolo, simple-flanger in C.
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 * https://gitlab.com/ColinKinloch/simple.lv2 - Simple set of LV2 plugins.
 * https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
+* https://github.com/YruamaLairba/yru-rust-lv2-plugins
 * https://github.com/YruamaLairba/rust-lv2-more-examples
 
 # Specifications
@@ -1142,7 +1143,6 @@ See also **KXStudio UI**
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
-  * https://github.com/YruamaLairba/yru-rust-lv2-plugins
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
 * https://github.com/poidl/lv2 - Minimal LV2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
