@@ -1148,6 +1148,7 @@ See also **KXStudio UI**
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
   * [Prokopyl comments on lv2rs: Creating LV2 plugins in Rust](https://old.reddit.com/r/rust/comments/bawmbs/lv2rs_creating_lv2_plugins_in_rust/ekf32o7/)
   * [LV2 crate implementation and design - Ecosystem / lv2 - Rust Audio](https://rust-audio.discourse.group/t/lv2-crate-implementation-and-design/71)
+  * https://crates.io/crates/lv2rs
 * https://github.com/poidl/lv2_raw - Exposes the raw LV2 interface to Rust
 * https://github.com/allen-marshall/lv2-se-bundle - Rust library for reading/writing LV2 bundle RDF data.
 
