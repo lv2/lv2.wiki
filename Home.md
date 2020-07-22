@@ -16,12 +16,12 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
-* IRC: #lv2, #lad, #lau, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
+* IRC: #lv2, #lad, #lau, #jack, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
 * Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48&sid=b033b367752df12f885da49f7372b635)
 
 # Development
 * [Developing](http://lv2plug.in/pages/developing.html)
-* [harryhaaren: Writing Lv2 plugins : An Lv2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
+* [harryhaaren: Writing LV2 plugins : An LV2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
@@ -929,7 +929,7 @@ Instances
 * touch
 
 Further information:
-* [harryhaaren: Writing Lv2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
+* [harryhaaren: Writing LV2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
 * [LV2 (theoretically) supports multiple UIs per plugin instance.](https://github.com/OpenMusicKontrollers/moony.lv2/issues/3#issuecomment-338474457) - Synthpod
 * [Feature request: support for multiple UIs](https://github.com/drobilla/jalv/issues/7) - Jalv
 * [Ardour: LV2 options for UI theme](https://github.com/Ardour/ardour/commit/80e30ea0d19815)
@@ -1690,8 +1690,10 @@ From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
 * [drobilla.net : New LV2 host implementation stack](https://drobilla.net/2011/05/25/new-lv2-host-implementation-stack.html)
 
+
 ## Other
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
+* [https://media.ccc.de/v/lac2018-102-mod_building_a_sustainable_linux_audio_based_business#t=25 LAC 2018: MOD: building a sustainable Linux Audio based business]
 * [Linux support \[help wanted\] · Issue #105 · iPlug2/iPlug2](https://github.com/iPlug2/iPlug2/issues/105) - regarding framework support for LV2 vs VST3 vs VST2
 * [fontaudio](https://github.com/fefanto/fontaudio) - font icon toolkit with LV2 glyph
 
