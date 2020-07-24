@@ -1273,7 +1273,7 @@ See also **KXStudio UI**
 * https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
   * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
 
-## Audio processing tool
+## Audio processing tools
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
 * [LV2proc](http://naspro.sourceforge.net/applications.html) - a simple command line effect processor using LV2 plugins.
 * [lv2file](https://github.com/jeremysalwen/lv2file) - a simple program which you can use to apply effects to your audio files.
@@ -1329,11 +1329,11 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * [Mod Duo X: A Portable Open-Source Powerhouse](https://www.youtube.com/watch?v=CFWWy3d5tww) - video by Benn Jordan (The Flashbulb)
   * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com)
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
-  * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
   * [MOD-DOCKER](https://github.com/ajboni/mod-docker) - a MOD DUO emulator using Docker.
+  * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
   * [LAC 2018: MOD: building a sustainable Linux Audio based business](https://media.ccc.de/v/lac2018-102-mod_building_a_sustainable_linux_audio_based_business#t=25)
 * [Poly Effects](https://www.polyeffects.com/) - Poly Digit / Poly Beebo
-  * [Poly Digit and Bebo Pedals: Modular Multi-touch Mania](https://www.youtube.com/watch?v=Tyj9WVbXj8g) - video by Benn Jordan (The Flashbulb)
+  * [Poly Digit and Beebo Pedals: Modular Multi-touch Mania](https://www.youtube.com/watch?v=Tyj9WVbXj8g) - video by Benn Jordan (The Flashbulb)
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [Pedal Pi](https://github.com/PedalPi) - DIY programmable guitar pedal using a Raspberry Pi Zero.
   * [PluginsManager documentation](https://pedalpi-pluginsmanager.readthedocs.io)
