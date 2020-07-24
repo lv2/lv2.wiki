@@ -1326,10 +1326,14 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 
 ## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
+  * [Mod Duo X: A Portable Open-Source Powerhouse](https://www.youtube.com/watch?v=CFWWy3d5tww) - video by Benn Jordan (The Flashbulb)
   * [Pedalboards - MOD Devices](https://pedalboards.moddevices.com)
   * [LAC 2016: Publishing your LV2 plugins to the MOD Cloud](https://media.ccc.de/v/minilac16-publishingyourlv2)
   * [MODEP](https://blokas.io/modep/) - a MOD DUO emulator for Raspberry Pi.
   * [MOD-DOCKER](https://github.com/ajboni/mod-docker) - a MOD DUO emulator using Docker.
+  * [LAC 2018: MOD: building a sustainable Linux Audio based business](https://media.ccc.de/v/lac2018-102-mod_building_a_sustainable_linux_audio_based_business#t=25)
+* [Poly Effects](https://www.polyeffects.com/) - Poly Digit / Poly Beebo
+  * [Poly Digit and Bebo Pedals: Modular Multi-touch Mania](https://www.youtube.com/watch?v=Tyj9WVbXj8g) - video by Benn Jordan (The Flashbulb)
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [Pedal Pi](https://github.com/PedalPi) - DIY programmable guitar pedal using a Raspberry Pi Zero.
   * [PluginsManager documentation](https://pedalpi-pluginsmanager.readthedocs.io)
@@ -1693,7 +1697,6 @@ From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on
 
 ## Other
 * [Sonoj 2019: Past, Present and Future of the JACK Audio Connection Kit](https://www.youtube.com/watch?v=Zpvkn8DOScI) - talk by Filipe Coelho (falkTX)
-* [https://media.ccc.de/v/lac2018-102-mod_building_a_sustainable_linux_audio_based_business#t=25 LAC 2018: MOD: building a sustainable Linux Audio based business]
 * [Linux support \[help wanted\] · Issue #105 · iPlug2/iPlug2](https://github.com/iPlug2/iPlug2/issues/105) - regarding framework support for LV2 vs VST3 vs VST2
 * [fontaudio](https://github.com/fefanto/fontaudio) - font icon toolkit with LV2 glyph
 
