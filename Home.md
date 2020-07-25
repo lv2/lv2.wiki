@@ -17,7 +17,7 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad, #lau, #jack, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
-* Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48&sid=b033b367752df12f885da49f7372b635)
+* Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48)
 
 # Development
 * [Developing](http://lv2plug.in/pages/developing.html)
