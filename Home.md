@@ -1640,6 +1640,8 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [linuxmao-org/fogpad](https://github.com/linuxmao-org/fogpad) - reflections can be frozen, filtered, pitch shifted and ultimately disintegrated
 * [Anchakor/ir.lv2](https://github.com/Anchakor/ir.lv2)  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
+* [x42 Zeroconvo.lv2](http://x42-plugins.com/x42/x42-zconvolver) - two variants: zero configuration options (IRs are only available via presets), zero latency and user-loadable IRs with gain controls.
+* [polyeffects/polyconvo.lv2](https://github.com/polyeffects/polyconvo.lv2 - zeroconvolv2 to allow patch file setting and gain control
 
 ## Delay
 * [MrBollie/bolliedelay.lv2](https://github.com/MrBollie/bolliedelay.lv2)
