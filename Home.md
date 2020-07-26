@@ -1688,7 +1688,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 # Related information
 ## History
-From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on probably the first (now defunct) LV2 host [zynjacku](http://web.archive.org/web/20091220220352/http://home.gna.org/zynjacku/) and the (also defunct) zynadd.lv2 plugin. ll-plugins were one of the very first plugins, with its custom MIDI spec. Ardour, Carla and Ingen are the oldest hosts that are still actively developed today. The LV2core documentation was first published 2008-02-10, LV2 "version 8", aka 1.0.0. The pre-Git SVN history was not migrated.
+From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on probably the first (now defunct) LV2 host [zynjacku](http://web.archive.org/web/20091220220352/http://home.gna.org/zynjacku/) and the (also defunct) zynadd.lv2 plugin. [ll-plugins](http://ll-plugins.nongnu.org) were one of the very first plugins, with its [custom MIDI](http://ll-plugins.nongnu.org/lv2/ext/midimap/) spec. Ardour, Carla and Ingen are the oldest hosts that are still actively developed today. The LV2core documentation was first published 2008-02-10, LV2 "version 8", aka 1.0.0. The pre-Git SVN history was not migrated.
 
 * LWN.net: [LV2 Released](https://lwn.net/Articles/264823/) - Wed, 09 Jan 2008
 * [LV2 1.0 released, what’s next?](https://libregraphicsworld.org/blog/entry/lv2-1-0-released-what-is-next) - interview with drobilla in 2012.
@@ -1706,7 +1706,7 @@ From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on
 * No control ramp extension (yet)
 * The order that hosts handle multiple plugin UIs is undefined
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
-* Turtle, even though it's not XML, still puts some developers off. If [N3](https://en.wikipedia.org/wiki/Notation3) were rigerous and had low-level libraries available, it would be a better fit for LV2 in the context of LV2 presets, but it isn't and there aren't. If there were a JSON-LD library written in C, that may be a part of a still supposed "LV3" library ecosystem
+* Turtle, even though it's not XML in that it was made to be human readable, still puts some developers off. If [N3](https://en.wikipedia.org/wiki/Notation3) were rigerous and had low-level libraries available, it would be a better fit for LV2 in the context of LV2 presets, but it isn't and there aren't. If there were a JSON-LD library written in C, that may be a part of a still supposed "LV3" library ecosystem
 * Most plugins don't maintain a Turtle web presence for their uri., so data isn't "Linked" like the semantic web
 * Differing host UX affects how plugins develop. Some routing graphs show control ports, some don't
 * There exist differing conventions regarding CV normalisation (AMS vs MOD)
