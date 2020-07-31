@@ -30,18 +30,18 @@ See also the [frameworks](#frameworks) section.
 
 ## Example code
 * [Programming LV2 Plugins](http://lv2plug.in/book) ([alternative layout](http://drobilla.net/files/guide.html)) - "This is a series of well-documented example plugins that demonstrate the various features of LV2. Starting with the most basic plugin possible, each adds new functionality and explains the features used from a high level perspective." ([rust-lv2](https://rustaudio.github.io/rust-lv2/) - A "translation" of the LV2 Book into Rust.)
-  * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - official LV2 examples.
-  * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2)
-    * https://github.com/badosu/BadAmp - implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
+  * [lv2-examples](https://gitlab.com/lv2/lv2/-/tree/master/plugins) - Official LV2 examples.
+  * [eg-amp.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-amp.lv2) - Simple example of a basic LV2 plugin with no additional features.
+    * https://github.com/badosu/BadAmp - Implementation of the LV2 amp plugin at LV2 Book. Many different GUIs are implemented, the idea is to compare the different GUI implementations for each toolkit.
     * [mod-eg-amp-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-amp-dpf) - UI for eg-amp using DPF.
     * https://github.com/lvtk/eg-amp-goui.lv2 - UI for eg-amp written in Go.
   * [eg-midigate.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-midigate.lv2) - MIDI input and control of audio, with options and readable labels.
-  * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - simple MIDI event reading and writing.
-  * [eg-metro.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-metro.lv2) - demonstrates tempo synchronisation by clicking on every beat.
-  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2) - basic mechanism for parameters and control port state.
-  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2) - loads a .wav file and plays it on a MIDI node input event.
-  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2) - waveform of an incoming audio signal using Cairo GUI.
-* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
+  * [eg-fifths.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-fifths.lv2) - Simple MIDI event reading and writing.
+  * [eg-metro.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-metro.lv2) - Demonstrates tempo synchronisation by clicking on every beat.
+  * [eg-params.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-params.lv2) - Basic mechanism for parameters and control port state.
+  * [eg-sampler.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-sampler.lv2) - Loads a .wav file and plays it on a MIDI node input event.
+  * [eg-scope.lv2](https://gitlab.com/lv2/lv2/tree/master/plugins/eg-scope.lv2) - Waveform of an incoming audio signal using Cairo GUI.
+* https://github.com/osamc-lv2-workshop/lv2-workshop - Documentation and C++ code for a workshop on creating LV2 plug-ins by [OSAMC](https://osamc.de/).
   * https://github.com/osamc-lv2-workshop/simplegain - A simple audio volume gain plugin
   * https://github.com/osamc-lv2-workshop/simpledelay - A simple audio delay with feedback.
   * https://github.com/osamc-lv2-workshop/simplesaw - An example plugin producing a sawtooth wave.
@@ -51,17 +51,17 @@ See also the [frameworks](#frameworks) section.
 * https://github.com/SpotlightKid/faustfilters - Virtual-analog filters from the FAUST standard library packaged as multi-format plugins via DPF.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
-* [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://gitlab.com/stazed/lv2-example - An example C++ LV2 for testing.
+* [property-example](https://github.com/x42/property_example.lv2) - How to use LV2 parameter properties as control values.
+* https://github.com/YruamaLairba/yru-simple-LV2-C - Simple-echo, simple-tremolo, simple-flanger in C.
+* https://gitlab.com/ColinKinloch/simple.lv2 - Simple set of LV2 plugins in C.
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
-* https://github.com/YruamaLairba/yru-simple-LV2-C - simple-echo, simple-tremolo, simple-flanger in C.
+* https://gitlab.com/stazed/lv2-example - An example C++ LV2 for testing.
+* https://github.com/YruamaLairba/rust-lv2-more-examples - Examples showing how to use the rust-lv2 framework.
+* https://github.com/YruamaLairba/yru-rust-lv2-plugins - Personal plugin realisation using the rust-lv2 framework.
+* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language.
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
-* https://gitlab.com/ColinKinloch/simple.lv2 - Simple set of LV2 plugins.
-* https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language
-* https://github.com/YruamaLairba/yru-rust-lv2-plugins
-* https://github.com/YruamaLairba/rust-lv2-more-examples
 
 # Specifications
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
