@@ -48,10 +48,11 @@ See also the [frameworks](#frameworks) section.
   * https://github.com/osamc-lv2-workshop/simplesynth - A simple sawtooth wave synthesizer.
   * https://github.com/osamc-lv2-workshop/faustsimplesynth - A simple sawtooth wave synthesizer implemented in Faust.
   * https://github.com/osamc-lv2-workshop/simplefmsynth - A simple 2-Op FM synthesizer plugin.
+* https://github.com/SpotlightKid/faustfilters - Virtual-analog filters from the FAUST standard library packaged as multi-format plugins via DPF.
 * [mod-lv2-examples](https://github.com/moddevices/mod-lv2-examples) - MOD examples.
 * [mod-eg-synth-dpf](https://github.com/moddevices/mod-plugin-builder/tree/master/plugins/package/eg-synth-dpf)
 * [property-example](https://github.com/x42/property_example.lv2) - how to use LV2 parameter properties as control values.
-* https://gitlab.com/stazed/lv2-example - An example LV2 for testing.
+* https://gitlab.com/stazed/lv2-example - An example C++ LV2 for testing.
 * https://gitlab.com/gabrbedd/lv2-amp-example-c
 * https://gitlab.com/gabrbedd/lv2-amp-example-cpp
 * https://gitlab.com/gabrbedd/lv2-sampler-example
