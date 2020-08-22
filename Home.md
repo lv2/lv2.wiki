@@ -1173,8 +1173,9 @@ See also **KXStudio UI**
   * https://github.com/DISTRHO/DPF-Plugins/tree/master/plugins
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports
   * https://github.com/DISTRHO/DISTRHO-Ports-Extra/tree/master/ports
-  * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template.
+  * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template for DPF.
     * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
+  * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
 * JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
   * [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
   * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, using the previous "single file" version 
