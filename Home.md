@@ -944,7 +944,7 @@ Further information:
 
 * [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - regarding the major problem when a plugin uses Qt or GTK, Robin Gareus, Mar 16
 
-"**Please avoid big toolkit and be careful with C++**
+"**Please avoid big toolkits and be careful with C++**
 
 "gtk2 + gtk3 cannot exist in the same memory-space, likewise Qt4 + Qt5.
 This means a gtk2 host cannot load plugins with a gtk3 GUI, nor can
