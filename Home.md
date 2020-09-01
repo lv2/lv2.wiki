@@ -1329,6 +1329,12 @@ See also **KXStudio UI**
 ## Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
 
+## Android
+* https://github.com/atsushieno/cerbero/tree/aap - "has some hidden gems, namely the following forks;"
+  * https://github.com/atsushieno/lilv/tree/android
+  * https://github.com/atsushieno/serd/tree/android
+  * https://github.com/atsushieno/sord/tree/android
+
 ## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
   * [Mod Duo X: A Portable Open-Source Powerhouse](https://www.youtube.com/watch?v=CFWWy3d5tww) - video by Benn Jordan (The Flashbulb)
