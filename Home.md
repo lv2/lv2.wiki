@@ -1303,6 +1303,7 @@ See also **KXStudio UI**
   * [Element turorials](https://www.youtube.com/playlist?list=PLc_ONeemluXuMohWTQ1YLYkTj2PVn8G_S) - video playlist.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
+* [Calvo](https://github.com/ajboni/calvo) - TUI rack host using Jalv+Node.js
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
 
 ## DAW / 'groovebox'
