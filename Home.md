@@ -25,7 +25,7 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
-* https://github.com/atsushieno/lv2-developers-guide -  (Japanese book) LV2オーディオプラグイン開発ガイド 
+* https://github.com/atsushieno/lv2-developers-guide - (Japanese book) [LV2オーディオプラグイン開発ガイド](https://techbookfest.org/product/4717055745982464?productVariantID=5138645702934528)
 
 See also the [frameworks](#frameworks) section.
 
