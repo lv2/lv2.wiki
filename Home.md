@@ -16,7 +16,7 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
-* IRC: #lv2, #lad, #lau, #jack, #linuxmusicians on Freenode ([webchat](https://webchat.freenode.net/))
+* IRC: #lv2, #lad, #lau, #jack, #linuxmusicians, #opensourcemusicians on Freenode ([webchat](https://webchat.freenode.net/))
 * Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48)
 
 # Development
@@ -1392,6 +1392,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 * [OpenMusicKontrollers/vm.lv2](https://gitlab.com/OpenMusicKontrollers/vm.lv2) - programmable virtual machine LV2 plugin.
 * [OpenMusicKontrollers/router.lv2](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
 * [x42/plumbing.lv2](https://github.com/x42/plumbing.lv2) - small set of plugins for routing audio and MIDI data.
+* [OpenMusicKontrollers/notes.lv2](https://github.com/OpenMusicKontrollers/notes.lv2) - store arbitrary notes/metadata/memos about your project.
 
 ## Clock & tempo
 * [x42/mclk.lv2](https://github.com/x42/mclk.lv2) - MIDI Clock and MIDI realtime-message generator. 
