@@ -589,7 +589,7 @@ See also **KXStudio UI**
   * [Lilv Python Reference](http://drobilla.net/docs/lilv/python/) - Python interface.
   * https://github.com/moddevices/lilvlib - build script for lilvlib and its python3-lilv dependency.
 
-### C+
+### C++
 * https://github.com/adsr/lv2h
 * https://github.com/harryhaaren/Lv2Host - simple class that will load a LV2 plugin.
 
