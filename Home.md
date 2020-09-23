@@ -428,14 +428,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 
 ### Instance / Data Access
 * [LV2 Instance Access](http://lv2plug.in/ns/ext/instance-access)
-  * [LV2: Instance Access](https://lv2plug.in/doc/html/group__instance-access.html)
-
-"This extension defines a feature which allows plugin UIs to get a direct handle to an LV2 plugin instance (LV2_Handle), if possible. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
-
 * [LV2 Data Access](http://lv2plug.in/ns/ext/data-access)
-  * [LV2: Data Access](https://lv2plug.in/doc/html/group__data-access.html)
-
-"This extension defines a feature, LV2_Extension_Data_Feature, which provides access to LV2_Descriptor::extension_data() for plugin UIs or other potentially remote users of a plugin. Note that the use of this extension by UIs violates the important principle of UI/plugin separation, and is potentially a source of many problems. Accordingly, use of this extension is highly discouraged, and plugins should not expect hosts to support it, since it is often impossible to do so."
 
 "the Data Access and Instance Access extensions are really just parts of the same thing and should live together" --drobilla
 
