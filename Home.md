@@ -1060,7 +1060,7 @@ From late 2006, nedko [worked](https://repo.or.cz/zyn.git/shortlog/HEAD?pg=2) on
 * No control ramp extension (yet)
 * The order that hosts handle multiple plugin UIs is undefined
 * User directory is $HOME/.lv2, not $HOME/.local/lib/lv2
-* Turtle, even though it's not XML in that it was made to be human readable, still puts some developers off. If [N3](https://en.wikipedia.org/wiki/Notation3) were rigerous and had low-level libraries available, it would be a better fit for LV2 in the context of LV2 presets, but it isn't and there aren't. If there were a JSON-LD library written in C, that may be a part of a still supposed "LV3" library ecosystem
+* Turtle, though very human-readable compared to XML, still puts some developers off.  JSON-LD may be a way to make things more familiar without any deep breakage of the LV2 ecosystem.
 * Most plugins don't maintain a Turtle web presence for their uri., so data isn't "Linked" like the semantic web
 * Differing host UX affects how plugins develop. Some routing graphs show control ports, some don't
 * There exist differing conventions regarding CV normalisation (AMS vs MOD)
