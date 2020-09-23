@@ -64,7 +64,7 @@ See also the [frameworks](#frameworks) section.
 * https://github.com/oswald2/lv2plugins - Some plugins in LV2 format for Linux, for learning the Rust language.
 * https://github.com/ul/simple-amplifier - A very simple example of LV2 plugin built in Zig.
 
-# Specifications
+# Specification Information
 * [LV2 Specifications](http://lv2plug.in/ns) / [Modules API Reference](http://lv2plug.in/doc/html/modules.html) - Reference Documentation for each module/extension.
   * [LV2](https://gitlab.com/lv2/lv2) - git repo, "contains specifications (C headers and Turtle files), documentation generation tools, and example plugins."
   * [File List](http://lv2plug.in/doc/html/files.html) - list and descriptions of header files.
@@ -73,20 +73,6 @@ See also the [frameworks](#frameworks) section.
 * [Data Fields](http://lv2plug.in/doc/html/functions.html) - list of struct and union fields with links to the struct/union documentation for each field.
 
 ## Core
-* **[LV2 Core](http://lv2plug.in/ns/lv2core)** - the main LV2 specification document.
-  * [LV2 Core API](https://lv2plug.in/doc/html/group__lv2core.html) / [lv2core.ttl](https://gitlab.com/lv2/lv2/blob/master/lv2/core/lv2core.ttl) / [lv2core.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2core.meta.ttl)
-
-LV2 is an interface for writing audio processors, or "plugins", in C/C++ which can be dynamically loaded into many applications, or "hosts". This "core" specification is simple and minimal, but is designed so that "extensions" can be defined to add more advanced features, making it possible to implement nearly any feature imaginable.
-
-The "core" API of LV2, [lv2.h](https://gitlab.com/lv2/lv2/-/blob/master/lv2/core/lv2.h), is a simple C header with the basic methods typical to audio plugins.
-
-An LV2 plugin library is suitable for dynamic loading (e.g. via dlopen()) and provides one or more plugin descriptors via lv2_descriptor() or lv2_lib_descriptor(). These can be instantiated to create plugin "instances", which can be run directly on data or connected together to perform advanced signal processing tasks.
-
-### Bundles
-* [LV2 Bundle](http://lv2plug.in/pages/bundle-definition.html) - a directory containing the file manifest.ttl at the top level, which is written in Turtle.
-* [Filesystem Hierarchy Standard](http://lv2plug.in/pages/filesystem-hierarchy-standard.html) - the standard locations where LV2 data should be installed.
-
-LV2 maintains a strong distinction between "code" and "data". Plugin code is in a shared library, while data is in a companion data file written in Turtle. Code, data, and any other resources (e.g. waveforms) are shipped together in a "bundle" directory. The code contains only the executable portions of the plugin which inherently must be written in code. All other data is provided in the data file(s). This makes plugin data flexible and extensible, and allows the host to do everything but run the plugin without loading or executing any code. Among other advantages, this makes hosts more robust (broken plugins can't crash a host during discovery) and allows generic tools and non-C programs to work with LV2 data. LV2 itself and extensions are distributed in a similar way.
 
 ### Turtle metadata
 RDF is a very simple yet powerful way to codify information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. A modern way of representing RDF is the Turtle syntax, and LV2 plugins use this to stores metadata files ending .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
@@ -124,107 +110,6 @@ In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOA
 The rest of the file describes the plugin's input and output ports. The plugin only above has one single port with the name Output, the symbol output, the index 0 and the types lv2:AudioPort and lv2:OutputPort. Every port must have all these properties, with the rest of the file describing the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
 
 If the manifest.ttl file contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
-
-Classes:
-* Specification
-* Markdown
-* PluginBase
-  * Plugin
-    * DelayPlugin
-      * ReverbPlugin
-    * DistortionPlugin
-      * WaveshaperPlugin
-    * DynamicsPlugin
-      * AmplifierPlugin
-      * CompressorPlugin
-      * EnvelopePlugin
-      * ExpanderPlugin
-      * GatePlugin
-      * LimiterPlugin
-    * FilterPlugin
-      * AllpassPlugin
-      * BandpassPlugin
-      * CombPlugin
-      * EQPlugin
-        * MultiEQPlugin
-        * ParaEQPlugin
-      * HighpassPlugin
-      * LowpassPlugin
-    * GeneratorPlugin
-      * ConstantPlugin
-      * InstrumentPlugin
-      * OscillatorPlugin
-    * MIDIPlugin
-      * ModulatorPlugin
-      * ChorusPlugin
-      * FlangerPlugin
-      * PhaserPlugin
-    * ReverbPlugin
-    * SimulatorPlugin
-      * ReverbPlugin
-    * SpatialPlugin
-    * SpectralPlugin
-      * PitchPlugin
-    * UtilityPlugin
-    * AnalyserPlugin
-    * ConverterPlugin
-    * FunctionPlugin
-    * MixerPlugin
-* PortBase
-  * Port
-    * InputPort
-    * OutputPort
-    * ControlPort
-    * AudioPort
-    * CVPort
-  * PortProperty
-* Symbol
-* Designation
-  * Channel
-  * Parameter
-* Point
-  * ScalePoint
-* Feature
-* ExtensionData
-
-Properties:
-* documentation
-* port
-* project
-* prototype
-* minorVersion
-* microVersion
-* binary
-* appliesTo
-* index
-* symbol
-* name
-* shortName
-* designation
-* latency
-* freeWheeling
-* enabled
-* scalePoint
-* default
-* minimum
-* maximum
-* optionalFeature
-* requiredFeature
-* extensionData
-* portProperty
-
-Instances:
-* isLive
-* inPlaceBroken
-* hardRTCapable
-* connectionOptional
-* reportsLatency
-* toggled
-* sampleRate
-* integer
-* enumeration
-* isSideChain
-* control
 
 ### Translation
 Turtle has a syntax for translating values, an example of which can be seen in the 
@@ -282,12 +167,6 @@ Audio ports contain arrays with one float element per sample, allowing a block o
 ```
 
 ### CV
-A `lv2:CVPort` port has the same buffer format as an lv2:AudioPort, except the buffer represents audio-rate control data rather than audio. This is to be used for modular synthesis and automation.
-
-Like an lv2:ControlPort, a CVPort SHOULD have properties describing its value (e.g. lv2:minimum, lv2:maximum, and lv2:default), and may be presented to the user as a control.
-
-It is generally safe to connect an audio output to a CV input, but not vice versa. Hosts SHOULD take care to prevent data from a CVPort port from being routed to speakers.
-
 AMS LV2 modules use between 0 and 1 and -1 and 1. MOD Devices LV2 modules use a range from up to 10 and down to -10.
 
 The [MOD Devices vocabulary](http://moddevices.com/ns/mod/#CVPort) notes it's requirements: "Ports with the type mod:CVPort MUST define their minimum and maximum values. and those need to be within the possible 3 cases: - Unipolar mode (minimum: -10, maximum: 0), Bipolar mode (minimum: -5, maximum: +5), + Unipolar mode (minimum: 0, maximum: +10).
@@ -309,57 +188,10 @@ A unit can also be noted for hosts to optionally display or calculate with.
 * [LinuxMusicians.com: On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - forum post regarding the CV port type etc.
 
 ### Atom
-`lv2:AtomPort` - contains an Sequence of Atoms for control, UI, and sample accurate event communication, such as MIDI.
-
-* **[Atom](http://lv2plug.in/ns/ext/atom)** - specification document for a generic value container and several data types.
-  * [Atom API](https://lv2plug.in/doc/html/group__atom.html) / [atom.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/atom/atom.ttl) / [atom.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/atom/atom.meta.ttl)
-  * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
-  * [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
-  * [drobilla.net : LV2 atom and state serialisation](https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html)
-  * [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
-
-An Atom is a simple generic data container for holding any type of Plain Old Data (POD). An Atom can contain simple primitive types like integers, floating point numbers, and strings; as well as structured data like lists and dictionary-like "Objects". Since Atoms are POD, they can be easily copied (e.g. using memcpy) anywhere and are suitable for use in real-time code.
-
-Every atom starts with an LV2_Atom header, followed by the contents. This allows code to process atoms without requiring special code for every type of data. For example, plugins that mutually understand a type can be used together in a host that does not understand that type, because the host is only required to copy atoms, not interpret their contents. Similarly, plugins (such as routers, delays, or data structures) can meaningfully process atoms of a type unknown to them.
-
-Atoms should be used anywhere values of various types must be stored or transmitted. The port type AtomPort can be used to transmit atoms via ports. An AtomPort that contains an Sequence can be used for sample accurate event communication, such as MIDI, and replaces the earlier event extension.
-
-Classes
-* Atom
-  * Chunk
-  * String
-    * URI
-    * Path
-  * URID
-  * Vector
-    * Sound
-  * Tuple
-  * Property
-  * Object
-    * Blank
-    * Resource
-  * Literal
-  * Bool
-  * Number
-    * Double
-    * Float
-    * Int
-    * Long
-  * Sequence
-* AtomPort
-* Event
-
-Properties:
-* cType
-* bufferType
-* supports
-* beatTime
-* frameTime
-* childType
-
-Instances:
-* atomTransfer
-* eventTransfer
+* [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
+* [LV2 Atoms: A Data Model for Real-Time Audio Plugins](http://lac.linuxaudio.org/2014/papers/31.pdf) - PDF
+* [drobilla.net : LV2 atom and state serialisation](https://drobilla.net/2012/02/23/lv2-atom-and-state-serialisatio.html)
+* [harryhaaren: LV2 and Atom communication](http://harryhaaren.blogspot.com/2013/02/lv2-and-atom-communication.html)
 
 Here is an example of an Atom that contains every currently defined Atom type, serialised to Turtle by sratom:
 
@@ -414,55 +246,6 @@ Tools and guides:
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
 ####  MIDI
-* **[MIDI](http://lv2plug.in/ns/ext/midi)** - normalised definition of raw MIDI.
-  * [MIDI API](https://lv2plug.in/doc/html/group__midi.html) / [midi.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/midi/midi.ttl) / [midi.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/midi/midi.meta.ttl)
-
-"This specification defines a data type for a MIDI message, midi:MidiEvent, which is normalised for fast and convenient real-time processing. MIDI is the "Musical Instrument Digital Interface", a ubiquitous binary standard for controlling digital music devices. For plugins that process MIDI (or other situations where MIDI is sent via a generic transport) the main type defined here, midi:MidiEvent, can be mapped to an integer and used as the type of an LV2 Atom or Event. This specification also defines a complete human and machine readable description of the MIDI standard (except for standard controller numbers). These descriptions are detailed enough to express any MIDI message as properties."
-
-Classes:
-* Chunk
-* HexByte
-* MidiEvent
-  * SystemMessage
-    * SystemCommon
-      * QuarterFrame
-      * SongPosition
-      * SongSelect
-      * TuneRequest
-    * SystemExclusive
-    * SystemRealtime
-      * ActiveSense
-      * Clock
-      * Continue
-      * Reset
-      * Start
-      * Stop
-    * VoiceMessage
-      * Aftertouch
-      * Bender
-      * ChannelPressure
-    * Controller
-      * NoteOff
-      * NoteOn
-      * ProgramChange
-
-Properties:
-* benderValue
-* binding
-* byteNumber
-* channel
-* chunk
-* controllerNumber
-* controllerValue
-* noteNumber
-* pressure
-* programNumber
-* property
-* songNumber
-* songPosition
-* status
-* statusMask
-* velocity
 
 Here is an example of MIDI atoms, serialised to Turtle by sratom:
 
@@ -483,6 +266,7 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
         ] ;
     ] .
 ```
+
 ####  MIDI 2.0
 * https://github.com/atsushieno/lv2-midi2 - "experimental attempt to extend LV2 to add support for MIDI 2.0, which would look like existing MIDI 1.0 support through Atom. There is not of much implementation within this extension feature itself. It resembles how the existing MIDI 1.0 support is done. In LV2, most of the existing work (packet processing) is done through LV2 Atom API. So far I have imported my cmidi2 library (which is also experimental UMP processing library) to make it possible for LV2 developers."
 
@@ -490,225 +274,11 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
 
-#### Patch
-* **[Patch](http://lv2plug.in/ns/ext/patch)** - vocabulary defining messages used to access and manipulate properties.
-  * [Patch API](https://lv2plug.in/doc/html/group__patch.html) / [patch.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/patch/patch.ttl) / [patch.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/patch/patch.meta.ttl)
-
-"This vocabulary defines messages which can be used to access and manipulate properties. It is designed to provide a dynamic control interface for LV2 plugins, but is useful in many contexts. The main feature of this design is that the messages themselves are described in the same format as the data they work with. In particular, messages can be serialised as a binary Object or in Turtle (or any other RDF serialisation).
-
-"The idea behind using a property-based interface for control is to prevent an an explosion of message types. Instead of a custom message for each action, control is achieved via manipulating properties (which are likely already defined for other reasons). Note, however, that this is purely conceptual; there is no requirement that the receiver actually implement a store of resources with properties.
-
-"For example, consider an object that can blink. Rather than define a specific interface to control this (e.g. obj.start_blinking(); obj.stop_blinking()), set a "blinking" property to true or false (e.g. obj.set(blinking, true)) to achieve the desired behaviour. One benefit of this approach is that a persistent state model is available "for free": simply serialise the "blinking" property.
-
-"This specification is strictly metadata and does not define any binary mechanism, though it can be completely expressed by standard types in the LV2 Atom extension. Thus, hosts can be expected to be capable of transmitting it between plugins, or between a plugin and its UI, making it a good choice for advanced plugin control."
-
-Classes:
-* Message
-  * Request
-  * Copy
-  * Delete
-  * Get
-  * Insert
-  * Move
-  * Patch
-  * Put
-  * Set
-* Response
-   * Ack
-   * Error
-	
-Properties:
-* accept
-* add
-* body
-* context
-* destination
-* property
-* readable
-* remove
-* request
-* sequenceNumber
-* subject
-* value
-* writable
-	
-Instances:
-* wildcard
-
-For example, if a plugin defines a eg:volume parameter, it can be controlled by the host by sending a Set message to the plugin instance:
-
-```
-[
-    a patch:Set ;
-    patch:property eg:volume ;
-    patch:value 11.0 ;
-]
-
-Similarly, the host could get the current value for this parameter by sending a Get message:
-
-[
-    a patch:Get ;
-    patch:property eg:volume ;
-]
-```
-
-The plugin would then respond with the same Set message as above. In this case, the plugin instance is implicitly the subject, but a specific subject can also be given for deeper control.
-
-## Buffers
-* **[Buf Size](http://lv2plug.in/ns/ext/buf-size)** - block length and port buffer size info, and block length restriction.
-  * [Buffer Size API](https://lv2plug.in/doc/html/group__buf-size.html) / [buf-size.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/buf-size/buf-size.ttl) / [buf-size.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/buf-size/buf-size.meta.ttl)
-
-"This extension defines a facility for plugins to get information about the block length (the sample_count parameter of LV2_Descriptor::run) and port buffer sizes, as well as several features which can be used to restrict the block length. This extension defines features and properties but has no special purpose API of its own. The host provides all the relevant information to the plugin as options."
-
-Properties:
-* maxBlockLength
-* minBlockLength
-* nominalBlockLength
-* sequenceSize
-
-Instances:
-* boundedBlockLength
-* coarseBlockLength
-* fixedBlockLength
-* powerOf2BlockLength
-
-### Resize
-* **[Resize Port](http://lv2plug.in/ns/ext/resize-port)** - `rsz:resize` allows plugins to dynamically resize their output port buffers, + properties describing the space required for a port buffer for static use in data files.
-  * [Resize Port API](https://lv2plug.in/doc/html/group__resize-port.html) / [resize-port.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/resize-port/resize-port.ttl) / [resize-port.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/resize-port/resize-port.meta.ttl)
-
-Properties:
-* asLargeAs
-* minimumSize
-	
-Instances:
-* resize
-
-## Properties
-* **[Port Properties](http://lv2plug.in/ns/ext/port-props)** - property vocabulary describing how a plugin can be controlled.
-  * [Port Properties API](https://lv2plug.in/doc/html/group__port-props.html) / [port-props.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/port-props/port-props.ttl) / [port-props.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/port-props/port-props.meta.ttl)
-
-This vocabulary defines various properties for plugin ports, which can be used to better describe how a plugin can be controlled. Using this metadata, hosts can build better UIs for plugins, and provide more advanced automatic functionality.
-
-Properties:
-* displayPriority
-* rangeSteps
-
-Instances:
-* causesArtifacts
-* continuousCV
-* discreteCV
-* expensive
-* hasStrictBounds
-* logarithmic
-* notAutomatic
-* notOnGUI
-* supportsStrictBounds
-* trigger
-
-## Parameters
-* **[Parameters](http://lv2plug.in/ns/ext/parameters)** - vocabulary of common parameters used to assign meaning to controls.
-  * [Parameters API](http://lv2plug.in/ns/ext/parameters/) / [parameters.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/parameters/parameters.ttl) / [parameters.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/parameters/parameters.meta.ttl)
-
-"This vocabulary describes parameters common in audio processing software. A "parameter" is purely a metadata concept, unrelated to any particular code mechanism. Parameters are used to assign meaning to controls (e.g. using lv2:designation for ports) so they can be used more intelligently or presented to the user more efficiently."
-
-Classes:
-* ControlGroup
-  * CompressorControls
-  * EnvelopeControls
-  * FilterControls
-  * OscillatorControls
-
-Instances:
-* amplitude
-* attack
-* bypass
-* cutoffFrequency
-* decay
-* delay
-* dryLevel
-* frequency
-* gain
-* hold
-* pulseWidth
-* ratio
-* release
-* resonance
-* sampleRate
-* sustain
-* threshold
-* waveform
-* wetDryRatio
-* wetLevel
-
 ### Groups
-* **[Port Groups](http://lv2plug.in/ns/ext/port-groups)** - multi-channel groups of LV2 ports.
-  * [Port Groups API](https://lv2plug.in/doc/html/group__port-groups.html) / [port-groups.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/port-groups/port-groups.ttl) / [port-groups.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/port-groups/port-groups.meta.ttl)
-  * [drobilla.net : GStreamer LV2 Surround](https://drobilla.net/2009/08/12/gstreamer-lv2-surround.html)
+* [drobilla.net : GStreamer LV2 Surround](https://drobilla.net/2009/08/12/gstreamer-lv2-surround.html)
 
-Classes:
-* Element
-* Group
-  * AmbisonicGroup
-    * AmbisonicBH1P0Group
-    * AmbisonicBH1P1Group
-    * AmbisonicBH2P0Group
-    * AmbisonicBH2P1Group
-    * AmbisonicBH2P2Group
-    * AmbisonicBH3P0Group
-    * AmbisonicBH3P1Group
-    * AmbisonicBH3P2Group
-    * AmbisonicBH3P3Group
-  * DiscreteGroup
-    * FivePointOneGroup
-    * FivePointZeroGroup
-    * FourPointZeroGroup
-    * MidSideGroup
-    * MonoGroup
-    * SevenPointOneGroup
-    * SevenPointOneWideGroup
-    * SixPointOneGroup
-    * StereoGroup
-    * ThreePointZeroGroup
-  * InputGroup
-  * OutputGroup
-
-Properties:
-* element
-* group
-* mainInput
-* mainOutput
-* sideChainOf
-* source
-* subGroupOf
-
-Instances:
-* center
-* centerLeft 
-* centerRight
-* left
-* lowFrequencyEffects
-* rearCenter
-* rearLeft
-* rearRight
-* right
-* side
-* sideLeft
-* sideRight
 
 ### Morph
-* **[Morph](http://lv2plug.in/ns/ext/morph)** - defines port types `morph:MorphPort` and `morph:AutoMorphPort`, the latter of which may automatically change type when the former is changed.
-  * [Morph API](https://lv2plug.in/doc/html/group__morph.html) / [morph.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/morph/morph.ttl) / [morph.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/morph/morph.meta.ttl)
-
-"This extension defines two port types: morph:MorphPort, which has a host-configurable type, and morph:AutoMorphPort, which may automatically change type when a MorphPort's type is changed."
-
-Classes:
-* AutoMorphPort
-* MorphPort
-
-Properties:
-* currentType
-* supportsType
-
 "nobody cares about Morph and it's not in a state that really belongs in the "recommended standard" list (sorry, flagrant abuse of power on my part there)" --[drobilla](https://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html)
 
 ### MIDNAM 
@@ -721,216 +291,18 @@ Properties:
 * [Carla](https://github.com/falkTX/Carla/search?utf8=%E2%9C%93&q=midnam)
 
 ## URID
-* **[URID](http://lv2plug.in/ns/ext/urid)** - map URIs to and from integers, usually for performance reasons.
-  * [URID API](https://lv2plug.in/doc/html/group__urid.html) / [urid.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/urid/urid.ttl) / [urid.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/urid/urid.meta.ttl)
-
-"This extension defines a simple mechanism for plugins to map URIs to and from integers, usually for performance reasons (e.g. processing events typed by URIs in real time). Typically, plugins map URIs to integers for things they "understand" at instantiation time, and store those values for use in the audio thread without doing any string comparison. This allows for the extensibility of RDF but with the performance of integers."
-
-Instances:
-* map
-* unmap
-
 * https://gitlab.com/OpenMusicKontrollers/mapper.lv2 - Concurrent lock-free implementation of the LV2 URID extension
 
 ## State
-* **[State](http://lv2plug.in/ns/ext/state)** - allows hosts to save and restore a plugin instance's state.
-  * [State API](https://lv2plug.in/doc/html/group__state.html) / [state.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/state/state.ttl) / [state.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/state/state.meta.ttl)
-
-"The "state" defined here is conceptually a key:value dictionary, with URI keys and values of any type. For performance reasons the key and value type are actually a "URID", a URI mapped to an integer. A single key:value pair is called a "property".
-
-"This state model is simple yet has many benefits:
-
-* Both fast and extensible thanks to URID keys.
-* No limitations on possible value types.
-* Easy to serialise in almost any format.
-* Easy to store in a typical "map" or "dictionary" data structure.
-* Elegantly described in Turtle, so state can be described in LV2 data files (including presets).
-* Does not impose any file formats, data structures, or file system requirements.
-* Suitable for portable persistent state as well as fast in-memory snapshots.
-* Keys may be well-defined and used meaningfully across several implementations.
-* State may be dynamic, but plugins are not required to have a dynamic dictionary data structure available.
-
-**Do not complicate the state model** - Implementations can assume the following: a) The current port values and state dictionary completely describe a plugin instance, at least well enough that saving and restoring will yield an "identical" instance from the user's perspective. b) Hosts are not expected to save and/or restore any other attributes of a plugin instance.
-
-**The "Property Principle"** - The main benefit of this meaningful state model is that it can double as a plugin control/query mechanism. For plugins that require more advanced control than simple control ports, instead of defining a set of commands, define properties whose values can be set appropriately. This provides both a way to control and save that state "for free", since there is no need to define commands and a set of properties for storing their effects. In particular, this is a good way for UIs to achieve more advanced control of plugins.
-
-This "property principle" is summed up in the phrase: "Don't stop; set playing to false".
-
-Classes:
-* Changed
-* State
-
-Properties:
-* state
-
-Instances:
-* interface
-* loadDefaultState
-* makePath
-* mapPath
-* threadSafeRestore
-
-## Files
-Plugins may need to refer to existing files (e.g. loaded samples) in their state. This is done by storing the file's path as a property just like any other value. However, there are some rules which MUST be followed when storing paths, see state:mapPath for details. Plugins MUST use the type atom:Path for all paths in their state.
-
-Plugins are strongly encouraged to avoid creating files, instead storing all state as properties. However, occasionally the ability to create files is necessary. To make this possible, the host can provide the feature state:makePath which allocates paths for plugin-created files. Plugins MUST NOT create files in any other locations.
-
 * [drobilla.net : Host-generated LV2 file choosers](https://drobilla.net/2013/01/10/host-generated-lv2-file-choosers.html)
 * [Using LV2 atom:Path (or how to get files safely in a plugin without a GUI)](http://mountainbikesandtrombones.blogspot.com/2015/06/using-lv2-atompath-or-how-to-get-files.html)
 
-## Options
-* **[Options](http://lv2plug.in/ns/ext/options)** - Instantiation time options from hosts to plugins.
-  * [Options API](https://lv2plug.in/doc/html/group__options.html) / [options.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/options/options.ttl) / [options.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/options/options.meta.ttl)
-
-"This extension defines a facility for "options", which are dynamic properties that may be changed at run time. There are two facilities for passing options to an instance: opts:options allows passing options at instantiation time, and the opts:interface interface allows options to be dynamically set and retrieved after instantiation. Note that this extension is only for allowing hosts to configure plugins, and is not a "live" control mechanism. For real-time control, use event-based control via an atom:AtomPort with an atom:Sequence buffer.
-
-Classes:
-* Option
-
-Properties:
-* requiredOption
-* supportedOption
-
-Instances:
-* interface
-* options
-
-## Presets
-* **[Presets](http://lv2plug.in/ns/ext/presets)** - vocabulary defining sets of control values and other state. works like a plugin template or overlay. 'banks' function as as sets of presets.
-  * [Presets API](https://lv2plug.in/doc/html/group__presets.html) / [presets.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/presets/presets.ttl) / [presets.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/presets/presets.meta.ttl)
-  * [preset2lv2](https://gitlab.com/Jofemodo/preset2lv2) - converts a set of native presets and generates an LV2 bundle containing one or more banks.
-
-This vocabulary describes a format for presets (i.e. named sets of control values and possibly other state) for LV2 plugins. The structure of a pset:Preset is deliberately identical to that of an lv2:Plugin, and can be thought of as a plugin template or overlay so existing predicates can be used to describe any data associated with the preset.
-
-Presets may be defined in any bundle, including the plugin's bundle, separate third party preset bundles, or user preset bundles saved by hosts. Since preset data tends to be large, it is recommended that plugins describe presets in a separate file(s) to avoid slowing down hosts. The manifest.ttl of a bundle containing presets should list the presets like so:
-
-```
-eg:mypreset
-    a             pset:Preset ;
-    lv2:appliesTo eg:myplugin ;
-    rdfs:seeAlso  <mypreset.ttl> .
-```
-
-Classes:
-* Bank
-* Preset
-
-Properties:
-* bank
-* preset
-* value
-
-Hosts SHOULD save user presets to a bundle in the user-local LV2 directory (for example `~/.lv2`) with a name like <Plugin_Name>_<Preset_Name>.preset.lv2 (for example LV2_Amp_At_Eleven.preset.lv2), where names are transformed to be valid LV2 symbols for maximum compatibility.
-
-It depends on the host how the presets are sorted. Some sort by [uri](https://github.com/falkTX/Carla/blob/develop/source/utils/CarlaLv2Utils.hpp#L2612). It is suggested to use a prefix since starting identifiers with numbers in general is a bad idea, such as "stock" or something, remembering that all the bundled presets aren't necessarily all of the presets as the user can save some, or there can be third-party/host installed ones, etc.
-
 ## Units
-* **[Units](http://lv2plug.in/ns/extensions/units)** - vocabulary of units for use in processing.
-  * [Units API](https://lv2plug.in/doc/html/group__units.html) / [options.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/options/options.ttl) / [options.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/options/options.meta.ttl)
-  * [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
-
-This vocabulary defines a number of units for use in audio processing."
+* [drobilla.net : LV2 Plugin Control Units in Ardour](http://drobilla.net/2014/11/03/lv2-plugin-control-units-in-ardour.html)
 
 ## Time
-* **[Time](http://lv2plug.in/ns/ext/time)** - property vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms.
-  * [Time API](https://lv2plug.in/doc/html/group__time.html) / [time.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/time/time.ttl) / [time.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/time/time.meta.ttl)
-  * [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
-
-"This is a vocabulary for precisely describing a position in time and the passage of time itself, in both real and musical terms. In addition to real time (e.g. seconds), two units of time are used: "frames" and "beats". A frame is a numbered quantum of time. Frame time is related to real-time by the "frame rate" or "sample rate", time:framesPerSecond. A beat is a single pulse of musical time. Beat time is related to real-time by the "tempo", time:beatsPerMinute. Musical time additionally has a "meter" which describes passage of time in terms of musical "bars". A bar is a higher level grouping of beats. The meter describes how many beats are in one bar."
-
+* [drobilla.net : LV2 plugin transport synchronisation](https://drobilla.net/2012/11/17/lv2-plugin-transport-synchronisation.html)
 * [OMK timely.lv2](https://gitlab.com/OpenMusicKontrollers/timely.lv2) - utility header for time-based LV2 plugins.
-
-Classes:
-* Position
-  * Rate
-  * Time
-
-Properties:
-* bar
-* barBeat
-* beat
-* beatUnit
-* beatsPerBar
-* beatsPerMinute
-* frame
-* framesPerSecond
-* position
-* speed
-
-## Log
-* **[Log](http://lv2plug.in/ns/ext/log)** - allows plugins to print log messages with an API much like the standard C printf functions.
-  * [Log API](https://lv2plug.in/doc/html/group__log.html) / [log.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/log/log.ttl) / [log.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/log/log.meta.ttl)
-
-"This extension defines a feature, log:log, which allows plugins to print log messages with an API much like the standard C printf functions. This allows, for example, plugin logs to be nicely presented to the user in a graphical user interface."
-
-Classes:
-* Entry
-  * Error
-  * Note
-  * Trace
-  * Warning
-
-Instances
-* log
-
-## UI
-* **[UI](http://lv2plug.in/ns/extensions/ui)** - used to create User Interfaces (UIs) for LV2 plugins.
-  * [User Interfaces API](https://lv2plug.in/doc/html/group__ui.html) / [ui.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/ui/ui.ttl) / [ui.meta.ttl](https://gitlab.com/lv2/lv2/-/blob/master/lv2/ui/ui.meta.ttl)
-
-"UIs are implemented as an LV2UI_Descriptor loaded via lv2ui_descriptor() in a shared library, and are distributed in bundles just like plugins.
-
-"UIs are associated with plugins in data:
-
-```
-@prefix ui: <http://lv2plug.in/ns/extensions/ui#> .
-
-<http://my.plugin>   ui:ui     <http://my.pluginui> .
-<http://my.pluginui> a         ui:GtkUI ;
-                     ui:binary <myui.so> .
-```
-
-where <http://my.plugin> is the URI of the plugin, <http://my.pluginui> is the URI of the plugin UI and <myui.so> is the relative URI to the shared object file.
-
-"It is possible to have multiple UIs for the same plugin, or to have the UI for a plugin in a different bundle from the actual plugin - this way people other than the plugin author can write plugin UIs independently without editing the original plugin bundle.
-
-"Note that the process that loads the shared object file containing the UI code and the process that loads the shared object file containing the actual plugin implementation are not necessarily the same process (and not even necessarily on the same machine). This means that plugin and UI code MUST NOT use singletons and global variables and expect them to refer to the same objects in the UI and the actual plugin. The function callback interface defined in this header is the only method of communication between UIs and plugin instances (extensions may define more, though this is discouraged unless absolutely necessary since the significant benefits of network transparency and serialisability are lost)."
-
-Classes	
-* PortNotification
-* PortProtocol
-* UI
-  * CocoaUI
-  * Gtk3UI
-  * GtkUI
-  * Qt4UI
-  * Qt5UI
-  * WindowsUI
-  * X11UI
-
-Properties	
-* binary
-* notifyType
-* plugin
-* portIndex
-* portNotification
-* protocol
-* ui
-* updateRate
-* windowTitle
-
-Instances
-* fixedSize
-* floatProtocol
-* idleInterface
-* makeSONameResident
-* noUserResize
-* parent
-* peakProtocol
-* portMap
-* portSubscribe
-* resize
-* showInterface
-* touch
 
 Further information:
 * [harryhaaren: Writing LV2 GUI's: Making it look snazzy](https://harryhaaren.blogspot.com/2012/07/writing-lv2-guis-making-it-look-snazzy.html)
@@ -1082,40 +454,6 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 
 "This is a vocabulary for describing extra plugin data specific to MOD software and devices."
 
-Classes:
-* ControlVoltagePlugin
-* DelayPlugin
-* DistortionPlugin
-* DynamicsPlugin
-* FilterPlugin
-* GeneratorPlugin
-* MIDIPlugin
-* MaxGenPlugin
-* ModulatorPlugin
-* ReverbPlugin
-* SimulatorPlugin
-* SpatialPlugin
-* SpectralPlugin
-* UtilityPlugin
-
-Properties:
-* brand
-* builderVersion
-* default
-* label
-* maximum
-* minimum
-* rangeSteps
-* releaseNumber
-
-Instances	
-* notStompboxCapable
-* tapTempo
-* tempoRelatedDynamicScalePoints
-
-Files:
-* mod.doap.ttl
-* mod.ttl
 
 ### KXStudio
 See also **KXStudio UI**
