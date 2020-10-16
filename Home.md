@@ -288,6 +288,7 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
   * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam)
   * a-fluidsynth (of Ardour)
   * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h) - hardcoded
+  * [sfizz](https://github.com/sfztools/sfizz/pull/78)
 * [Carla](https://github.com/falkTX/Carla/search?utf8=%E2%9C%93&q=midnam)
 
 ## URID
