@@ -642,6 +642,7 @@ See also **KXStudio UI**
 * [Ardour](https://ardour.org/) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
 * [Qtractor](https://qtractor.sourceforge.io/qtractor-index.html#Intro) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework.
 * [MusE](http://muse-sequencer.org) - a MIDI/Audio sequencer with recording and editing capabilities.
+* [LMMS](https://lmms.io) - [Lv2 extension plan](https://github.com/LMMS/lmms/issues/4954)
 * [Zrythm](https://www.zrythm.org) - a highly automated and intuitive digital audio workstation 
 * [Traverso-DAW](https://traverso-daw.org) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
