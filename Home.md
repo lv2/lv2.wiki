@@ -530,6 +530,7 @@ See also **KXStudio UI**
 * https://github.com/bipscript/bipscript - a scripting language for creating music with [LV2](http://www.bipscript.org/en/api/Lv2/index.html) features
 * [dkbuilder](https://linuxmusicians.com/viewtopic.php?p=102568) - from circuit to LV2 plugin / [simulate a Poweramp](https://linuxmusicians.com/viewtopic.php?f=44&t=19806).
 * [iPlug2](https://github.com/iPlug2/iPlug2/issues/105) (ALPHA)
+* [Cabbage](https://github.com/rorywalsh/cabbage/issues/39) (ALPHA)
 
 # Utilities
 * [lv2ls](http://drobilla.net/man/lv2ls.1.html) - list all LV2 plugins installed locally.
