@@ -968,6 +968,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
 * [EQ10Q](http://eq10q.sourceforge.net/?page_id=96)
 * https://github.com/brummer10/GxMatchEQ.lv2 - matching equalizer, applies EQ curve from one source to a other source.
+* https://github.com/brummer10/MelMatchEQ.lv2 -  profiling equalizer, using a 26 step Mel Frequency Band.
 * https://github.com/QuentinFAIDIDE/FutureLowCut - Old Low-Cut LV2 Audio Filter Plugin
 * https://github.com/QuentinFAIDIDE/FutureEqualizer - equalizer with a funny harmonic boost function.
 
