@@ -847,6 +847,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [Composite Sampler](http://riggable.com/composite/plugins/sampler/1/) - IDI-controllable sampler, best suited for drum samples and supports Hydrogen drumkits
 * https://github.com/klem23/helium - for playing Hydrogen drumkits
 * https://github.com/falkTX/FluidPlug - SoundFonts as LV2 plugins via FluidSynth
+* https://github.com/brummer10/Fluida.lv2 -  Fluidsynth as LV2 plugin
 * https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
 * [sfizz](https://github.com/sfztools/sfizz) - SFZ sampler.
