@@ -285,7 +285,7 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
   * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
   * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
-  * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam) ([[1](https://github.com/sfztools/sfizz/pull/78)])
+  * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam) [[1](https://github.com/sfztools/sfizz/pull/78)]
   * a-fluidsynth (of Ardour)
   * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h) - hardcoded
 * [Carla](https://github.com/falkTX/Carla/search?utf8=%E2%9C%93&q=midnam)
