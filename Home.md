@@ -75,7 +75,7 @@ See also the [frameworks](#frameworks) section.
 ## Core
 
 ### Turtle metadata
-RDF is a very simple yet powerful way to codify information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. A modern way of representing RDF is the Turtle syntax, and LV2 plugins use this to stores metadata files ending .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
+RDF is a very simple yet powerful way to codify information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. A modern way of representing RDF is the Turtle syntax, and LV2 plugins use this to store metadata in files ending .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
 
 "The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
 
@@ -285,10 +285,9 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
   * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
   * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
-  * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam)
+  * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam) ([[1](https://github.com/sfztools/sfizz/pull/78)])
   * a-fluidsynth (of Ardour)
   * [avldrums](https://github.com/x42/avldrums.lv2/blob/master/src/midnam_lv2.h) - hardcoded
-  * [sfizz](https://github.com/sfztools/sfizz/pull/78)
 * [Carla](https://github.com/falkTX/Carla/search?utf8=%E2%9C%93&q=midnam)
 
 ## URID
