@@ -487,6 +487,7 @@ See also **KXStudio UI**
   * https://crates.io/crates/lv2rs
 * https://github.com/poidl/lv2_raw - Exposes the raw LV2 interface to Rust
 * https://github.com/allen-marshall/lv2-se-bundle - Rust library for reading/writing LV2 bundle RDF data.
+* https://rust-audio.discourse.group/c/ecosystem/lv2/17 - discussion forum
 
 ## Go
 * https://github.com/lvtk/go - LV2 related Go bindings and packages.
