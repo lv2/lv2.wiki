@@ -607,6 +607,7 @@ See also **KXStudio UI**
 * [Jalv](https://github.com/drobilla/jalv) - real-time JACK host which supports MIDI, embedded GUIs, presets, state saving, and other features. There are several Jalv executables: jalv, jalv.gtk, jalv.gtk3, jalv.gtkmm, jalv.qt4, and jalv.qt5.
   * [jalv_select](https://github.com/brummer10/jalv_select) - little app to select LV2 plugins for run with jalv.
 * [mod-host](https://github.com/moddevices/mod-host) - LV2 host for Jack controllable via socket or command line.
+  * https://github.com/cskau/lil-t - setting a Raspberry Pi (Zero) up as a soft-synth device
 * carla-single - single plugin of Carla
 * [x42/jackwrapper.c](https://github.com/x42/robtk/blob/master/jackwrap.c) - a minimal LV2 host.
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
