@@ -947,11 +947,6 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Power Cut](https://ssj71.github.io/infamousPlugins/plugs.html#powercut) - tape stop effect.
 * [The Infamous Power Up](http://ssj71.github.io/infamousPlugins/plugs.html#powerup) - tape start effect.
 * https://github.com/St3pan0va/p0ss3ss0r-lv2 - effect with a unique audio engine.
-* https://github.com/sadko4u/tamgamp.lv2 - a guitar amp simulator
-* https://github.com/JWBverheesen/cabinet-simulator - a cabinet simulator
-* https://github.com/VeJa-Plugins/Cabinet-Simulator
-* https://github.com/VeJa-Plugins/Bass-Cabinets
-* https://github.com/VeJa-Plugins/Marshall-1960 - with selectable microphones, distance towards the speaker and axis angle
 * https://github.com/Anchakor/Ankh-Plugins - distortion, 3-band distortion, 4-band compressor plugins.
 * https://github.com/olegkapitonov/Kapitonov-Plugins-Pack - Set of plugins for guitar sound processing.
 * https://github.com/danilobellini/hexd-plugins-lv2 - simple LV2 plugins written in C based on the hexd.h macros.
@@ -960,6 +955,13 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Lush Life](http://ssj71.github.io/infamousPlugins/plugs.html#lushlife)
 * https://github.com/adct-the-experimenter/import-audio-DAW-BAE - export audio to Binaural Audio Editor sound tracks from your favourite DAW.
 * [linuxmao-org/surge-fx](https://github.com/linuxmao-org/surge-fx) - Surge FX as a separate plugin, built with JUCE.
+
+### Simulation
+* https://github.com/sadko4u/tamgamp.lv2 - a guitar amp simulator
+* https://github.com/JWBverheesen/cabinet-simulator - a cabinet simulator
+* https://github.com/VeJa-Plugins/Cabinet-Simulator
+* https://github.com/VeJa-Plugins/Bass-Cabinets
+* https://github.com/VeJa-Plugins/Marshall-1960 - with selectable microphones, distance towards the speaker and axis angle
 
 ## Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
@@ -1000,6 +1002,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [MrBollie/bolliedelayxt.lv2](https://github.com/MrBollie/bolliedelayxt.lv2)
 * [ryukau/SevenDelay](https://github.com/ryukau/LV2Plugins#SevenDelay) - 7th order lagrange fractional delay, 7 times oversampled.
 * [linuxmao-org/regrader](https://github.com/linuxmao-org/regrader) - delay repeats degrade in resolution
+* [GxReverseDelay.lv2](https://github.com/brummer10/GxReverseDelay.lv2) - digital reverse delay lv2 plugin
 
 ## Sound retainer
 * [MrBollie/bollieretain.lv2](https://github.com/MrBollie/bollieretain.lv2) - sound retainer.
