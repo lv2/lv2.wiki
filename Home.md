@@ -412,6 +412,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
 
 ### Testing
+* https://github.com/x42/system_under_test.lv2 - Empty LV2 template to test processing 
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
