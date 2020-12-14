@@ -963,6 +963,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/VeJa-Plugins/Cabinet-Simulator
 * https://github.com/VeJa-Plugins/Bass-Cabinets
 * https://github.com/VeJa-Plugins/Marshall-1960 - with selectable microphones, distance towards the speaker and axis angle
+* https://github.com/moddevices/mod-cabsim-IR-loader - Cabsim that can load Impulse Responses
 
 ## Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
