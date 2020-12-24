@@ -783,7 +783,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 ### Chiptune
 * [ssj71/reMID.lv2](https://github.com/ssj71/reMID.lv2) - implementation of a MOS8580 6581 SID chip.
-* [ngeiswei/zynayumi](https://github.com/ngeiswei/zynayumi) - based on ayumi, a highly precise emulation of the YM2149.
+* [zynayumi/zynayumi](https://github.com/zynayumi/zynayumi) - based on ayumi, a highly precise emulation of the YM2149.
 * [jpcima/ADLplug](https://github.com/jpcima/ADLplug) - FM Chip Synthesizer — OPL & OPN.
 * [linuxmao-org/VL1-emulator](https://github.com/linuxmao-org/VL1-emulator) - emulation of a Casio VL-Tone VL1 based on code by PolyValens
 
