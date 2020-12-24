@@ -642,6 +642,7 @@ See also **KXStudio UI**
   * [\[Guitarix\] - Built in Cabs vs IR's](https://www.youtube.com/watch?v=XSWTTg-m44s) - short overview video.
 * [Calvo](https://github.com/ajboni/calvo) - TUI rack host using Jalv+Node.js
 * [pd-lv2plugin](https://bitbucket.org/agraef/pd-lv2plugin) - an LV2 plugin host for Pure Data.
+* [Ossia Score](https://github.com/ossia/score) - an interactive sequencer for the intermedia arts.
 
 ## DAW / 'groovebox'
 * [Ardour](https://ardour.org/) - DAW. Record, Edit, and Mix on Linux, macOS and Windows.
