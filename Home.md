@@ -676,6 +676,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * https://github.com/atsushieno/sord/tree/android
 * https://github.com/atsushieno/aap-lv2-guitarix - Guitarix plugin for AAP, using aap-lv2 
 * https://github.com/atsushieno/aap-lv2-sfizz -  sfizz plugin for AAP using aap-lv2
+* https://github.com/atsushieno/aap-lv2-fluidsynth -  fluidsynth AAP plugin based on aap-lv2
 
 ## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
@@ -1045,6 +1046,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 
 ## Streaming
 * https://github.com/Studio-Link/overlay-lv2 - Studio Link - Linux LV2 VoIP/AoIP Plugin.
+  * https://github.com/Studio-Link/overlay-onair-lv2
 
 # Packaging
 * [DebianMultimedia/Policy/LV2 - Debian Wiki](https://wiki.debian.org/DebianMultimedia/Policy/LV2) - describes the packaging of LV2 core specification within the Debian GNU/Linux distribution and the policy requirements for packaged LV2 hosts, plugins and extensions.
