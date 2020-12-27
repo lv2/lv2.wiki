@@ -186,6 +186,7 @@ A unit can also be noted for hosts to optionally display or calculate with.
 ```
 
 * [LinuxMusicians.com: On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - forum post regarding the CV port type etc.
+* [lv2_core::port::CV - Rust](https://docs.rs/lv2-core/3.0.0/lv2_core/port/struct.CV.html)
 
 ### Atom
 * [LAC 2014: Video: "LV2 Atoms: A Data Model for Real-Time Audio Plugins" by David Robillard](http://lac.linuxaudio.org/2014/video.php?id=24&h=720)
@@ -481,6 +482,7 @@ See also **KXStudio UI**
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
+   * [lv2_core - Rust](https://docs.rs/lv2-core)
 * https://github.com/bepzi/lv2-sys - Unsafe Rust bindings to the LV2 audio plugin standard.
 * https://github.com/poidl/lv2 - Minimal LV2 interface for Rust
 * https://github.com/rtbo/lv2-rs - LV2 audio plugins in safe Rust
