@@ -364,6 +364,8 @@ Related to plugins:
 * [OMK widgets.lv2](https://gitlab.com/OpenMusicKontrollers/widgets.lv2) - LV2 widgets plugins
 * https://github.com/original-male/ntk - fork of FLTK 1.3.0, adds graphics rendering via Cairo, transparent/overlapping widgets, internals streamlining, further and improved widgets, used by Non-DAW
 * https://github.com/sadko4u/lsp-tk-lib - Graphical toolkit library used by Linux Studio Plugins Project.
+* https://github.com/hecrj/iced - A cross-platform GUI library for Rust, inspired by Elm
+  * https://github.com/BillyDM/iced_audio - An extension to the Iced GUI library with useful widgets for audio applications 
 
 Other projects:
 * https://github.com/Immediate-Mode-UI/Nuklear - a minimal-state, immediate-mode graphical user interface toolkit written in ANSI C and licensed under public domain.
