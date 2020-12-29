@@ -519,6 +519,7 @@ See also **KXStudio UI**
   * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
 * JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
   * [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
+    * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/libs/juce-current/source/modules/juce_audio_plugin_client/LV2
   * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, using the previous "single file" version 
     * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
