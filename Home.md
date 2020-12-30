@@ -680,8 +680,9 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
   * https://github.com/atsushieno/serd/tree/android
   * https://github.com/atsushieno/sord/tree/android
 * https://github.com/atsushieno/aap-lv2-guitarix - Guitarix plugin for AAP, using aap-lv2 
-* https://github.com/atsushieno/aap-lv2-sfizz -  sfizz plugin for AAP using aap-lv2
-* https://github.com/atsushieno/aap-lv2-fluidsynth -  fluidsynth AAP plugin based on aap-lv2
+* https://github.com/atsushieno/aap-lv2-sfizz - sfizz plugin for AAP using aap-lv2
+* https://github.com/atsushieno/aap-lv2-fluidsynth - fluidsynth AAP plugin based on aap-lv2
+* https://github.com/atsushieno/aap-juce-ports - Android Audio Plugin ports from desktop JUCE hosts and plugins 
 
 ## Hardware
 * [MOD Devices](https://wiki.moddevices.com/wiki/Main_Page) - MOD Duo / MOD Duo X.
