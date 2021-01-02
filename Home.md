@@ -760,6 +760,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 * [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
 * [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
+* [Tunefish](https://github.com/lv2-porting-project/tunefish) - LV2 port of Tunefish virtual analog synthesizer 
 
 ### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
