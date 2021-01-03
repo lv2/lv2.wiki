@@ -554,7 +554,7 @@ See also **KXStudio UI**
 ## Development
 * https://github.com/DISTRHO/PawPaw - a Cross-Platform build scripts setup for static libraries and audio plugins
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
-* [lv2-ttl-generator](https://github.com/lv2-porting-project/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
+* [lv2-ttl-generator](https://github.com/DISTRHO/DPF/tree/master/utils/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
   * [Automatically generate lv2 ttl data · zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
 * [manifest_gen.scm](https://github.com/zrythm/ZPlugins/blob/master/plugins/manifest_gen.scm) - returns the manifest.ttl for a plugin, written in LISP.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
