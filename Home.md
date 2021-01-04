@@ -998,6 +998,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/lucianodato/noise-repellent - broadband noise reduction.
 * https://github.com/lucianodato/speech-denoiser - speech denoise based on RNNoise library.
 * https://github.com/werman/noise-suppression-for-voice - based on Xiph's RNNoise
+* https://github.com/brummer10/GxDenoiser2.lv2 - cascaded moving average filter to suppress input noise on the MOD DUO
 
 ## Reverb & convolution
 * https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
