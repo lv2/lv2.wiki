@@ -370,7 +370,7 @@ Related to plugins:
 Other projects:
 * https://github.com/Immediate-Mode-UI/Nuklear - a minimal-state, immediate-mode graphical user interface toolkit written in ANSI C and licensed under public domain.
   * https://git.open-music-kontrollers.ch/lv2/nuk.lv2/about - Example LV2 plugin bundle for the nuklear GUI
-* [oui-blendish](https://bitbucket.org/duangle/oui-blendish/src/default/) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
+* [oui-blendish](https://hg.sr.ht/~duangle/oui-blendish) - layouting and handling input + NanoVG drawing functions imitating the Blender 2.5 UI look.
 * https://github.com/memononen/nanovg - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
   * https://github.com/jpcima/skeleton.lv2 - Quick-start template for LV2 plugins with GUI
 	* https://github.com/ocornut/imgui - bloat-free graphical user interface library for C++.
