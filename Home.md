@@ -12,7 +12,7 @@
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
-This is page is a WIP overview of the LV2 standards, bundles and tools available. Beware; some sections are stubs with order and formatting to be revised. If you have some information or a link worth listing, or something is in the wrong section, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
+This is page is a WIP overview of the LV2 standards, bundles and tools available. If you have some information or a link worth listing, or something is in the wrong section, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
