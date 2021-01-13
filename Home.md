@@ -697,7 +697,7 @@ Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). P
 * [Zynthian](http://zynthian.org) ([GitHub](https://github.com/zynthian/zynthian-sys)) - open synth platform.
 * [Pedal Pi](https://github.com/PedalPi) - DIY programmable guitar pedal using a Raspberry Pi Zero.
   * [PluginsManager documentation](https://pedalpi-pluginsmanager.readthedocs.io)
-* [pitracker](https://www.joebutton.co.uk/blog/baremetal-midi-lv2-raspberrypi) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
+* [pitracker](https://github.com/Joeboy/pixperiments/tree/master/pitracker) - baremetal MIDI player/LV2 synth host for the Raspberry Pi.
 
 # LV2 plugins
 These lists are not exhaustive.
