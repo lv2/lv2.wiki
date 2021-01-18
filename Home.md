@@ -347,6 +347,7 @@ Related to plugins:
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
   * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
+  * https://github.com/brummer10/XUiDesigner - X11 LV2 GUI design tool for libxputty
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * [OpenAV AVTK](http://openavproductions.com/avtk/)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
