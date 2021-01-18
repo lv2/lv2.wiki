@@ -1037,6 +1037,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [The Infamous Hip2b](http://ssj71.github.io/infamousPlugins/plugs.html#hip2b)
 * [The Infamous Cheap Distortion](http://ssj71.github.io/infamousPlugins/plugs.html#cheapdist)
 * [Jk-drive](http://hotguac.github.io/jk-drive/) - basic wave shaping distortion with 2x oversampling, produces both even and odd order hamonic distortion.
+* https://github.com/fps/clipping.lv2 - Some clipping plugins
 * https://github.com/unclechu/lv2-ladspa-bit-crusher
 * https://github.com/flappix/pepperpeter - Peppery LV2 distortion plugin
 * https://github.com/jatinchowdhury18/AnalogTapeModel - Physical modelling signal processing for analog tape recording.
