@@ -518,6 +518,7 @@ See also **KXStudio UI**
   * https://github.com/SpotlightKid/cookiecutter-dpf-effect - cookiecutter project template for DPF.
     * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
   * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
+  * https://github.com/lucianoiam/dpf-webview - rough code for embedding a CEF web view in a DPF plugin.
 * JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
   * [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
     * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/libs/juce-current/source/modules/juce_audio_plugin_client/LV2
