@@ -660,6 +660,7 @@ See also **KXStudio UI**
 * [Traverso-DAW](https://traverso-daw.org) - a digital audio workstation designed to be an extension of your creativity and workflow.
 * [Harrison-Mixbus](https://harrisonconsoles.com/site/mixbus.html) - a full-featured digital audio workstation for recording, editing, mixing, and mastering your music.
 * [Advanced Gtk+ Sequencer](http://www.nongnu.org/gsequencer/) - play, capture and create music, with MIDI, piano roll, automation and wave form editor, sampler, soundfonts and virtual instruments.
+* [REAPER](https://www.landoleet.org/whatsnew-dev.txt) - multitrack audio and MIDI recording, editing, processing, mixing and mastering toolset.
 * Any DAW that supports VST2 by using Carla as a plugin.
 * Any DAW that supports VST2 by using [x42/lv2vst](https://github.com/x42/lv2vst).
 * Any DAW that supports VST2/VST3/AU/AAX by using Element as a plugin.
