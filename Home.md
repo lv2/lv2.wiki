@@ -91,12 +91,13 @@ In the example below, first the lv2 and [doap](https://en.wikipedia.org/wiki/DOA
 ```
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#>.
 @prefix doap: <http://usefulinc.com/ns/doap#>.
+@prefix spdx: <http://spdx.org/rdf/terms#>.
 
-<http://ll-plugins.nongnu.org/lv2/lv2pftci/silence>
+<http://example.org/lv2/wikipediaexample/silence>
   a lv2:Plugin;
   lv2:binary <silence.so>;
   doap:name "Silence";
-  doap:license <http://usefulinc.com/doap/licenses/gpl>;
+  doap:license spdx:GPL-3.0-or-later;
   rdfs:comment "This is an example plugin that includes an example plugin description."
  
   lv2:port [
