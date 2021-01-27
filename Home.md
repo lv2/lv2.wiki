@@ -350,7 +350,7 @@ Related to plugins:
   * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
   * https://github.com/brummer10/XUiDesigner - X11 LV2 GUI design tool for libxputty
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
-* [OpenAV AVTK](http://openavproductions.com/avtk/)
+* [OpenAV AVTK](http://openavproductions.com/avtk)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
 * https://gitlab.com/OpenMusicKontrollers/d2tk - performant, dyamic, immediate-mode GUI tool kit in C which partially renders on-change only by massively hashing-and-cashing of vector drawing instructions and on-demand rendered sprites.
   * https://gitlab.com/OpenMusicKontrollers/d2tk.lv2 - Example LV2 plugin bundle for d2tk based GUIs
@@ -389,7 +389,8 @@ Other projects:
 ### File dialogs
 * https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
 * https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
-* https://github.com/brummer10/XFileSelect - A simple file select dialog.
+* https://github.com/brummer10/XFileSelect - A simple file select dialog
+* https://github.com/btzy/nativefiledialog-extended - small C library with that portably invokes native file open, folder select and save dialogs
 
 ### Drag & drop
 * https://github.com/lv2/suil/pull/12
