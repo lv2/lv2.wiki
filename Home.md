@@ -917,6 +917,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/sonejostudios/LiveMixer - Stereo Mixer Strip with 2 Aux Sends (post Fader).
 * https://github.com/sonejostudios/XYMatrix - XY surround matrix for one source (mono Input) with 4 Outputs (Left, Right, Surround Left, Surround Right) and Position Lock.
 * https://github.com/moddevices/mod-volume-lv2 - mono and stereo signal volume plugins.
+* https://github.com/moddevices/mod-audio-mixer-lv2 - 4 channel mixer plugin in mono and stereo 
 * https://github.com/MrBollie/bolliefader.lv2 - Stereo Fader Plugin for MOD Duo
 * https://github.com/nickolas360/ampmod - a customizable amplifier plugin intended to be used with automation.
 * https://github.com/unclechu/lv2-stereo-mixer - for stereo-signal manipulation.
