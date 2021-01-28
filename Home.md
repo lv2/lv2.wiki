@@ -469,6 +469,7 @@ See also **KXStudio UI**
 
 ### OMK
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
+* [OMK xpress.lv2](https://gitlab.com/OpenMusicKontrollers/xpress.lv2) - Utility header for expression based LV2 plugins.
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
 
 # Libraries
