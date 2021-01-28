@@ -872,6 +872,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/jmage619/jmage-sampler - plays samples in SFZ or JMZ format, stored in memory.
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
 * [sfizz](https://github.com/sfztools/sfizz) - SFZ sampler.
+* [simsam](https://gitlab.com/edwillys/simsam) - A simple sampler LV2 plug-in based on SFZ files
 
 ## Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
