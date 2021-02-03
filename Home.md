@@ -430,6 +430,9 @@ Other projects:
 "it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Further extensions
+### Ingen
+* [http://drobilla.net/ns/ingen.html Ingen] - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
+
 ### Harrison Consoles
 #### Harrison Consoles Inline-Display
 * [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
