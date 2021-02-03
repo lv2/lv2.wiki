@@ -449,11 +449,11 @@ Other projects:
 ### Harrison Consoles
 #### Harrison Consoles Inline-Display
 * [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
-* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
+* [Ardour](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Carla](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Synthpod](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
 * [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
-* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [LSP Plugins](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 
 #### Harrison Consoles License-Report
 * [lv2license License-Report](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L113-L145) - Allow for commercial LV2 to report their licensing status.
@@ -481,9 +481,6 @@ Other projects:
 #### Canvas.lv2
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
   * https://github.com/OpenMusicKontrollers/synthpod/blob/master/canvas.lv2/canvas.lv2/canvas.h
-
-#### Mapper.lv2
-* [mapper.lv2](https://github.com/OpenMusicKontrollers/synthpod/tree/master/mapper.lv2) - Concurrent lock-free implementation of the LV2 URID extension
 
 #### Sandbox_ui.lv2
 * [sandbox_ui.lv2 at master · OpenMusicKontrollers/synthpod](https://github.com/OpenMusicKontrollers/synthpod/tree/master/sandbox_ui.lv2)
