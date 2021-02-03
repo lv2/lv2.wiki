@@ -458,21 +458,6 @@ Other projects:
 #### Ardour Plugin port/routing control
 * [lv2routing plugin port/routing control](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L184-L200) - This is a "feature" to simplify per port meta-data of http://lv2plug.in/ns/ext/port-groups/port-groups.html#source
 
-### MOD
-* **[MOD](http://moddevices.com/ns/mod)** - properties for describing MOD Devices related data.
-
-"This is a vocabulary for describing extra plugin data specific to MOD software and devices."
-
-#### MOD-UI
-In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it. 
-
-* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
-  * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
-
-The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
-
-* https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
-
 ### KXStudio
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-meta
@@ -492,7 +477,31 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 ### Open Music Kontrollers
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
 * [OMK xpress.lv2](https://gitlab.com/OpenMusicKontrollers/xpress.lv2) - Utility header for expression based LV2 plugins.
+
+#### Canvas.lv2
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
+  * https://github.com/OpenMusicKontrollers/synthpod/blob/master/canvas.lv2/canvas.lv2/canvas.h
+
+#### Mapper.lv2
+* [mapper.lv2](https://github.com/OpenMusicKontrollers/synthpod/tree/master/mapper.lv2) - Concurrent lock-free implementation of the LV2 URID extension
+
+#### Sandbox_ui.lv2
+* [sandbox_ui.lv2 at master · OpenMusicKontrollers/synthpod](https://github.com/OpenMusicKontrollers/synthpod/tree/master/sandbox_ui.lv2)
+
+### MOD
+* **[MOD](http://moddevices.com/ns/mod)** - properties for describing MOD Devices related data.
+
+"This is a vocabulary for describing extra plugin data specific to MOD software and devices."
+
+#### MOD-GUI
+* [MOD GUI](https://moddevices.github.io/mod-sdk/modgui/) - In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it.
+
+* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
+  * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
+
+The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
+
+* https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
 
 # Libraries
 ## C
