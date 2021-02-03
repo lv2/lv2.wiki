@@ -431,7 +431,7 @@ Other projects:
 
 ## Further extensions
 ### Ingen
-* [http://drobilla.net/ns/ingen.html Ingen] - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
+* [Ingen](http://drobilla.net/ns/ingen.html) - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
 
 ### Harrison Consoles
 #### Harrison Consoles Inline-Display
