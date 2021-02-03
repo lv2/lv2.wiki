@@ -462,13 +462,20 @@ Other projects:
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-external-ui.lv2
   * [sandbox_ui.lv2](https://github.com/OpenMusicKontrollers/synthpod/tree/master/sandbox_ui.lv2) - Synthpod
 
+#### KXStudio Control Input Port Change Request
+* [KXStudio LV2 Control Input Port Change Request](https://github.com/KXStudio/LV2-Extensions/tree/master/kx-control-input-port-change-request.lv2) - an LV2 Extension for allowing plugins to request changes on their own control input ports.
+
 #### KXStudio Programs
 * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-programs.lv2
 
+"the program stuff I should leave a note to not use" --falktx
+
 #### KXStudio Realtime-Safe Memory Pool
 * [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-rtmempool.lv2
+
+"rtmempool is something only ever used in zynadd, another dead project" --falktx
 
 ### Open Music Kontrollers
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
