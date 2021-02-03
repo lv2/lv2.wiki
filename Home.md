@@ -283,8 +283,9 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 ### Morph
 "nobody cares about Morph and it's not in a state that really belongs in the "recommended standard" list (sorry, flagrant abuse of power on my part there)" --[drobilla](https://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html)
 
-### MIDNAM 
+### MIDNAM
 * [LV2 + midnam](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-November/001696.html) (Robin Gareus, Nov 2016)
+  * [lv2midnam MIDI Naming](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L206-L249)
   * [gmsynth.lv2](https://github.com/x42/gmsynth.lv2/blob/master/src/midnam_lv2.h)
   * [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=changelog:drumgizmo-0.9.17#midnam_support_in_lv2)
   * [sfizz](https://github.com/sfztools/sfizz/search?q=midnam&unscoped_q=midnam) [[1](https://github.com/sfztools/sfizz/pull/78)]
@@ -395,28 +396,6 @@ Other projects:
 ### Drag & drop
 * https://github.com/lv2/suil/pull/12
 
-### Inline display
-Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
-
-* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
-* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
-* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-
-### KXStudio UI
-* [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
-  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-external-ui.lv2
-
-In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it. 
-
-* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
-  * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
-
-The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
-
-* https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
-
 ### Testing
 * https://github.com/x42/system_under_test.lv2 - Empty LV2 template to test processing 
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
@@ -451,23 +430,63 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 "it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Further extensions
+### Harrison Consoles
+#### Harrison Consoles Inline-Display
+* [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
+* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
+* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
+* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+
+#### Harrison Consoles License-Report
+* [lv2license License-Report](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L113-L145) - Allow for commercial LV2 to report their licensing status.
+
+### Ardour
+#### Ardour MIDI Bank/Patch Notifications
+* [lv2bankpatch MIDI Bank/Patch Notifications](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L255-L277) - LV2 extension to allow a synth to inform a host about the current used MIDI bank/program.
+
+#### Ardour Self-Automation
+* [lv2automate Self-Automation](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L82-L107) - Support for plugins to write automation data via Atom Events
+
+#### Ardour Plugin-provided bypass
+* [Plugin-provided bypass](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L151-L171) - A port with the designation "processing#enable" must control a plugin's internal bypass mode.
+
+#### Ardour Plugin port/routing control
+* [lv2routing plugin port/routing control](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L184-L200) - This is a "feature" to simplify per port meta-data of http://lv2plug.in/ns/ext/port-groups/port-groups.html#source
+
 ### MOD
 * **[MOD](http://moddevices.com/ns/mod)** - properties for describing MOD Devices related data.
 
 "This is a vocabulary for describing extra plugin data specific to MOD software and devices."
 
+#### MOD-UI
+In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it. 
+
+* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
+  * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
+
+The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
+
+* https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
 
 ### KXStudio
-See also **KXStudio UI**
-
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-meta
+
+#### KXStudio External UI
+* [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
+  * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-external-ui.lv2
+
+#### KXStudio Programs
 * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-programs.lv2
+
+#### KXStudio Realtime-Safe Memory Pool
 * [KXStudio Realtime-Safe Memory Pool](https://kx.studio/ns/lv2ext/rtmempool) -  LV2 realtime safe memory pool extension definition.
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-rtmempool.lv2
 
-### OMK
+### Open Music Kontrollers
 * [OMK espressivo.lv2](https://gitlab.com/OpenMusicKontrollers/espressivo.lv2) - LV2 plugin bundle to handle expressive events.
 * [OMK xpress.lv2](https://gitlab.com/OpenMusicKontrollers/xpress.lv2) - Utility header for expression based LV2 plugins.
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
