@@ -485,8 +485,7 @@ Other projects:
 
 #### MOD-GUI
 * [MOD GUI](https://moddevices.github.io/mod-sdk/modgui/) - In MOD Devices, every plugin has a real pedal like representation in a web based environment, with several plugins in a pedalboard. For this, each plugin must have its html code that allows the browser to properly render it.
-
-* [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
+  * [mod-sdk](https://github.com/moddevices/mod-sdk) - SDK to implement the MOD gui interface
   * [MOD SDK - MOD Wiki](https://wiki.moddevices.com/wiki/MOD_SDK)
 
 The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical User Interface extension using a template wizard to easily create a plugin GUI without the need to write any line of code, test the plugins and deploy them into a MOD device.
