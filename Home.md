@@ -448,11 +448,7 @@ Other projects:
 
 #### Harrison Consoles Inline-Display
 * [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
-* [Ardour](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Carla](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Synthpod](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
-* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
-* [LSP Plugins](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+  * Code: [Ardour](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay), [Carla](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay), [Synthpod](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar), [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23), [LSP Plugins](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
 
 #### Harrison Consoles License-Report
 * [lv2license License-Report](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L113-L145) - Allow for commercial LV2 to report their licensing status.
