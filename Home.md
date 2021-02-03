@@ -433,18 +433,6 @@ Other projects:
 ### Ingen
 * [Ingen](http://drobilla.net/ns/ingen.html) - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
 
-### Harrison Consoles
-#### Harrison Consoles Inline-Display
-* [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
-* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-* [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
-* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
-* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
-
-#### Harrison Consoles License-Report
-* [lv2license License-Report](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L113-L145) - Allow for commercial LV2 to report their licensing status.
-
 ### Ardour
 #### Ardour MIDI Bank/Patch Notifications
 * [lv2bankpatch MIDI Bank/Patch Notifications](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L255-L277) - LV2 extension to allow a synth to inform a host about the current used MIDI bank/program.
@@ -457,6 +445,18 @@ Other projects:
 
 #### Ardour Plugin port/routing control
 * [lv2routing plugin port/routing control](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L184-L200) - This is a "feature" to simplify per port meta-data of http://lv2plug.in/ns/ext/port-groups/port-groups.html#source
+
+### Harrison Consoles
+#### Harrison Consoles Inline-Display
+* [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
+* [Ardour inlinedisplay](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Carla inlinedisplay](https://github.com/falkTX/Carla/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+* [Synthpod inlinedisplay](https://gitlab.com/search?utf8=%E2%9C%93&search=inlinedisplay&group_id=&project_id=2772199&search_code=true&repository_ref=master&nav_source=navbar)
+* [x42/robtk](https://github.com/x42/robtk/blob/master/lv2_rgext.h#L23)
+* [LSP Plugins inlinedisplay](https://github.com/sadko4u/lsp-plugins/search?q=inlinedisplay&unscoped_q=inlinedisplay)
+
+#### Harrison Consoles License-Report
+* [lv2license License-Report](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L113-L145) - Allow for commercial LV2 to report their licensing status.
 
 ### KXStudio
 * [KXStudio LV2 Namespace](https://kx.studio/ns/lv2ext) - [lv2_kxstudio_properties.h](https://github.com/DISTRHO/DPF/blob/master/distrho/src/lv2/lv2_kxstudio_properties.h)
