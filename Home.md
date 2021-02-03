@@ -433,7 +433,7 @@ Other projects:
 ### Ingen
 * [Ingen](http://drobilla.net/ns/ingen.html) - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
 
-### Ardour
+### Ardour / Harrison Consoles
 #### Ardour MIDI Bank/Patch Notifications
 * [lv2bankpatch MIDI Bank/Patch Notifications](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L255-L277) - LV2 extension to allow a synth to inform a host about the current used MIDI bank/program.
 
@@ -446,7 +446,6 @@ Other projects:
 #### Ardour Plugin port/routing control
 * [lv2routing plugin port/routing control](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L184-L200) - This is a "feature" to simplify per port meta-data of http://lv2plug.in/ns/ext/port-groups/port-groups.html#source
 
-### Harrison Consoles
 #### Harrison Consoles Inline-Display
 * [lv2inlinedisplay Inline-Display](https://github.com/Ardour/ardour/blob/master/libs/ardour/ardour/lv2_extensions.h#L22-L76) - Support for displaying a miniaturized generic view directly in the host's GUI. Requires the use of Instance Access.
 * [Ardour](https://github.com/Ardour/ardour/search?q=inlinedisplay&unscoped_q=inlinedisplay)
@@ -465,6 +464,7 @@ Other projects:
 #### KXStudio External UI
 * [KXStudio External UI](https://kx.studio/ns/lv2ext/external-ui) - subclass of http://lv2plug.in/ns/extensions/ui/#UI just like http://lv2plug.in/ns/extensions/ui/#GtkUI is. It defines LV2UI_Widget pointer/handle as a pointer to LV2_External_UI_Widget
   * https://github.com/KXStudio/LV2-Extensions/tree/master/kx-external-ui.lv2
+  * [sandbox_ui.lv2](https://github.com/OpenMusicKontrollers/synthpod/tree/master/sandbox_ui.lv2) - Synthpod
 
 #### KXStudio Programs
 * [KXStudio Programs](https://kx.studio/ns/lv2ext/programs) - allows a host to access plugin-side midi-mapped programs (ala DSSI style, but for LV2). It is not the same as LV2 Presets, which defines host-side presets where the plugin has no control or role whatsoever.
@@ -481,9 +481,6 @@ Other projects:
 #### Canvas.lv2
 * [OMK canvas.lv2](https://git.open-music-kontrollers.ch/lv2/canvas.lv2/about/) - LV2 canvas extension.
   * https://github.com/OpenMusicKontrollers/synthpod/blob/master/canvas.lv2/canvas.lv2/canvas.h
-
-#### Sandbox_ui.lv2
-* [sandbox_ui.lv2 at master · OpenMusicKontrollers/synthpod](https://github.com/OpenMusicKontrollers/synthpod/tree/master/sandbox_ui.lv2)
 
 ### MOD
 * **[MOD](http://moddevices.com/ns/mod)** - properties for describing MOD Devices related data.
