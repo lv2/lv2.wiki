@@ -975,7 +975,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 ## Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
 * https://github.com/tdufret/jamRecord.lv2 - jam session recorder to only keep on file the last x minutes of a jam.
-* https://github.com/nickolas360/freeze - for freezing tracks in a digital audio workstation—that is, temporarily rendering a track as audio to reduce CPU/DSP load.
+* https://github.com/taylordotfish/freeze - for freezing tracks in a digital audio workstation—that is, temporarily rendering a track as audio to reduce CPU/DSP load.
 * https://github.com/onkelDead/tascam.lv2 - LV2 plugin to control Tascam US-16x08 interface via cutsom alsa driver
 
 ## Processing & FX
@@ -1043,6 +1043,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [kushview/roboverb](https://github.com/kushview/roboverb) - Interstellar Reverb.
 * https://auburnsounds.com/products/Panagement.html - Binaural Realistic Reverb
 * [linuxmao-org/fogpad](https://github.com/linuxmao-org/fogpad) - reflections can be frozen, filtered, pitch shifted and ultimately disintegrated
+* https://github.com/ipatix/lv2-psx-reverb -  Emulate the PSX sound in your music software.
 * [Anchakor/ir.lv2](https://github.com/Anchakor/ir.lv2)  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 * [x42 Zeroconvo.lv2](http://x42-plugins.com/x42/x42-zconvolver) - two variants: zero configuration options (IRs are only available via presets), zero latency and user-loadable IRs with gain controls.
