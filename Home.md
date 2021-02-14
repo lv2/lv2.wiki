@@ -922,7 +922,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [QMidiArp](http://qmidiarp.sourceforge.net/qmidiarp_doc_en.html) - A MIDI Arpeggiator, Step Sequencer and Controller LFO
 * https://github.com/moddevices/mod-arpeggiator-lv2 - an LV2 arpeggiator from BramGiesen of MOD Devices
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
-* https://github.com/nickolas360/midislide - allows you to use slide notes with plugins that accept MIDI input.
+* https://github.com/taylordotfish/midislide - allows you to use slide notes with plugins that accept MIDI input.
 * https://github.com/Volcomix/guitarswitch - enable Guitar articulations on Midi notes.
 
 ## Sequencer
@@ -946,7 +946,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/moddevices/mod-volume-lv2 - mono and stereo signal volume plugins.
 * https://github.com/moddevices/mod-audio-mixer-lv2 - 4 channel mixer plugin in mono and stereo 
 * https://github.com/MrBollie/bolliefader.lv2 - Stereo Fader Plugin for MOD Duo
-* https://github.com/nickolas360/ampmod - a customizable amplifier plugin intended to be used with automation.
+* https://github.com/taylordotfish/ampmod - a customizable amplifier plugin intended to be used with automation.
 * https://github.com/unclechu/lv2-stereo-mixer - for stereo-signal manipulation.
 * https://github.com/johnflynnjohnflynn/BalanceGain - Stepped gain audio plugin for Balance Mastering.
 * https://github.com/johnflynnjohnflynn/BalanceWidth - Stepped stereo width plugin for Balance Mastering.
@@ -983,7 +983,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * https://github.com/badosu/simple_filter.lv2 - 2nd order Butterworth Filter. C.
 * https://github.com/nilninull/bs2b-lv2 - Bauer stereophonic-to-binaural DSP library.
 * https://github.com/pdesaulniers/wolf-shaper - waveshaper plugin w/ spline-based graph editor.	
-* https://github.com/nickolas360/waveshaper - powerful LV2 waveshaper plugin.
+* https://github.com/taylordotfish/waveshaper - powerful LV2 waveshaper plugin.
 * https://github.com/johannes-mueller/envolvigo - transient designer plugin in LV2 format, made with rust-lv2.
 * https://github.com/sjaehn/BShapr - beat / envelope shaper.
 * https://github.com/sjaehn/BSlizr - sequenced audio slicing ("step sequencer effect").
