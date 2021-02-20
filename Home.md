@@ -788,13 +788,16 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [BLOP-LV2](http://drobilla.net/software/blop-lv2) - port of the BLOP LADSPA plugins by Mike Rawes.
 * [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
 * [BramGiesen/cv-lfo-blender-lv2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
+https://github.com/moddevices/mod-cv-plugins
+* [BramGiesen/audio-to-cv-pitch-lv2](https://github.com/BramGiesen/audio-to-cv-pitch-lv2) - converts audio to CV pitch (1 volt per Octave)
+* [moddevices/mod-cv-plugins](https://github.com/moddevices/mod-cv-plugins)
 * [ZLFO](https://git.zrythm.org/cgit/zplugins/tree/plugins/lfo) - fully featured LFO for CV-based automation
 * [Uhhyou LV2 CVPort Plugins](https://github.com/ryukau/LV2Plugins/tree/master/lv2cvport)
 * [omins.lv2](http://git.drobilla.net/cgit.cgi/omins.lv2.git/about) - collection of plugins aimed at modular synthesizers.
 * [The Infamous Envelope Follower](http://ssj71.github.io/infamousPlugins/plugs.html#envfollower) - audio to MIDI or CV.
 * [linuxmao-org/vcf-lv2](https://github.com/linuxmao-org/vcf-lv2) - port of Matthias Nagorni's VCF plugins.
 * [x42/controlfilter.lv2](https://github.com/x42/controlfilter.lv2) - LV2 Control Port Parameter Filters - modular synth blocks
-* [Tunefish](https://github.com/lv2-porting-project/tunefish) - LV2 port of Tunefish virtual analog synthesizer 
+* [polyeffects/cv_to_cc.lv2](https://github.com/polyeffects/cv_to_cc.lv2)
 
 ### Subtractive
 * [synthv1](https://synthv1.sourceforge.io/) - old-school 4-oscillator subtractive polyphonic synthesizer with stereo fx.
@@ -849,6 +852,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [kneitinger/syncrose](https://github.com/kneitinger/syncrose)
 
 ### Various / to sort
+* [Tunefish](https://github.com/lv2-porting-project/tunefish) - LV2 port of Tunefish virtual analog synthesizer 
 * [jeremysalwen/So-synth-LV2](https://github.com/jeremysalwen/So-synth-LV2) - ports of 50m30n3's synthesizers.
 * [linuxmao-org/Minicomputer](https://github.com/linuxmao-org/Minicomputer) - makes experimental electronic sounds for industrial, glitch and IDM.
 * [falkTX/Paraphrasis](https://github.com/falkTX/Paraphrasis) - spectral modelling synthesizer.
@@ -1043,7 +1047,7 @@ See the [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) thre
 * [kushview/roboverb](https://github.com/kushview/roboverb) - Interstellar Reverb.
 * https://auburnsounds.com/products/Panagement.html - Binaural Realistic Reverb
 * [linuxmao-org/fogpad](https://github.com/linuxmao-org/fogpad) - reflections can be frozen, filtered, pitch shifted and ultimately disintegrated
-* https://github.com/ipatix/lv2-psx-reverb -  Emulate the PSX sound in your music software.
+* https://github.com/ipatix/lv2-psx-reverb - Emulate the PSX sound in your music software.
 * [Anchakor/ir.lv2](https://github.com/Anchakor/ir.lv2)  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 * [x42 Zeroconvo.lv2](http://x42-plugins.com/x42/x42-zconvolver) - two variants: zero configuration options (IRs are only available via presets), zero latency and user-loadable IRs with gain controls.
