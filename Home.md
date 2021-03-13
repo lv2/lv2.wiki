@@ -1024,6 +1024,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
 * [Auburn Sounds Couture](https://www.auburnsounds.com/products/Couture.html) - Transient Designer
 * [mzuther/Squeezer](https://github.com/mzuther/Squeezer) - Flexible general-purpose compressor with a touch of citrus
+* https://github.com/VeJa-Plugins/Compressor - A simple up / downwards compressor 
 
 ## Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
