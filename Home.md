@@ -704,6 +704,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * [vlc-lv2](https://github.com/x42/vlc-lv2) - LV2 Audio Plugin Host for VLC.
 * [Cinelerra GG Infinity](https://www.cinelerra-gg.org)
 * [Liquidsoap](https://github.com/savonet/liquidsoap/issues/245) - a swiss-army knife for multimedia streaming.
+* [obs-lv2](https://github.com/ivyl/obs-lv2) - LV2 host for OBS Studio (alpha).
 
 ## Windows
 Windows hosts include Ardour, Mixbus, Carla and Ingen (no-precompiled binary). Possibly Audacity.
