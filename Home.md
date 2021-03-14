@@ -853,7 +853,8 @@ https://github.com/moddevices/mod-cv-plugins
 * [kneitinger/syncrose](https://github.com/kneitinger/syncrose)
 
 ### Various / to sort
-* [Tunefish](https://github.com/lv2-porting-project/tunefish) - LV2 port of Tunefish virtual analog synthesizer 
+* [Tunefish](https://github.com/lv2-porting-project/tunefish) - LV2 port of Tunefish virtual analog synthesizer
+* [Synth2](https://github.com/klknn/synth2) -virtual-analog synth reproducing synth1 in D.
 * [jeremysalwen/So-synth-LV2](https://github.com/jeremysalwen/So-synth-LV2) - ports of 50m30n3's synthesizers.
 * [linuxmao-org/Minicomputer](https://github.com/linuxmao-org/Minicomputer) - makes experimental electronic sounds for industrial, glitch and IDM.
 * [falkTX/Paraphrasis](https://github.com/falkTX/Paraphrasis) - spectral modelling synthesizer.
