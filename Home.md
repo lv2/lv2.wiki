@@ -1037,6 +1037,7 @@ https://github.com/moddevices/mod-cv-plugins
 
 ## Gate
 * [abGate](https://abgate.sourceforge.io/) - LV2 noise gate plugin
+* [VeJa Noise-Gate](https://github.com/VeJa-Plugins/Noise-Gate) - simple noisegate
 
 ## Denoise
 * https://github.com/lucianodato/noise-repellent - broadband noise reduction.
