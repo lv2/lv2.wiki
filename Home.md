@@ -537,6 +537,9 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/agraef/pure-lang/tree/master/pure-lv2 - generic LV2 plugin wrapper for Pure.
   * [pure-lv2 — Pure Language and Library Documentation](https://agraef.github.io/pure-docs/pure-lv2.html#)
 
+## Zig
+* https://github.com/ziglibs/zig-lv2 - A toolkit for LV2 plugin authors written in Zig.
+
 # Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
   * [Let's make some plugins!](https://media.ccc.de/v/minilac16-ltsmakesomeplugins) - video of LAC 2016 talk by falkTX.
