@@ -935,6 +935,7 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/johanberntsson/simple-arpeggiator-lv2
 * https://github.com/taylordotfish/midislide - allows you to use slide notes with plugins that accept MIDI input.
 * https://github.com/Volcomix/guitarswitch - enable Guitar articulations on Midi notes.
+* https://github.com/brummer10/XKeyboard.lv2 -  simple LV2 MIDI keyboard
 
 ## Sequencer
 * [x42 stepseq.lv2](http://x42-plugins.com/x42/x42-stepseq-8x8) - simple step sequencer for moddevices.com.
