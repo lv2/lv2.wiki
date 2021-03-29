@@ -973,6 +973,7 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/kronihias/ambix - cross-platform Ambisonic plug-ins.
 * https://github.com/nettings/sm.lv2 - A simple speaker management LV2 plugin with global master volume and per-channel trim, delay, and low-shelf.
 * https://gitlab.com/OpenMusicKontrollers/monitors.lv2
+* https://github.com/brummer10/XMixer.lv2 -  A simple 4 in 1 Mixer
 
 ## Metering & visuals
 * [K-Meter](http://www.mzuther.de/en/software/kmeter) - implementation of a K-System meter according to Bob Katz’ specifications., supports mono, stereo and 5.1 surround sound signals, average reads either RMS or ITU BS.1770-1 levels.
@@ -983,6 +984,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum) - real-time 2D spectrogram plugin (LV2, VST and JACK).
 * [DISTRHO glBars](https://github.com/DISTRHO/glBars) - an OpenGL bars visualization plugin.
 * [DISTRHO ProM](https://github.com/DISTRHO/ProM/) - LV2 plugin of [ProjectM](https://github.com/projectM-visualizer/projectm)
+* https://github.com/brummer10/XWaveView.lv2 - simple scope LV2 plugin
 
 ## Recording
 * https://github.com/brummer10/screcord.lv2 - a capture plugin.
