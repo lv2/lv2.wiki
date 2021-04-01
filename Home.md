@@ -873,6 +873,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [The Newtonator](http://newtonator.sourceforge.net/)
 * https://github.com/switryk/punk-console.lv2 - Atari Punk Console LV2 plugin
 * [linuxmao-org/EVALUA](https://github.com/linuxmao-org/EVALUA) - based on evaluation of math expressions, similar to the one-liner generative music C programs.
+* https://github.com/riban-bw/lv2 - selection of LV2 plugins for Zynthian (and other LV2 hosts).
 * [Auburn Sounds](https://www.auburnsounds.com)	- commercial
 * [Cut Through Recordings](https://www.cutthroughrecordings.com/store) - commercial
 
