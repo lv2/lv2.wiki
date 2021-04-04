@@ -1065,6 +1065,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 * [x42 Zeroconvo.lv2](http://x42-plugins.com/x42/x42-zconvolver) - two variants: zero configuration options (IRs are only available via presets), zero latency and user-loadable IRs with gain controls.
 * [polyeffects/polyconvo.lv2](https://github.com/polyeffects/polyconvo.lv2) - zeroconvolv2 to allow patch file setting and gain control
+* https://github.com/Dougal-s/Aether - An algorithmic reverb LV2 based on Cloudseed 
 
 ## Delay
 * [MrBollie/bolliedelay.lv2](https://github.com/MrBollie/bolliedelay.lv2)
