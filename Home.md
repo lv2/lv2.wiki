@@ -1054,18 +1054,20 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/werman/noise-suppression-for-voice - based on Xiph's RNNoise
 * https://github.com/brummer10/GxDenoiser2.lv2 - cascaded moving average filter to suppress input noise on the MOD DUO
 
-## Reverb & convolution
+## Reverb
 * https://github.com/michaelwillis/dragonfly-reverb - a concert hall reverb and a room reverb.
 * [DISTRHO/MVerb](https://github.com/DISTRHO/MVerb)
 * [kushview/roboverb](https://github.com/kushview/roboverb) - Interstellar Reverb.
-* https://auburnsounds.com/products/Panagement.html - Binaural Realistic Reverb
+* [Panagement](https://auburnsounds.com/products/Panagement.html) - Binaural Realistic Reverb
 * [linuxmao-org/fogpad](https://github.com/linuxmao-org/fogpad) - reflections can be frozen, filtered, pitch shifted and ultimately disintegrated
 * https://github.com/ipatix/lv2-psx-reverb - Emulate the PSX sound in your music software.
+* https://github.com/Dougal-s/Aether - An algorithmic reverb LV2 based on Cloudseed
+
+## Convolution
 * [Anchakor/ir.lv2](https://github.com/Anchakor/ir.lv2)  - impulse response (convolution) plugin (for reverb and cabinet simulation).
 * [x42 Convo.lv2](http://x42-plugins.com/x42/x42-convolver) - no frills zero latency convolution engine.
 * [x42 Zeroconvo.lv2](http://x42-plugins.com/x42/x42-zconvolver) - two variants: zero configuration options (IRs are only available via presets), zero latency and user-loadable IRs with gain controls.
 * [polyeffects/polyconvo.lv2](https://github.com/polyeffects/polyconvo.lv2) - zeroconvolv2 to allow patch file setting and gain control
-* https://github.com/Dougal-s/Aether - An algorithmic reverb LV2 based on Cloudseed 
 
 ## Delay
 * [MrBollie/bolliedelay.lv2](https://github.com/MrBollie/bolliedelay.lv2)
