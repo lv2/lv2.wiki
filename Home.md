@@ -14,6 +14,8 @@
 
 This is page is a WIP overview of the LV2 standards, bundles and tools available. If you have some information or a link worth listing, or something is in the wrong section, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
 
+GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](https://github.com/topics/lv2-plugin), [lv2-plugins](https://github.com/topics/lv2-plugins), [lv2-host](https://github.com/topics/lv2-host)
+
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad (libre/Linux audio developers), #lau (users), #jack, #opensourcemusicians on Freenode ([webchat](https://webchat.freenode.net/))
