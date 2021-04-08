@@ -1028,15 +1028,16 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/VeJa-Plugins/Cabinet-Simulator
 * https://github.com/VeJa-Plugins/Bass-Cabinets
 * https://github.com/VeJa-Plugins/Marshall-1960 - with selectable microphones, distance towards the speaker and axis angle
-* https://github.com/moddevices/mod-cabsim-IR-loader - Cabsim that can load Impulse Responses
+* https://github.com/moddevices/mod-cabsim-IR-loader - cabsim that can load Impulse Responses
 
 ## Compression etc.
 * [x42 Compressor](http://x42-plugins.com/x42/x42-compressor) - dynamic audio range compressor inspired by Adriaensen's zita-dc1.
 * [x42 Digital Peak Limiter](http://x42-plugins.com/x42/x42-limiter) - look-ahead digital peak limiter based on Fons Adriaensen's DPL-1.
 * [Molot](https://sourceforge.net/projects/molot/) - port of the Molot Lite compressor. 
 * [Auburn Sounds Couture](https://www.auburnsounds.com/products/Couture.html) - Transient Designer
-* [mzuther/Squeezer](https://github.com/mzuther/Squeezer) - Flexible general-purpose compressor with a touch of citrus
-* https://github.com/VeJa-Plugins/Compressor - A simple up / downwards compressor 
+* [mzuther/Squeezer](https://github.com/mzuther/Squeezer) - flexible general-purpose compressor with a touch of citrus
+* https://github.com/VeJa-Plugins/Compressor - simple up / downwards compressor 
+* https://github.com/youxkei/jimtel - limiter plugin written in Rust
 
 ## Equalisation
 * [x42 Equalizer](http://x42-plugins.com/x42/x42-eq) - x42-eq (aka fil4.lv2)
