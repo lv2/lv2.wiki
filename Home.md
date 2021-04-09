@@ -112,7 +112,14 @@ In the example below, first the shortcut/namespace prefixes for the lv2, [doap](
 
 The rest of the file describes the plugin's input and output ports. The plugin only above has one single port with the name Output, the symbol output, the index 0 and the types lv2:AudioPort and lv2:OutputPort. Every port must have all these properties, with the rest of the file describing the plugin's input and output ports. Every port symbol must be unique and a valid C identifier, and the indices must start at 0 and be contiguous - you can't have a port with index 4 unless you also have ports with indices 3, 2, 1 and 0. The indices will be used in the shared library to identify the ports.
 
-If the manifest.ttl file contain a lot of data this can be very slow. So instead, we can just have the bare minimum in manifest.ttl - the triple `<http://ll-plugins.nongnu.org/lv2/lv2pftci/stereopanner> a lv2:Plugin`, so the host knows that this bundle contains that plugin, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
+If the manifest.ttl file contains a lot of data this can hard to manage; instead we can just have the bare minimum in manifest.ttl, so the host knows that this bundle contains that plugin, what the binary is, and a reference to another RDF file that the host can load if it wants to know more about that plugin.
+
+```
+<http://example.org/lv2/wikipediaexample/silence>
+    a lv2:Plugin ;
+    lv2:binary <silence.so> ;
+    rdfs:seeAlso <silence.ttl> .
+```
 
 ### Translation
 Turtle has a syntax for translating values, an example of which can be seen in the 
