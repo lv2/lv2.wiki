@@ -686,8 +686,9 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
   * [LAC 2018: Carla Plugin Host Feature overview and workflows](https://media.ccc.de/v/lac2018-24-carla_plugin_host_feature_overview_and_workflows) - video of talk by Filipe Coelho.
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod) - fills the gap between textual (e.g. SuperCollider) and visual flow (e.g. Pure Data) paradigms, for live performances or general audio and event filtering, runs stand-alone or as a plugin, allows non-linear patching where only strictly linear connections are supported (e.g. as in most DAWs).
   * [Using Synthpod to build a Morse Code Practice Oscillator](https://youtu.be/T32_0cEBKts?t=53) - short demo.
-* [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD
-  * [mod-app](https://github.com/moddevices/mod-app) - MOD desktop application
+* [mod-ui](https://github.com/moddevices/mod-ui) - Web-based interface for the MOD.
+  * [mod-app](https://github.com/moddevices/mod-app) - MOD desktop application.
+  * [mod-live-usb](https://github.com/moddevices/mod-live-usb) - MOD platform as bootable Live-USB image.
 * [Element](https://kushview.net/element/) - modular plugin host with graph and mixer.
   * [Element turorials](https://www.youtube.com/playlist?list=PLc_ONeemluXuMohWTQ1YLYkTj2PVn8G_S) - video playlist.
 * [Guitarix](http://guitarix.org/) - a virtual guitar amplifier for Linux running on Jack Audio Connection Kit. It is free as in speech and free as in beer.
