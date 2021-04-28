@@ -953,6 +953,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [BSEQuencer](https://github.com/sjaehn/BSEQuencer) - multi channel MIDI step sequencer.
 * [MOD Phrase-Sequencer.lv2 / Step-Sequencer.lv2](https://github.com/moddevices/mod-midi-sequencers)
 * https://github.com/x42/midigen.lv2 - LV2 MIDI Test Sequence Generator.
+* https://github.com/paulfd/batteur - backing drum machine that can be controlled using a single switch
 
 ## Volume & mixers
 * https://github.com/x42/xfade.lv2 - stereo cross-fading 2 x 2 input channels to 2 output channels.
