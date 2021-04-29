@@ -378,6 +378,7 @@ Related to plugins:
 * https://github.com/sadko4u/lsp-tk-lib - Graphical toolkit library used by Linux Studio Plugins Project.
 * https://github.com/hecrj/iced - A cross-platform GUI library for Rust, inspired by Elm
   * https://github.com/BillyDM/iced_audio - An extension to the Iced GUI library with useful widgets for audio applications 
+* https://github.com/steinbergmedia/vstgui - used in [sfizz](https://github.com/sfztools/sfizz/search?q=vstgui)
 
 Other projects:
 * https://github.com/Immediate-Mode-UI/Nuklear - a minimal-state, immediate-mode graphical user interface toolkit written in ANSI C and licensed under public domain.
