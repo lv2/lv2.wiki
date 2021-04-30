@@ -12,7 +12,7 @@
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
 
-This is page is a WIP overview of the LV2 standards, bundles and tools available. If you have some information or a link worth listing, or something is in the wrong section, please do make a change. For convenience, check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
+This is page is a WIP overview of the LV2 standards, bundles and tools available. If you have some information to list, or something is incorrect, please do make a change. Check out the [GitHub ToC UserScript](https://github.com/Mottie/GitHub-userscripts/blob/master/github-toc.user.js) to auto-generate a menu.
 
 GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](https://github.com/topics/lv2-plugin), [lv2-plugins](https://github.com/topics/lv2-plugins), [lv2-host](https://github.com/topics/lv2-host)
 
@@ -565,9 +565,9 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
   * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
   * https://github.com/lucianoiam/dpf-webview - rough code for embedding a CEF web view in a DPF plugin.
 * JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
-  * [DPF JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated to into two .cpp Wrapper and Wrapper_Exporter files
+  * [DISTRHO JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated into two .cpp Wrapper and Wrapper_Exporter files.
     * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/libs/juce-current/source/modules/juce_audio_plugin_client/LV2
-  * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, using the previous "single file" version 
+  * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE) - with system-wide LV2 path includes, [patch](https://linuxmusicians.com/viewtopic.php?p=112936#p112936) against deadlock, using the original single file style 
     * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat, pre alpha.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
