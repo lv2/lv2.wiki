@@ -677,6 +677,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * [ecasound](https://ecasound.seul.org/ecasound/Documentation/examples.html#lv2) - a software package designed for multitrack audio processing.
 * [GStreamer](https://gstreamer.freedesktop.org/) - multimedia framework
   * https://github.com/wwmm/pulseeffects
+* https://github.com/elk-audio/sushi - headless plugin host for ELK Audio OS.
 
 ## Graph & rack routing
 * [Ingen](http://drobilla.net/software/ingen) - a modular graph based audio processing system for JACK and LV2 based systems.
