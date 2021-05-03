@@ -475,7 +475,6 @@ Other projects:
 "it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Further extensions
-The core specification is 
 Usually if something is really interesting it ends up becoming official. That was the case with for example `lv2:enabled`, a designation we can place on control ports so the plugin can know it is under "bypass" mode, and more lately, properties were added for UIs; background color, foreground color and scale factor. A few hosts already had support for these before it became an [official spec](https://github.com/lv2/lv2/commit/ef7231b465b5b3bf24b6d4d437af460ef5910099).
 
 Further extensions have been implemented by one or more hosts.
