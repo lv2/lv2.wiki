@@ -925,6 +925,7 @@ https://github.com/moddevices/mod-cv-plugins
 * [x42 ALV Drumkits](http://x42-plugins.com/x42/x42-avldrums) - drum sample player plugin dedicated to Glen MacArthur's AVLdrums.
 * [sfizz](https://github.com/sfztools/sfizz) - SFZ sampler.
 * [simsam](https://gitlab.com/edwillys/simsam) - A simple sampler LV2 plug-in based on SFZ files
+* https://github.com/atsushieno/aqua - experimental sfz ARIA extensions converter to HTML and LV2 UI implementation
 
 ## Looping
 * https://github.com/ssj71/loopor - Looper plugin specifically for the Mod Duo pedal board.
