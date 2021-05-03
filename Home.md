@@ -181,11 +181,7 @@ Control data at audio rate.
 
 * [LinuxMusicians.com: On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - forum post regarding the CV port type etc.
 
-N.b. The AMS LV2 modules use between 0 and 1 and -1 and 1. The MOD Devices LV2 modules use a range from up to 10 and down to -10.
-
-The [MOD Devices vocabulary](http://moddevices.com/ns/mod/#CVPort) notes it's requirements: "Ports with the type mod:CVPort MUST define their minimum and maximum values. and those need to be within the possible 3 cases: - Unipolar mode (minimum: -10, maximum: 0), Bipolar mode (minimum: -5, maximum: +5), + Unipolar mode (minimum: 0, maximum: +10).
-
-A unit can also be noted for hosts to optionally display or calculate with.
+A [unit](http://lv2plug.in/ns/extensions/units#Unit) can also be noted for hosts to optionally display or calculate with.
 
 ```
   lv2:port [
@@ -198,6 +194,10 @@ A unit can also be noted for hosts to optionally display or calculate with.
     units:unit   units:hz
   ].
 ```
+
+N.b. The older AMS LV2 modules use a float between 0 and 1 and -1 and 1. The newer MOD Devices LV2 modules use a float in a range from 10 down to -10 (to represent Eurorack voltage).
+
+The [MOD Devices vocabulary](http://moddevices.com/ns/mod/#CVPort) notes it's requirements: "Ports with the type mod:CVPort MUST define their minimum and maximum values. and those need to be within the possible 3 cases: - Unipolar mode (minimum: -10, maximum: 0), Bipolar mode (minimum: -5, maximum: +5), + Unipolar mode (minimum: 0, maximum: +10).
 
 * [lv2_core::port::CV - Rust](https://docs.rs/lv2-core/3.0.0/lv2_core/port/struct.CV.html)
 
