@@ -181,7 +181,7 @@ Control data at audio rate.
 
 * [LinuxMusicians.com: On JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - forum post regarding the CV port type etc.
 
-A [unit](http://lv2plug.in/ns/extensions/units#Unit) can also be noted for hosts to optionally display or calculate with.
+A [unit](http://lv2plug.in/ns/extensions/units#unit) can also be noted for hosts to optionally display or calculate with.
 
 ```
   lv2:port [
@@ -195,7 +195,7 @@ A [unit](http://lv2plug.in/ns/extensions/units#Unit) can also be noted for hosts
   ].
 ```
 
-N.b. The older AMS LV2 modules use a float between 0 and 1 and -1 and 1. The newer MOD Devices LV2 modules use a float in a range from 10 down to -10 (to represent Eurorack voltage).
+N.b. the older AMS LV2 modules use a float between 0 and 1 and -1 and 1, and the newer MOD Devices LV2 modules use a float in a range from 10 down to -10 (to represent Eurorack voltage).
 
 The [MOD Devices vocabulary](http://moddevices.com/ns/mod/#CVPort) notes it's requirements: "Ports with the type mod:CVPort MUST define their minimum and maximum values. and those need to be within the possible 3 cases: - Unipolar mode (minimum: -10, maximum: 0), Bipolar mode (minimum: -5, maximum: +5), + Unipolar mode (minimum: 0, maximum: +10).
 
@@ -260,6 +260,33 @@ Tools and guides:
 * [LV2 forge and Tempo syncronization](http://mountainbikesandtrombones.blogspot.com/2014/01/lv2-forge-and-tempo-syncronization-or.html)
 
 ####  MIDI
+MIDI is done with the atom extension coupled with just MIDI raw bytes, the same way you use { 0x90, 64, 100 } etc.
+
+The [midigate](https://github.com/lv2/lv2/blob/master/plugins/eg-midigate.lv2/midigate.c) plugin can be useful as a reference.
+
+In particular:
+1. you add in a port as "atom sequence" (which is basically a buffered sequence of atoms, 64bit aligned):
+
+    const LV2_Atom_Sequence* control;
+
+2. you parse through the atom events during run/process, and handle those that have a "MidiEvent" tag:
+
+```
+  LV2_ATOM_SEQUENCE_FOREACH (self->control, ev) {
+    if (ev->body.type == self->uris.midi_MidiEvent) {
+      const uint8_t* const msg = (const uint8_t*)(ev + 1);
+      switch (lv2_midi_message_type(msg)) {
+      case LV2_MIDI_MSG_NOTE_ON:
+        ++self->n_active_notes;
+        break;
+      case LV2_MIDI_MSG_NOTE_OFF:
+        if (self->n_active_notes > 0) {
+          --self->n_active_notes;
+        }
+        break;
+...
+```
+Those midi utility functions come from https://github.com/lv2/lv2/blob/master/lv2/midi/midi.h but you don't need to use them of course, just makes things a bit more convenient for new plugins.
 
 Here is an example of MIDI atoms, serialised to Turtle by sratom:
 
@@ -417,6 +444,11 @@ Other projects:
 * https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
 
+## VST wrappers
+* https://github.com/x42/lv2vst
+* https://gitlab.com/drobilla/mda-lv2/-/tree/master/lvz
+* https://github.com/DISTRHO/juce/blob/main/modules/juce_audio_plugin_client/LV2/juce_LV2_Wrapper.cpp
+
 ## Processing
 ### Worker
 * **[LV2 Worker](http://lv2plug.in/ns/ext/worker/)** - allows scheduling of work to be performed in another thread.
@@ -438,15 +470,21 @@ Other projects:
   * [Dynamic Manifest API](https://lv2plug.in/doc/html/group__dynmanifest.html)
   * [NASPRO](http://naspro.sourceforge.net/plugins.html#naspro-bridges) - allow you to use plugins developed for other plugin standards in LV2 hosts.
 
-"The LV2 API, on its own, cannot be used to write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers), since LV2 requires needed information to be provided in one or more static data (RDF) files. This API addresses this limitation by extending the LV2 API."
+"The LV2 API, on its own, cannot be used to write plugin libraries where data is dynamically generated at runtime (e.g. API wrappers), since LV2 requires needed information to be provided in one or more static data (RDF) files. This API addresses this limitation by extending the LV2 API." 
 
 "it's a pretty ugly solution, and the caveats of using it currently aren't very clear." --drobilla
 
 ## Further extensions
-### Ingen
-* [Ingen](http://drobilla.net/ns/ingen.html) - Ingen is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
+The core specification is 
+Usually if something is really interesting it ends up becoming official. That was the case with for example `lv2:enabled`, a designation we can place on control ports so the plugin can know it is under "bypass" mode, and more lately, properties were added for UIs; background color, foreground color and scale factor. A few hosts already had support for these before it became an [official spec](https://github.com/lv2/lv2/commit/ef7231b465b5b3bf24b6d4d437af460ef5910099).
 
-Used by MOD Devices to save '[Pedalboard](https://github.com/moddevices/mod-factory-user-data/tree/master/moddwarf/.pedalboards)' audio session graphs.
+Further extensions have been implemented by one or more hosts.
+
+### Ingen
+#### Ingen Configuration
+* [Ingen](http://drobilla.net/ns/ingen.html) - [Ingen](https://drobilla.net/software/ingen) is a modular audio processing environment. This vocabulary describes an Ingen configuration, and is used in both the control protocol and saved files. Conceptually, Ingen represents a tree of objects, each of which has a path (like /main/in or /main/osc/out) and a set of properties.
+
+Also used by [MOD Devices](https://moddevices.com/) to save '[Pedalboard](https://github.com/moddevices/mod-factory-user-data/tree/master/moddwarf/.pedalboards)' sessions.
 
 ### Ardour / Harrison Consoles
 #### Ardour MIDI Bank/Patch Notifications
