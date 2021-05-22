@@ -429,8 +429,7 @@ Other projects:
 * https://github.com/moddevices/modgui-embed - allows regular hosts to see MODGUIs as if they were LV2 X11 UIs.
 
 ### File dialogs
-* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit
-* https://github.com/samhocevar/portable-file-dialogs - Portable GUI dialogs library, C++11, single-header
+* https://github.com/x42/sofd - Simple Open File Dialog for X11 without toolkit.
 * https://github.com/brummer10/XFileSelect - A simple file select dialog
 * https://github.com/btzy/nativefiledialog-extended - small C library with that portably invokes native file open, folder select and save dialogs
 
