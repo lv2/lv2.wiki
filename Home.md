@@ -595,6 +595,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 
 # Frameworks
 * [DPF](https://github.com/DISTRHO/DPF) - DISTRHO Plugin Framework. Allows developers to create plugins with custom UIs using a simple C++ API. DPF can build for LADSPA, DSSI, LV2 and VST formats.
+  * https://distrho.github.io/DPF/group__PluginMacros.html
   * [Let's make some plugins!](https://media.ccc.de/v/minilac16-ltsmakesomeplugins) - video of LAC 2016 talk by falkTX.
   * https://github.com/DISTRHO/DPF/tree/master/examples
   * https://github.com/DISTRHO/gl-examples - examples and test code for the DPF UI toolkit.
