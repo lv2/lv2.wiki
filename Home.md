@@ -836,6 +836,7 @@ Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x
 * [OpenMusicKontrollers/router.lv2](https://open-music-kontrollers.ch/lv2/router/#) - an atom/audio/CV router LV2 plugin bundle.
 * [x42/plumbing.lv2](https://github.com/x42/plumbing.lv2) - small set of plugins for routing audio and MIDI data.
 * [OpenMusicKontrollers/notes.lv2](https://github.com/OpenMusicKontrollers/notes.lv2) - store arbitrary notes/metadata/memos about your project.
+* [Philipp91/lv2mpris](https://github.com/Philipp91/lv2mpris) - forwarding control commands to MPRIS players
 
 ## Clock & tempo
 * [x42/mclk.lv2](https://github.com/x42/mclk.lv2) - MIDI Clock and MIDI realtime-message generator. 
