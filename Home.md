@@ -1103,6 +1103,7 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/brummer10/MelMatchEQ.lv2 -  profiling equalizer, using a 26 step Mel Frequency Band.
 * https://github.com/QuentinFAIDIDE/FutureLowCut - Old Low-Cut LV2 Audio Filter Plugin
 * https://github.com/QuentinFAIDIDE/FutureEqualizer - equalizer with a funny harmonic boost function.
+* https://github.com/moltenot/lv2-tilteq -Tilt Equalizer plugin
 
 ## Gate
 * [abGate](https://abgate.sourceforge.io/) - LV2 noise gate plugin
