@@ -816,6 +816,7 @@ These lists are not exhaustive.
 * [linuxmao-org/shiru-plugins](https://github.com/linuxmao-org/shiru-plugins) - port of Shiru's plugins, using DPF.
 * https://github.com/remaincalm/dpfports - remaincalm effects suite ported to DPF environment.
 * [DISTRHO ndc Plugs](https://github.com/DISTRHO/ndc-Plugs) - DPF'ied ports of some plugins from Niall Moody.
+* https://github.com/falkTX/invada-studio-plugins-lv2 
 * https://github.com/klem23/noise_factory - plugins for digital music on Linux.
 * [Calf Studio Gear](http://calf-studio-gear.org/)
 * https://wiki.linuxaudio.org/apps/all/lv2
