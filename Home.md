@@ -1079,6 +1079,7 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/adct-the-experimenter/import-audio-DAW-BAE - export audio to Binaural Audio Editor sound tracks from your favourite DAW.
 * [linuxmao-org/surge-fx](https://github.com/linuxmao-org/surge-fx) - Surge FX as a separate plugin, built with JUCE.
 * [moltenot/lv2-widener](https://github.com/moltenot/lv2-widener) - introduces random noise into the phase of an audio signal 
+* [fps/state-variable-filter.lv2](https://github.com/fps/state-variable-filter.lv2)
 
 ### Simulation
 * https://github.com/sadko4u/tamgamp.lv2 - a guitar amp simulator
