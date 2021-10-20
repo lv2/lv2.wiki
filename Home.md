@@ -641,6 +641,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * [carxp2lv2presets.py](https://github.com/SpotlightKid/jack-audio-tools/blob/master/carla/carxp2lv2presets.py) - Export plugin settings from a Carla project file (.carxp) as LV2 preset bundles
 
 ## Development
+* https://gitlab.com/lv2/lv2 - you only need lv2 header if you're just building plugins
 * https://github.com/DISTRHO/PawPaw - a Cross-Platform build scripts setup for static libraries and audio plugins
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
 * [lv2-ttl-generator](https://github.com/DISTRHO/DPF/tree/master/utils/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
@@ -651,6 +652,14 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/nettings/lv2rdf2html - automatic generation of generic HTML/jQuery web GUIs for LV2 plugins based on RDF metadata.
 * https://github.com/moddevices/python-rdfmodel - library to extract structured data from LV2 TTL files
 * https://github.com/steveb/firce - Genenerates LV2 Impulse Response plugins from audio files
+
+## Building
+* https://waf.io
+** https://github.com/lv2/lv2/blob/master/waf
+** https://gitlab.com/drobilla/autowaf
+* https://www.msys2.org
+** https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys
+** e.g. https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys/PKGBUILD-lilv-mingw
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
