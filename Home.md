@@ -80,7 +80,7 @@ See also the [frameworks](#frameworks) section.
 ### Turtle metadata
 RDF is a very simple yet powerful way to codify information about data and its relations. A chunk of RDF data is essentially an edge-labelled directed [graph database](https://www.zdnet.com/article/graph-databases-and-rdf-its-a-family-affair/). RDF is only an abstract data model, it doesn't have any one particular syntax for text representations. A modern way of representing RDF is the Turtle syntax, and LV2 plugins use this to store metadata in files ending .ttl. The primary data for an LV2 bundle is be in a file called manifest.ttl though further .ttl files can be referenced.
 
-"The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." --drobilla
+"The main usefulness [of Turtle] for LV2 is within the host. You can easily/quickly find all the plugins with some particular kind of input port and so on." "... just a dumb syntactic veneer for triples." --drobilla
 
 * [W3C RDF Primer — Turtle version](https://www.w3.org/2007/02/turtle/primer)
 * [RDF and Turtle Serialization](https://www.youtube.com/watch?v=M2Nqr8VIzS8&list=PLoOmvuyo5UAcBXlhTti7kzetSsi1PpJGR&index=9) - 15m syntax overview video.
