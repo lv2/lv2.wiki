@@ -18,7 +18,7 @@ GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](
 
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
-* IRC: #lv2, #lad (libre/Linux audio developers), #lau (users), #jack, #opensourcemusicians on Freenode ([webchat](https://webchat.freenode.net/))
+* IRC: #lv2, #lad (libre/Linux audio developers), #lau (users), #jack, #opensourcemusicians on Libera.Chat ([webchat](https://web.libera.chat/))
 * Forum: [LinuxMusicians.com](https://linuxmusicians.com/viewforum.php?f=48)
 
 # Development
