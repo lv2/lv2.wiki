@@ -553,7 +553,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://wiki.moddevices.com/wiki/Preparing_the_Bundle - In this page you will learn how to add the features of the MODGUI extension to an existing LV2 plugin bundle. This is a very mechanical procedure and all you need to know is how to edit some text files in a plain text editor, such as notepad. No programming skills are needed.
 
 #### MOD-HMI Widgets
-* [mod-hmi-widgets.lv2](https://github.com/moddevices/plugin-examples/blob/main/hmi-widgets/lv2-hmi.h) - for control of rotary dial LED feedback
+* [mod-hmi-widgets.lv2](https://github.com/moddevices/plugin-examples/blob/main/hmi-widgets/lv2-hmi.h) - for control of LEDs, rotary dial feedback, etc.
 
 # Libraries
 ## C
