@@ -441,8 +441,9 @@ Other projects:
 * https://github.com/x42/debug.lv2 - Test/Debug plugin (X11, linux only)
 * https://github.com/drobilla/glamp.lv2 - LV2 plugin for testing GLFW UIs.
 * https://git.cuprictea.org/vkpugltest - Vulkan
-* https://github.com/ventosus/alluis.lv2 - LV2 plugin to test various LV2 UI toolkits.
-* https://github.com/ventosus/customui.lv2 - LV2 plugin to test custom LV2 UI.
+* https://github.com/ventosus/alluis.lv2 - plugin to test various LV2 UI toolkits.
+* https://github.com/ventosus/customui.lv2 - plugin to test custom LV2 UI.
+* https://github.com/x42/host-sync-test.lv2 - plugin for timing information test.
 
 ## VST wrappers
 * https://github.com/x42/lv2vst
