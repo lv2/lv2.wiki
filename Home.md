@@ -1175,6 +1175,7 @@ https://github.com/moddevices/mod-cv-plugins
 * https://github.com/flappix/pepperpeter - Peppery LV2 distortion plugin
 * https://github.com/jatinchowdhury18/AnalogTapeModel - Physical modelling signal processing for analog tape recording.
 * https://github.com/sjaehn/BAngr - Multi-dimensional dynamically distorted staggered multi-bandpass LV2 plugin 
+* https://github.com/hannesbraun/delta-limiter - A weird distortion and lowpass plugin
 
 ## Pitch shifting
 * [x42 Auto Tune.lv2](http://x42-plugins.com/x42/x42-autotune) - an auto-tuner based on Fons Adriaensen's zita-at1.
