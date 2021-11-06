@@ -23,6 +23,7 @@ GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](
 
 # Development
 * [Developing](http://lv2plug.in/pages/developing.html)
+* [Programming LV2 Music Production Plugins From Scratch](https://www.youtube.com/playlist?list=PLkuRaNsK2AJ0D8uhRIjftgmqVW0yvDfMx) - YouTube playlist by B.Music
 * [harryhaaren: Writing LV2 plugins : An LV2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
 * [Building LV2 Plugins with JUCE and CMake](https://jatinchowdhury18.medium.com/building-lv2-plugins-with-juce-and-cmake-d1f8937dbac3) - by Jatin Chowdhury, May, 2021
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
