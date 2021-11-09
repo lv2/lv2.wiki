@@ -315,6 +315,7 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 
 #### OSC
 * [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
+  * [\[LV2\] Mapping of OSC to LV2 Atoms](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2015-June/001489.html)
 * [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
 
 ### Groups
