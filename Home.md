@@ -446,6 +446,7 @@ Other projects:
 * https://github.com/ventosus/alluis.lv2 - plugin to test various LV2 UI toolkits.
 * https://github.com/ventosus/customui.lv2 - plugin to test custom LV2 UI.
 * https://github.com/x42/host-sync-test.lv2 - plugin for timing information test.
+* https://github.com/x42/host-synth-test.lv2 - instrumentation tool, LV2 synth to test MIDI alignment in hosts
 
 ## VST wrappers
 * https://github.com/x42/lv2vst
