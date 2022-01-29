@@ -662,11 +662,11 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 
 ## Building
 * https://waf.io
-** https://github.com/lv2/lv2/blob/master/waf
-** https://gitlab.com/drobilla/autowaf
+  * https://github.com/lv2/lv2/blob/master/waf
+  * https://gitlab.com/drobilla/autowaf
 * https://www.msys2.org
-** https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys
-** e.g. https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys/PKGBUILD-lilv-mingw
+  * https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys
+  * e.g. https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys/PKGBUILD-lilv-mingw
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
@@ -838,7 +838,7 @@ These lists are not exhaustive.
 * https://wiki.linuxaudio.org/apps/all/lv2
 * https://wiki.thingsandstuff.org/Effects etc.
 
-Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x42, Open Music Kontrollers, and come bundled with Carla, Ardour, as well as the non-free XT plugins with Harrison Mixbus.
+Precompiled LV2 plugins for Windows and macOS are available from DISTRHO, Zam, x42 (trial), Open Music Kontrollers, and come bundled with Carla, Ardour, as well as the non-free XT plugins with Harrison Mixbus.
 
 ## Tools
 * [OpenMusicKontrollers/sherlock.lv2](https://gitlab.com/OpenMusicKontrollers/sherlock.lv2) - visualizing LV2 atom, MIDI and OSC events.
