@@ -360,7 +360,7 @@ Here is an example of MIDI atoms, serialised to Turtle by sratom:
 ### Avoid GUI frameworks
 "I wouldn't say general GUI frameworks are inherently not suitable for plugins, but virtually all of them (in particular Gtk and Qt) aren't because of the [below] problems. (Some of which, in some cases, are sort of surmountable, maybe, but that's sort of beside the point)" --drobilla, #lv2, July 20
 
-"1) meshing with the event loop of the host, 2) global state, 3) dynamic linker conflicts. "general purpose" UI toolkits own the whole application event loop by default and it's extra legwork to make them work with the host having its own already. When you add to the fact that there's no "de facto" cross-toolkit event loop on linux the way there is on windows or macos, you end up with something like suil which has to handle the messy details of specific combinations of plugin/host toolkit interop" --wrl, #lv2, July 20
+"1) meshing with the event loop of the host, 2) global state, 3) dynamic linker conflicts. "general purpose" UI toolkits own the whole application event loop by default and it's extra legwork to make them work with the host having its own already. When you add to the fact that there's no "de facto" cross-toolkit event loop on linux the way there is on windows or macos, you end up with something like [suil](https://drobilla.net/software/suil.html) which has to handle the messy details of specific combinations of plugin/host toolkit interop" --wrl, #lv2, July 20
 
 * [\[LV2\] plea to plugin UI devs](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2016-March/001593.html) - regarding the major problem when a plugin uses Qt or GTK, Robin Gareus, Mar 16
 
