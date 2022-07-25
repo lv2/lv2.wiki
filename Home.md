@@ -25,7 +25,6 @@ GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](
 * [Developing](http://lv2plug.in/pages/developing.html)
 * [Programming LV2 Music Production Plugins From Scratch](https://www.youtube.com/playlist?list=PLkuRaNsK2AJ0D8uhRIjftgmqVW0yvDfMx) - YouTube playlist by B.Music
 * [harryhaaren: Writing LV2 plugins : An LV2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
-* [Building LV2 Plugins with JUCE and CMake](https://jatinchowdhury18.medium.com/building-lv2-plugins-with-juce-and-cmake-d1f8937dbac3) - by Jatin Chowdhury, May, 2021
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
 * http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
@@ -391,7 +390,7 @@ Related to plugins:
 * https://github.com/brummer10/Xputty - A damn tiny abstraction Layer to create X11 window/widgets with cairo surfaces.
   * [Xgain_x11ui.c](https://github.com/brummer10/Xputty/blob/master/Xgain.lv2/gui/Xgain_x11ui.c)
   * https://github.com/brummer10/knobmake - create horizontal knob frames with cairo
-  * https://github.com/brummer10/XUiDesigner - X11 LV2 GUI design tool for libxputty
+  * https://github.com/brummer10/XUiDesigner - drag-n-drop X11 LV2 GUI design tool for libxputty, with FAUST support
 * [sinsynth_gui.cpp](https://github.com/harryhaaren/lv2/blob/dce275045d609625f4ffa5f4ae5e4c9f55093edf/plugins/eg-sinsynth.lv2/sinsynth_gui.cpp)
 * [OpenAV AVTK](http://openavproductions.com/avtk)
   * [AVTK - the UI Toolkit behind OpenAV Software](http://lac.linuxaudio.org/2015/papers/16.pdf) - PDF by Harry Van Haaren
@@ -613,10 +612,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
     * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
   * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
   * https://github.com/lucianoiam/dpf-webui - rough code for embedding a CEF web view in a DPF plugin.
-* JUCE - has [no official LV2 support](https://github.com/WeAreROLI/JUCE/issues/123)
-  * [DISTRHO JUCE fork](https://github.com/DISTRHO/juce/tree/juce6) - DISTRHO Plugin Framework version, separated into two .cpp Wrapper and Wrapper_Exporter files.
-    * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/libs/juce-current/source/modules/juce_audio_plugin_client/LV2
-  * [lv2-porting-project/JUCE](https://github.com/lv2-porting-project/JUCE/tree/lv2) - with system-wide LV2 path includes, using the original single file style [[*](https://linuxmusicians.com/viewtopic.php?p=112936)]
+* JUCE - got [LV2 target and hosting support](https://github.com/WeAreROLI/JUCE/issues/123) in JUCE 7
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat for hosting, pre alpha.
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
