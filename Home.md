@@ -17,6 +17,9 @@ This is page is a WIP overview of the LV2 standards, bundles and tools available
 
 GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](https://github.com/topics/lv2-plugin), [lv2-plugins](https://github.com/topics/lv2-plugins), [lv2-host](https://github.com/topics/lv2-host)
 
+[Donations for drobilla](https://drobilla.net/pages/donate.html): [Github](https://github.com/sponsors/drobilla), [Patreon](https://www.patreon.com/drobilla)
+
+
 # Communications
 * [LV2 Devel mailing-list](http://lists.lv2plug.in/listinfo.cgi/devel-lv2plug.in)
 * IRC: #lv2, #lad (libre/Linux audio developers), #lau (users), #jack, #opensourcemusicians on Libera.Chat ([webchat](https://web.libera.chat/))
