@@ -11,6 +11,7 @@
 * [LV2 Achievement of GMPI Requirements](https://lv2plug.in/gmpi.html)
 * [drobilla.net : LV2: The good, bad, and ugly](https://drobilla.net/2019/11/11/lv2-the-good-bad-and-ugly.html) - Nov 11 2019
 * [drobilla.net : Cleaning Up the LV2 Extension Mess](http://drobilla.net/2019/11/13/cleaning-up-the-lv2-extension-mess.html) - Nov 15 2019
+* [drobilla.net : On the LV2 Stack, Dependencies, and Incrementalism](https://drobilla.net/2022/10/15/on-the-lv2-stack-dependencies-and-incrementalism.html) - Oct 15 2022
 
 This is page is a WIP overview of the LV2 standards, bundles and tools available. If you have some information to list, or something is incorrect, please do make a change.
 
