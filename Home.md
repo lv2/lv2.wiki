@@ -649,6 +649,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
 * [lv2-ttl-generator](https://github.com/DISTRHO/DPF/tree/master/utils/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
   * [Automatically generate lv2 ttl data · zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
+* https://github.com/polyeffects/lv2_to_dict - dodgy hack script to convert an LV2 TTL to a python dictionary because TTL is harder for me to parse than json or dicts.
 * https://github.com/fps/lv2-generator.sh - A small collection of bash scripts to make creating simple lv2 plugins easier 
 * [manifest_gen.scm](https://github.com/zrythm/ZPlugins/blob/master/plugins/manifest_gen.scm) - returns the manifest.ttl for a plugin, written in LISP.
 * https://github.com/x42/lv2toweb - create XHTML documentation for LV2 plugins.
