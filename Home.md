@@ -651,6 +651,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://gitlab.com/lv2/lv2 - you only need lv2 header if you're just building plugins
 * https://github.com/DISTRHO/PawPaw - a Cross-Platform build scripts setup for static libraries and audio plugins
 * https://github.com/lvtk/ttl2c - Turtle  to header conversion utility for LV2 Plugin developers.
+* https://github.com/fps/lv2-ttl2c - A small python script to generate code from a LV2 plugin bundle manifest
 * [lv2-ttl-generator](https://github.com/DISTRHO/DPF/tree/master/utils/lv2-ttl-generator) - small tool creates the needed .ttl files out of the plug-in binaries (.so) for the .lv2 bundle
   * [Automatically generate lv2 ttl data · zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx/commit/080bd3d3fed67f30df12a8ea164e12abeb9d2c40)
 * https://github.com/polyeffects/lv2_to_dict - dodgy hack script to convert an LV2 TTL to a python dictionary because TTL is harder for me to parse than json or dicts.
