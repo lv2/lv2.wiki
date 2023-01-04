@@ -663,14 +663,6 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/steveb/firce - Genenerates LV2 Impulse Response plugins from audio files
 * https://github.com/SmoothProcess/lvhelp - Helps simplify the making of LV2 plugins with c++20 by minimizing duplication.
 
-## Building
-* https://waf.io
-  * https://github.com/lv2/lv2/blob/master/waf
-  * https://gitlab.com/drobilla/autowaf
-* https://www.msys2.org
-  * https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys
-  * e.g. https://git.zrythm.org/zrythm/zrythm-installer/src/branch/master/windows-msys/PKGBUILD-lilv-mingw
-
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
   * [Validating LV2 Data](http://lv2plug.in/pages/validating-lv2-data.html)
