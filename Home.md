@@ -31,7 +31,7 @@ GitHub tags to use or check: [lv2](https://github.com/topics/lv2), [lv2-plugin](
 * [harryhaaren: Writing LV2 plugins : An LV2 Overview](http://harryhaaren.blogspot.com/2012/06/writing-lv2-plugins-lv2-overview.html)
 * [MOD: Create LV2 Plugin Series (Part 1)](https://www.moddevices.com/blog/2016/09/08/create-lv2-plugin-part-1)
 * https://wiki.moddevices.com/wiki/How_To_Build_and_Deploy_LV2_Plugin_to_MOD_Duo
-* http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative
+* http://ll-plugins.nongnu.org/lv2pftci - slightly outdated though still informative ([code](https://github.com/maxmarsc/lv2-cpp-tools-gui-less))
 * [LV2オーディオプラグイン開発ガイド](https://techbookfest.org/product/4717055745982464?productVariantID=5138645702934528) - book in Japanese by [Atsushi Eno](https://github.com/atsushieno)
 
 See also the [frameworks](#frameworks) section.
