@@ -666,6 +666,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/steveb/firce - Genenerates LV2 Impulse Response plugins from audio files
 * https://github.com/SmoothProcess/lvhelp - Helps simplify the making of LV2 plugins with c++20 by minimizing duplication.
 * https://github.com/aleksrutins/lv2-template - A template for creating an LV2 plugin with C++ and Meson.
+* https://github.com/christosku/modgen - container and Python script to build plugins from Max/MSP gen~ exports for MOD Audio devices
 
 ## Testing
 * [sord_validate](http://drobilla.net/man/sord_validate.1.html) - Validate RDF data, checks that all used properties are actually defined, and that the domain and range of properties is explicitly correct. Given an appropriate schema, this is enough to validate against most of the standard XSD datatypes.
