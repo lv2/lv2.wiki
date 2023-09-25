@@ -596,6 +596,9 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/lvtk/go - LV2 related Go bindings and packages.
 * https://github.com/lvtk/go-lv2 - Go bindings for LV2.
 
+## Python
+* https://github.com/fps/lv2-horst - simple plugin host exposing plugins as jack clients. Features python bindings.
+
 ## ECL Common Lisp
 * https://github.com/psilord/lv2-ecl - LV2 plugins in Embeddable Common-Lisp
 
