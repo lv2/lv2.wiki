@@ -622,8 +622,9 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
     * https://github.com/osamc-lv2-workshop/lv2-workshop/blob/master/my-first-lv2-plugin.rst
   * https://github.com/SpotlightKid/cookiecutter-dpf-faust - cookiecutter project template for DPF using FAUST.
   * https://github.com/lucianoiam/dpf-webui - rough code for embedding a CEF web view in a DPF plugin.
-* JUCE - got [LV2 target and hosting support](https://github.com/WeAreROLI/JUCE/issues/123) in JUCE 7
+* [JUCE](https://github.com/WeAreROLI/JUCE) - got [LV2 target and hosting support](https://github.com/WeAreROLI/JUCE/issues/123) in JUCE 7
   * https://github.com/lvtk/jlv2 - A JUCE module which provides a LV2PluginFormat for hosting, pre alpha.
+* [SA_Toolkit](https://github.com/skei/SA_Toolkit) - C plugin framework/toolkit with LV2 target support
 * [mod-plugin-builder](https://github.com/moddevices/mod-plugin-builder) - toolchain and libraries used in MOD Devices.
 * [Dplug](https://github.com/AuburnSounds/Dplug/issues/307) - Make audio plug-ins with D (support VST2 / VST3 / AU / AAX / LV2, macOS/Windows/Linux).
   * https://github.com/AuburnSounds/Dplug/wiki/Dplug-LV2-Guide
