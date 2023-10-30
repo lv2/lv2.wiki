@@ -578,6 +578,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/MartinPreinfalk/lv2cpp - C++ LV2 audio plugin development library.
 * https://github.com/milasudril/lv2plug - Lightweight LV2 interface wrapper
 * [plugingizmo](http://cgit.drumgizmo.org/plugingizmo.git/) - plugin wrapper classes used by DrumGizmo.
+* https://github.com/rerdavies/lv2cairo - C++ toolkit for implement LV2 Plugins with Cario/X11 user interfaces.
 
 ## Rust
 * https://github.com/RustAudio/rust-lv2 - A safe, fast, and ergonomic Rust library to create LV2 plugins for audio processing or synthesis, on any platform.
