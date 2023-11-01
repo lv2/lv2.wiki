@@ -730,6 +730,7 @@ The SDK's goal is to allow LV2 plugin developers to implement the MOD Graphical 
 * https://github.com/giuliomoro/lv2host - an LV2 host with Bela example.
 * https://github.com/burillo-se/lv2host-go - A simple LV2Host written in C++ with bindings in C and Go.
   * https://github.com/burillo-se/lv2hostconfig - Config parser for LV2 host
+* https://github.com/jayden-chan/pipewire-orchestrator - support for running LV2 plugins with JACK and controlling them with MIDI
 
 ## Audio processing tools
 * [lv2apply](http://drobilla.net/man/lv2apply.1.html) - apply an LV2 plugin to an audio file.
