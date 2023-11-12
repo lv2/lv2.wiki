@@ -320,9 +320,9 @@ No-one has yet released work on relaying MPE or Note Expression information betw
 * https://github.com/atsushieno/lv2-midi2 - "experimental attempt to extend LV2 to add support for MIDI 2.0, which would look like existing MIDI 1.0 support through Atom. There is not of much implementation within this extension feature itself. It resembles how the existing MIDI 1.0 support is done. In LV2, most of the existing work (packet processing) is done through LV2 Atom API. So far I have imported my cmidi2 library (which is also experimental UMP processing library) to make it possible for LV2 developers."
 
 #### OSC
-* [osc.lv2](https://gitlab.com/OpenMusicKontrollers/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
+* [osc.lv2](https://git.open-music-kontrollers.ch/~hp/osc.lv2) - Open Sound Control Extension for the LV2 Plugin Specification.
   * [\[LV2\] Mapping of OSC to LV2 Atoms](http://lists.lv2plug.in/pipermail/devel-lv2plug.in/2015-June/001489.html)
-* [eteroj.lv2](https://open-music-kontrollers.ch/lv2/eteroj/#) - Open Sound Control inside LV2 plugin graphs
+* [eteroj.lv2](https://git.open-music-kontrollers.ch/~hp/eteroj.lv2) - Open Sound Control inside LV2 plugin graphs
 
 ### Groups
 * [drobilla.net : GStreamer LV2 Surround](https://drobilla.net/2009/08/12/gstreamer-lv2-surround.html)
